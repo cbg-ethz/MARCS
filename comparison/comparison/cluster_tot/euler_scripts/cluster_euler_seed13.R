@@ -1,4 +1,0 @@
-
-seednumber<-13
-source("cluster_script.R")
-

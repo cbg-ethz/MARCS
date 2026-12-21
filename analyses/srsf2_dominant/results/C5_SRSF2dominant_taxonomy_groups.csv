@@ -1,0 +1,20 @@
+taxonomy,group,N
+IWG-PM,IDH-STAG2,116
+IWG-PM,bi-TET2,16
+IWG-PM,SRSF2,9
+IWG-PM,EZH2-ASXL1,6
+IWG-PM,TP53-complex,2
+IWG-PM,"""""-7/SETBP1""""",18
+IWG-PM,DDX41,6
+IWG-PM,del(5q),1
+IWG-PM,BCOR/L1,9
+IWG-PM,AML-like,2
+IWG-PM,mNOS,1
+IWG-PM,CCUS-like,1
+Tazi,s-AML2 (>=2 s-AML genes),161
+Tazi,s-AML1 (1 s-AML gene),12
+Tazi,NPM1,7
+Tazi,t(8;21),1
+Tazi,TP53/complex,4
+Tazi,inv(3),2
+Tazi,t(v;11q23)/KMT2A,3

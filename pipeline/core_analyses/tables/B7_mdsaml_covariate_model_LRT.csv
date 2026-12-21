@@ -1,0 +1,3 @@
+comparison,n,events,chisq,df,p
+subtype+age+cohort -> + class,650,427,29.22853876238605,8,2.8910384885245174e-4
+class+age+cohort -> + subtype,650,427,29.290635615545398,3,1.9456144200034058e-6

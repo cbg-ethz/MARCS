@@ -1,0 +1,28 @@
+class,tier3,n,deaths,median_OS
+TP53-complex,MDS (<10%),182,133,1
+TP53-complex,MDS/AML (10-19%),122,98,0.706365503080082
+TP53-complex,AML (>=20%),298,278,0.479123887748118
+RUNX1/BCOR high-blast,MDS (<10%),145,80,1.97
+RUNX1/BCOR high-blast,MDS/AML (10-19%),115,81,1.53972602739726
+RUNX1/BCOR high-blast,AML (>=20%),192,157,1.076712329
+spliceosome–chromatin myelodysplasia-related,MDS (<10%),9,7,1.1046594798083489
+spliceosome–chromatin myelodysplasia-related,MDS/AML (10-19%),31,27,1.11156741957563
+spliceosome–chromatin myelodysplasia-related,AML (>=20%),864,630,1.27583846680356
+U2AF1/ASXL1 dysplastic,MDS (<10%),238,135,2.14166666666667
+U2AF1/ASXL1 dysplastic,MDS/AML (10-19%),78,48,1.54246575342466
+U2AF1/ASXL1 dysplastic,AML (>=20%),12,10,1.6904109589999998
+NPM1-mutant AML,MDS (<10%),8,4,0.941820670773443
+NPM1-mutant AML,MDS/AML (10-19%),32,20,2.756164384
+NPM1-mutant AML,AML (>=20%),1102,618,2.794520548
+oligomutated MDS/AML,MDS (<10%),559,240,4.19416666666667
+oligomutated MDS/AML,MDS/AML (10-19%),232,133,2.48767123287671
+oligomutated MDS/AML,AML (>=20%),273,153,2.745205479
+rearrangement-defined AML,MDS (<10%),6,4,1.7855193947340848
+rearrangement-defined AML,MDS/AML (10-19%),21,10,6.11362080766598
+rearrangement-defined AML,AML (>=20%),843,421,4.90896646132786
+low-blast myelodysplastic/CMML-like,MDS (<10%),345,107,7.44383561643836
+low-blast myelodysplastic/CMML-like,MDS/AML (10-19%),71,37,4.53150684931507
+low-blast myelodysplastic/CMML-like,AML (>=20%),8,5,1.294520548
+SF3B1-dominant low-blast MDS,MDS (<10%),1080,336,6.26575342465753
+SF3B1-dominant low-blast MDS,MDS/AML (10-19%),3,2,10.7158333333333
+SF3B1-dominant low-blast MDS,AML (>=20%),2,2,1.1895961670088986

@@ -1,0 +1,99 @@
+SRSF2-mutated IWG-PM patients with VAF:
+                
+                 CMML MDS MDS/AML MDS/MPN
+  SRSF2-dominant   18  96      56       4
+  TET2-dominant    52  75       9       1
+  other classes     7  55       4       2
+              grp     n SRSF2_VAF_median        q1        q3 pct_SRSF2_dominant
+           <char> <int>            <num>     <num>     <num>              <num>
+1:  TET2-dominant   137        0.3947555 0.2857143 0.4634859               38.0
+2: SRSF2-dominant   174        0.4268976 0.3464898 0.4632859               48.9
+3:  other classes    68        0.3787608 0.2535654 0.4311415               30.9
+   pct_SRSF2_larger_than_all
+                       <num>
+1:                       3.6
+2:                       2.3
+3:                       5.9
+              grp      dx     n SRSF2_VAF_median pct_SRSF2_dominant
+           <char>  <char> <int>            <num>              <num>
+1: SRSF2-dominant    CMML    18        0.4377509               61.1
+2: SRSF2-dominant     MDS    96        0.4175735               45.8
+3: SRSF2-dominant MDS/AML    56        0.4339452               50.0
+4:  TET2-dominant    CMML    52        0.4300462               38.5
+5:  TET2-dominant     MDS    75        0.3723404               36.0
+6:  TET2-dominant MDS/AML     9        0.4546828               44.4
+7:  other classes    CMML     7        0.4250000               14.3
+8:  other classes     MDS    55        0.3736434               30.9
+9:  other classes MDS/AML     4        0.3123656               50.0
+SRSF2 dominant clone, class vs TET2-dominant: OR 0.64 (0.40-1.04), p=0.066; SRSF2 VAF Wilcoxon p=0.14
+               grp   gene     n partner_subclonal similar partner_larger
+            <char> <char> <int>             <num>   <num>          <num>
+ 1: SRSF2-dominant  ASXL1   125              34.4    60.0            5.6
+ 2:  TET2-dominant  ASXL1    30              43.3    46.7           10.0
+ 3:  other classes  ASXL1    19              31.6    52.6           15.8
+ 4: SRSF2-dominant   BCOR    35              60.0    14.3           25.7
+ 5: SRSF2-dominant    CBL    10              40.0    40.0           20.0
+ 6:  TET2-dominant    CBL    15              80.0    13.3            6.7
+ 7:  other classes    CBL     5              60.0    20.0           20.0
+ 8: SRSF2-dominant  CEBPA    17              70.6    17.6           11.8
+ 9: SRSF2-dominant DNMT3A    12               8.3    58.3           33.3
+10:  TET2-dominant DNMT3A    10              10.0    50.0           40.0
+11: SRSF2-dominant   ETV6    23              43.5    52.2            4.3
+12: SRSF2-dominant   EZH2     7              57.1    28.6           14.3
+13: SRSF2-dominant   IDH1    10              50.0    40.0           10.0
+14:  other classes   IDH1    14              14.3    85.7            0.0
+15: SRSF2-dominant   IDH2    50              18.0    76.0            6.0
+16:  TET2-dominant   IDH2     5              40.0    20.0           40.0
+17: SRSF2-dominant   KRAS     7             100.0     0.0            0.0
+18:  TET2-dominant   KRAS    12              83.3     8.3            8.3
+19: SRSF2-dominant   NRAS    16              81.2    18.8            0.0
+20: SRSF2-dominant  RUNX1    82              37.8    54.9            7.3
+21:  TET2-dominant  RUNX1    22              45.5    54.5            0.0
+22:  other classes  RUNX1    10              50.0    20.0           30.0
+23: SRSF2-dominant SETBP1    21              33.3    47.6           19.0
+24:  other classes SETBP1     7              42.9    42.9           14.3
+25: SRSF2-dominant  STAG2    89              53.9    41.6            4.5
+26:  other classes  STAG2    11              27.3    36.4           36.4
+27: SRSF2-dominant   TET2    62              24.2    62.9           12.9
+28:  TET2-dominant   TET2   122               9.8    54.1           36.1
+29:  other classes   TET2    14              21.4    50.0           28.6
+30:  TET2-dominant  ZRSR2     8              12.5    25.0           62.5
+               grp   gene     n partner_subclonal similar partner_larger
+    median_diff   p_sign
+          <num>    <num>
+ 1:      -0.031 5.83e-06
+ 2:      -0.014 5.85e-01
+ 3:      -0.027 3.59e-01
+ 4:      -0.068 5.99e-03
+ 5:      -0.041 3.44e-01
+ 6:      -0.224 7.39e-03
+ 7:      -0.154 3.75e-01
+ 8:      -0.160 2.35e-03
+ 9:       0.028 3.86e-02
+10:       0.015 1.09e-01
+11:      -0.036 2.60e-03
+12:      -0.057 1.25e-01
+13:      -0.058 1.09e-01
+14:      -0.026 1.80e-01
+15:      -0.011 3.22e-01
+16:      -0.049 1.00e+00
+17:      -0.338 1.56e-02
+18:      -0.240 3.86e-02
+19:      -0.160 5.19e-04
+20:      -0.035 1.15e-06
+21:      -0.040 5.25e-02
+22:      -0.037 1.00e+00
+23:      -0.029 3.83e-01
+24:      -0.041 1.00e+00
+25:      -0.062 1.53e-10
+26:       0.026 5.49e-01
+27:      -0.001 1.00e+00
+28:       0.015 3.79e-05
+29:      -0.006 4.24e-01
+30:       0.154 7.27e-01
+    median_diff   p_sign
+2: SRSF2-dominant    62            12.9                  -0.001
+   OR_TET2dom_vs_class      lo       hi            p
+                 <num>   <num>    <num>        <num>
+1:            3.782677 1.59641 10.05589 0.0009192381
+2:            3.782677 1.59641 10.05589 0.0009192381

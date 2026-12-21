@@ -1,0 +1,12 @@
+panel,question,population,method
+SRSF2_A01_class_distribution,"Where are SRSF2-mutated patients assigned, and how common is SRSF2 in each class?",980 SRSF2-mutated patients; prevalence within each of the nine classes (n=7180),counts and proportions
+SRSF2_A02_landscape_by_class,What does the molecular landscape of SRSF2-mutated patients look like in each class?,980 SRSF2-mutated patients,frequencies within class
+SRSF2_A03_enrichment_forest,Which lesions separate SRSF2-mutated members from SRSF2-mutated patients elsewhere?,453 SRSF2-mutated members versus 527 SRSF2-mutated patients in other classes,"Fisher tests, Benjamini-Hochberg q values"
+SRSF2_B01_B02_diagnosis_and_blasts,How do diagnosis and blast burden differ between SRSF2-mutated groups?,980 SRSF2-mutated patients,stacked proportions; violin and box plots
+SRSF2_B04_haematologic_phenotype,"Does the haematologic phenotype, monocytes included, differ between the groups?","980 SRSF2-mutated patients, variable availability by cohort",box plots; monocyte count was not an input to class learning
+SRSF2_B05_CMML_by_class,"Within SRSF2-mutated CMML, how do the classes differ?",SRSF2-mutated CMML (n=77),"frequencies; small groups, descriptive only"
+SRSF2_D01_D04_D05_survival,"Does class membership, and does disease stage, separate survival?",SRSF2-mutated patients with follow-up; CMML subset; members by diagnosis,"Kaplan-Meier, log-rank"
+SRSF2_D07_comutation_survival,Which cooperating lesions carry prognostic weight inside the class?,"members with follow-up; repeated in the SRSF2-mutated members; every gene reported, not only significant ones","Cox models adjusted for age, sex and disease stage, stratified by cohort; BH q values"
+SRSF2_F03_TET2_IDH2_backgrounds,Do the TET2 and IDH2 backgrounds present differently?,"980 SRSF2-mutated patients, four predefined groups",descriptive; box plots
+SRSF2_C02_C03_relative_VAF,How do partner allele fractions compare with SRSF2?,IWG-PM patients carrying SRSF2 and the partner gene; X-linked genes halved in men,"paired VAF differences; +/-0.05 band; relative VAF, not mutation order"
+SRSF2_C04_TET2_vs_SRSF2_VAF,Is TET2 larger than SRSF2 in TET2-dominant but not in SRSF2-dominant disease?,IWG-PM patients carrying both SRSF2 and TET2 (n=184),paired VAF difference; Wilcoxon P = 0.00289

@@ -1,0 +1,202 @@
+n SRSF2-dominant by diagnosis:
+
+    AML    CMML     MDS MDS/AML 
+    206      19     185      61 
+          feature   MDS  CMML MDS_AML   AML   all OR_CMML_vs_MDS p_CMML_vs_MDS
+           <char> <num> <num>   <num> <num> <num>          <num>         <num>
+ 1:         SRSF2  94.6  94.7    91.8  97.1  95.3          1.028       1.00000
+ 2:         ASXL1  69.2  78.9    77.0  27.2  52.2          1.666       0.44234
+ 3:         RUNX1  51.9  36.8    44.3  52.9  50.7          0.542       0.23653
+ 4:         STAG2  47.0  10.5    65.6  30.6  40.8          0.134       0.00264
+ 5:          TET2  38.4  42.1    37.7  40.8  39.5          1.167       0.80689
+ 6:           IDH  27.6  36.8    41.0  39.3  34.8          1.529       0.42676
+ 7:          IDH2  23.8  31.6    34.4  29.6  28.0          1.476       0.41681
+ 8:           RAS  23.8  57.9    18.0  28.6  26.5          4.367       0.00463
+ 9: cyto_trisomy8  14.1   5.3     9.8  16.0  14.0          0.341       0.47876
+10:          BCOR  14.1  10.5    16.4  11.2  13.0          0.721       1.00000
+11:          NRAS  11.9  21.1     4.9  15.5  13.0          1.968       0.27477
+12:        DNMT3A   8.1   0.0     4.9  14.1  10.0          0.000       0.36978
+13:         CEBPA   4.3   0.0    21.3  10.2   8.9          0.000       1.00000
+14:          KRAS   4.3  10.5     3.3  10.7   7.2          2.586       0.23579
+15:          ETV6  11.9  15.8     3.3   2.9   7.0          1.387       0.71050
+16:          IDH1   3.8   5.3     6.6   9.7   6.8          1.410       0.54913
+17:           CBL   6.5  15.8     4.9   3.9   5.5          2.685       0.15153
+18:           NF1   3.2  15.8     6.6   4.4   4.7          5.510       0.04037
+19:          CUX1   3.2  10.5     1.6   4.4   3.8          3.476       0.16412
+20:          JAK2   2.7   5.3     4.9   3.4   3.4          1.991       0.44804
+21:          FLT3   0.5   0.0     1.6   5.8   3.0          0.000       1.00000
+22:          EZH2   3.2   5.3     1.6   2.4   2.8          1.652       0.50101
+23:        PTPN11   2.7   5.3     0.0   2.9   2.5          1.991       0.44804
+24:          TP53   1.6   5.3     1.6   1.9   1.9          3.339       0.32572
+25:          PHF6   0.0   5.3     1.6   1.5   1.1            Inf       0.09314
+          feature   MDS  CMML MDS_AML   AML   all OR_CMML_vs_MDS p_CMML_vs_MDS
+    OR_AML_vs_MDS p_AML_vs_MDS
+            <num>        <num>
+ 1:         1.902     3.07e-01
+ 2:         0.167     7.11e-17
+ 3:         1.042     9.19e-01
+ 4:         0.497     8.85e-04
+ 5:         1.105     6.79e-01
+ 6:         1.700     1.83e-02
+ 7:         1.347     2.10e-01
+ 8:         1.285     3.02e-01
+ 9:         1.166     6.72e-01
+10:         0.769     4.45e-01
+11:         1.362     3.09e-01
+12:         1.854     7.75e-02
+13:         2.506     3.29e-02
+14:         2.639     2.18e-02
+15:         0.223     6.50e-04
+16:         2.728     2.69e-02
+17:         0.583     2.60e-01
+18:         1.362     6.08e-01
+19:         1.362     6.08e-01
+20:         1.266     7.75e-01
+21:        11.329     3.46e-03
+22:         0.743     7.62e-01
+23:         1.080     1.00e+00
+24:         1.201     1.00e+00
+25:           Inf     2.50e-01
+    OR_AML_vs_MDS p_AML_vs_MDS
+
+SRSF2-mutated (n= 980 ) by class and diagnosis:
+Key: <marcs_class>
+           marcs_class   AML  CMML   MDS MDS/AML MDS/MPN
+                <char> <int> <int> <int>   <int>   <int>
+1:     NPM1-mutant AML    70     0     0       0       0
+2:      SF3B1-dominant     0     5    34       0       2
+3:      SRSF2-dominant   200    18   175      56       4
+4:       TET2-dominant     7    52   165       9       1
+5:        TP53-complex    11     1     7       0       0
+6: fusion-enriched AML     1     0     0       0       0
+7:        oligomutated     5     1    31       3       0
+8:  secondary-type AML   113     0     8       1       0
+
+Clinical, SRSF2-mutated, class (inS=1) vs other:
+       dx   inS     n      age  male blasts        hb    plt    wbc  mono n_mut
+   <char> <int> <int>    <num> <num>  <num>     <num>  <num>  <num> <num> <num>
+1:    all     0   527 72.00000  70.0    9.0  9.799995  77.00  6.000 0.684     3
+2:    all     1   453 68.40246  77.0   15.0  9.800000  72.00  4.500 0.190     4
+3:    MDS     0   245 74.00000  70.6    3.5 10.800000 111.00  4.000 0.400     3
+4:    MDS     1   175 73.00000  72.6    6.5  9.800000  82.00  3.300 0.192     4
+5:    AML     0   207 66.49418  71.0   72.0  8.800000  43.00 15.300    NA     4
+6:    AML     1   200 62.49144  79.5   46.5  9.700000  60.00  8.950    NA     4
+7:   CMML     0    59 75.00000  59.3    3.0 11.600000 107.00  6.700 1.640     3
+8:   CMML     1    18 71.00000  94.4    6.0 11.300000  86.35  7.255 1.730     4
+    ipssm
+    <num>
+1: -0.330
+2:  1.400
+3: -0.365
+4:  1.180
+5:  3.130
+6:  1.980
+7: -0.500
+8:  0.810
+          feature in_class other_classes      OR        p        q
+           <char>    <num>         <num>   <num>    <num>    <num>
+ 1:         STAG2     39.5           3.8 16.5213 1.80e-47 8.09e-46
+ 2:         ASXL1     51.7          16.7  5.3212 9.66e-32 2.17e-30
+ 3:         RUNX1     50.3          21.3  3.7493 1.58e-21 2.36e-20
+ 4:          NPM1      2.0          13.7  0.1283 3.86e-12 4.34e-11
+ 5:          BCOR     12.4           2.3  6.0442 2.88e-10 2.59e-09
+ 6:         CEBPA      8.2           0.9  9.2680 1.07e-08 8.01e-08
+ 7:          FLT3      3.1          12.5  0.2231 3.26e-08 2.09e-07
+ 8:          IDH2     27.8          14.0  2.3567 1.26e-07 7.11e-07
+ 9:          ETV6      7.3           0.9  8.1878 1.56e-07 7.80e-07
+10:         SF3B1      0.4           5.3  0.0791 2.59e-06 1.17e-05
+11: cyto_trisomy8     14.6           6.3  2.5506 1.81e-05 7.40e-05
+12:          TET2     38.4          50.9  0.6030 1.10e-04 4.14e-04
+13:           IDH     34.9          23.9  1.7036 1.80e-04 5.77e-04
+14:  cyto_complex      2.4           7.2  0.3206 6.03e-04 1.81e-03
+15:    cyto_del7q      2.2           6.6  0.3176 1.08e-03 3.05e-03
+16:          CUX1      3.8           7.2  0.5021 2.51e-02 5.96e-02
+17:          IDH1      7.1          10.1  0.6800 1.11e-01 2.11e-01
+18:          NRAS     12.8           9.7  1.3700 1.27e-01 2.29e-01
+19:          KRAS      6.8           5.1  1.3599 2.79e-01 4.65e-01
+20:           RAS     26.0          23.1  1.1691 2.98e-01 4.79e-01
+21:        DNMT3A      9.3          10.4  0.8771 5.92e-01 8.60e-01
+22:           CBL      5.7           5.9  0.9743 1.00e+00 1.00e+00
+          feature in_class other_classes      OR        p        q
+
+SRSF2-mutated CMML by class:
+      marcs_class     N
+           <char> <int>
+1:  TET2-dominant    52
+2: SRSF2-dominant    18
+3: SF3B1-dominant     5
+4:   oligomutated     1
+5:   TP53-complex     1
+          feature SRSF2dom TET2dom other
+           <char>    <num>   <num> <num>
+ 1:         ASXL1     77.8    21.2  42.9
+ 2:          BCOR     11.1     1.9   0.0
+ 3:           CBL     16.7    17.3  14.3
+ 4:          CUX1     11.1    11.5   0.0
+ 5:          ETV6     16.7     0.0   0.0
+ 6:          IDH1      5.6     1.9  14.3
+ 7:          IDH2     27.8     3.8   0.0
+ 8:          KRAS      5.6    11.5   0.0
+ 9:           NF1     16.7     9.6   0.0
+10:          NRAS     22.2     0.0   0.0
+11:         RUNX1     38.9    13.5  28.6
+12:         SF3B1      0.0     0.0  28.6
+13:         STAG2     11.1     1.9   0.0
+14:          TET2     44.4    94.2  28.6
+15:          TP53      5.6     0.0  14.3
+16:         ZRSR2      0.0     3.8  14.3
+17: cyto_trisomy8      5.6     1.9  14.3
+18:  cyto_complex      0.0     1.9  14.3
+19:           RAS     55.6    28.8  14.3
+20:           IDH     33.3     5.8  14.3
+          feature SRSF2dom TET2dom other
+
+IWG-PM group of SRSF2-dominant IWG-PM members:
+     iwg_molgroup     N   pct
+           <char> <int> <num>
+ 1:     IDH-STAG2   116  62.0
+ 2: ""-7/SETBP1""    18   9.6
+ 3:       bi-TET2    16   8.6
+ 4:         SRSF2     9   4.8
+ 5:       BCOR/L1     9   4.8
+ 6:    EZH2-ASXL1     6   3.2
+ 7:         DDX41     6   3.2
+ 8:  TP53-complex     2   1.1
+ 9:      AML-like     2   1.1
+10:       del(5q)     1   0.5
+11:          mNOS     1   0.5
+12:     CCUS-like     1   0.5
+
+Share of each IWG-PM group in SRSF2-dominant:
+     iwg_molgroup     n in_class
+           <char> <int>    <num>
+ 1:     IDH-STAG2   217     53.5
+ 2:         SRSF2    49     18.4
+ 3: ""-7/SETBP1""   108     16.7
+ 4:       BCOR/L1    89     10.1
+ 5:         DDX41    69      8.7
+ 6:    EZH2-ASXL1    84      7.1
+ 7:       bi-TET2   290      5.5
+ 8:      AML-like    43      4.7
+ 9:       del(5q)    71      1.4
+10:  TP53-complex   256      0.8
+11:     CCUS-like   164      0.6
+12:          mNOS   183      0.5
+13:      No-event   140      0.0
+14:         SF3B1   373      0.0
+15:      U2AF1-34    47      0.0
+16:         ZRSR2    29      0.0
+17:     U2AF1-157    54      0.0
+18:      der(1;7)    13      0.0
+19:                   2      0.0
+
+Tazi group of SRSF2-dominant Tazi members:
+                     tazi16     N   pct
+                     <char> <int> <num>
+1: s-AML2 (>=2 s-AML genes)   161  84.7
+2:    s-AML1 (1 s-AML gene)    12   6.3
+3:                     NPM1     7   3.7
+4:             TP53/complex     4   2.1
+5:         t(v;11q23)/KMT2A     3   1.6
+6:                   inv(3)     2   1.1
+7:                  t(8;21)     1   0.5

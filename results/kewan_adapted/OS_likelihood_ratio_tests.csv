@@ -1,0 +1,17 @@
+"profile","population","comparison","chisq","df","p"
+"requested_only","frozen_MDS","MARCS_age_sex over age_sex",38.880019561591,4,7.37551114045626e-08
+"requested_only","frozen_MDS","taxonomy_age_sex over age_sex",17.0967108824378,4,0.0018510791110752
+"requested_only","frozen_MDS","MARCS_IPSSM over IPSSM",2.88558111746863,4,0.577152065975762
+"requested_only","frozen_MDS","taxonomy_IPSSM over IPSSM",5.71675898150954,4,0.221322975551581
+"requested_only","WHO_v3_MDS","MARCS_age_sex over age_sex",51.8690416458287,4,1.46923061537551e-10
+"requested_only","WHO_v3_MDS","taxonomy_age_sex over age_sex",30.392628652756,6,3.30962950372462e-05
+"requested_only","WHO_v3_MDS","MARCS_IPSSM over IPSSM",4.64329810916547,4,0.325892504827999
+"requested_only","WHO_v3_MDS","taxonomy_IPSSM over IPSSM",7.03088672338777,6,0.318000260743735
+"structural_omission","frozen_MDS","MARCS_age_sex over age_sex",97.3793417685147,5,1.88440009395323e-19
+"structural_omission","frozen_MDS","taxonomy_age_sex over age_sex",70.834897523908,8,3.35099648468397e-12
+"structural_omission","frozen_MDS","MARCS_IPSSM over IPSSM",17.2242533949848,5,0.00409355689496363
+"structural_omission","frozen_MDS","taxonomy_IPSSM over IPSSM",8.4765184594753,8,0.388357954085526
+"structural_omission","WHO_v3_MDS","MARCS_age_sex over age_sex",137.574831238238,5,5.86229580222093e-28
+"structural_omission","WHO_v3_MDS","taxonomy_age_sex over age_sex",110.792768676156,9,1.0139085657457e-19
+"structural_omission","WHO_v3_MDS","MARCS_IPSSM over IPSSM",29.4330272193888,5,1.9065299883122e-05
+"structural_omission","WHO_v3_MDS","taxonomy_IPSSM over IPSSM",15.0776527836042,9,0.0888249531507308

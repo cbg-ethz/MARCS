@@ -1,0 +1,86 @@
+model,n,events,LRT_chisq,LRT_df,p,stratum_id,family,stratum
+class only,749,299,24.018047317211767,6,5.182811064888335e-4,ELN2022_fig4_ELN2022_favorable,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_favorable
+class + AGE + SEX + cohort,749,299,7.140235954468153,6,0.308072853968993,ELN2022_fig4_ELN2022_favorable,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_favorable
+class + AGE + SEX (treatment-known),745,297,7.182889317536592,6,0.3042645146286773,ELN2022_fig4_ELN2022_favorable,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_favorable
+class only,749,299,24.018047317211767,6,5.182811064888335e-4,ELN2022_table1_ELN2022_favorable,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_favorable
+class + AGE + SEX + cohort,749,299,7.140235954468153,6,0.308072853968993,ELN2022_table1_ELN2022_favorable,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_favorable
+class + AGE + SEX (treatment-known),745,297,7.182889317536592,6,0.3042645146286773,ELN2022_table1_ELN2022_favorable,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_favorable
+class only,749,299,24.018047317211767,6,5.182811064888335e-4,ELN2022_s6_ELN2022_favorable,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_favorable
+class + AGE + SEX + cohort,749,299,7.140235954468153,6,0.308072853968993,ELN2022_s6_ELN2022_favorable,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_favorable
+class + AGE + SEX (treatment-known),745,297,7.182889317536592,6,0.3042645146286773,ELN2022_s6_ELN2022_favorable,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_favorable
+class only,1202,674,10.001857457853475,5,0.0751826330086449,ELN2022_fig4_ELN2022_intermediate,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_intermediate
+class + AGE + SEX + cohort,1202,674,17.09211733828124,5,0.004328366978901721,ELN2022_fig4_ELN2022_intermediate,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_intermediate
+class + AGE + SEX (treatment-known),1200,673,16.23272900887241,5,0.006210098403990436,ELN2022_fig4_ELN2022_intermediate,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_intermediate
+class only,1257,715,17.235887127120805,8,0.027744415729851556,ELN2022_table1_ELN2022_intermediate,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_intermediate
+class + AGE + SEX + cohort,1257,715,22.008905910472095,8,0.004899395780986041,ELN2022_table1_ELN2022_intermediate,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_intermediate
+class + AGE + SEX (treatment-known),1255,714,21.60829384877252,8,0.00569559536010489,ELN2022_table1_ELN2022_intermediate,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_intermediate
+class only,1181,661,10.448931019524025,5,0.06346955179703676,ELN2022_s6_ELN2022_intermediate,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_intermediate
+class + AGE + SEX + cohort,1181,661,17.223968052767304,5,0.004094050286771961,ELN2022_s6_ELN2022_intermediate,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_intermediate
+class + AGE + SEX (treatment-known),1179,660,17.185269737445196,5,0.004161505793880499,ELN2022_s6_ELN2022_intermediate,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_intermediate
+class only,1360,1030,152.4343578030348,8,6.088504939972617e-29,ELN2022_fig4_ELN2022_adverse,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_adverse
+class + AGE + SEX + cohort,1360,1030,173.48191938542914,8,2.4016307336882206e-33,ELN2022_fig4_ELN2022_adverse,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_adverse
+class + AGE + SEX (treatment-known),1245,953,172.28707561256851,8,4.276259342855732e-33,ELN2022_fig4_ELN2022_adverse,"ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311)",ELN2022_adverse
+class only,1305,989,146.80420556122772,7,1.9028578601299445e-28,ELN2022_table1_ELN2022_adverse,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_adverse
+class + AGE + SEX + cohort,1305,989,166.54138545519527,7,1.3450175352662036e-32,ELN2022_table1_ELN2022_adverse,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_adverse
+class + AGE + SEX (treatment-known),1190,912,165.90076910731295,7,1.8352795067790093e-32,ELN2022_table1_ELN2022_adverse,"ELN2022 (Table 1 definition, RiskStrat_final, n=3,311)",ELN2022_adverse
+class only,1287,971,136.14329292110415,7,3.263655765964524e-26,ELN2022_s6_ELN2022_adverse,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_adverse
+class + AGE + SEX + cohort,1287,971,156.1167177184052,7,2.1043092728382598e-30,ELN2022_s6_ELN2022_adverse,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_adverse
+class + AGE + SEX (treatment-known),1172,894,155.2786749293773,7,3.1573285500310935e-30,ELN2022_s6_ELN2022_adverse,"ELN2022 (S6 definition, is_AML_flag, n=3,217)",ELN2022_adverse
+class only,291,57,5.706423895674675,5,0.33584105498585315,IPSSM_bernard_IPSSM_Very-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-Low
+class + AGE + SEX,291,57,3.594933492417738,5,0.6090741659365683,IPSSM_bernard_IPSSM_Very-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-Low
+class + AGE + SEX + TG (treatment-known),287,55,2.061497531431428,5,0.8405719278934092,IPSSM_bernard_IPSSM_Very-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-Low
+class only,495,92,5.362671591227468,5,0.37323946717096396,IPSSM_table1_IPSSM_Very-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-Low
+class + AGE + SEX + cohort,495,92,5.062679295957082,5,0.4082787528692373,IPSSM_table1_IPSSM_Very-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-Low
+class + AGE + SEX + TG (treatment-known),287,55,2.061497531431428,5,0.8405719278934092,IPSSM_table1_IPSSM_Very-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-Low
+class only,703,240,19.070344209271752,6,0.004046467374819765,IPSSM_bernard_IPSSM_Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Low
+class + AGE + SEX,703,240,24.31889848299761,6,4.5620958046629716e-4,IPSSM_bernard_IPSSM_Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Low
+class + AGE + SEX + TG (treatment-known),657,214,25.927831019928817,6,2.2964078474749968e-4,IPSSM_bernard_IPSSM_Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Low
+class only,1124,355,20.120849377105515,7,0.0053144815549595326,IPSSM_table1_IPSSM_Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Low
+class + AGE + SEX + cohort,1124,355,27.342377439622396,7,2.891440278672188e-4,IPSSM_table1_IPSSM_Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Low
+class + AGE + SEX + TG (treatment-known),657,214,25.927831019928817,6,2.2964078474749968e-4,IPSSM_table1_IPSSM_Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Low
+class only,243,97,5.11068673676948,6,0.529697230622573,IPSSM_bernard_IPSSM_Moderate-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-Low
+class + AGE + SEX,243,97,5.688863215665833,6,0.458930096759972,IPSSM_bernard_IPSSM_Moderate-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-Low
+class + AGE + SEX + TG (treatment-known),226,93,5.151176654798746,6,0.5245751097036977,IPSSM_bernard_IPSSM_Moderate-Low,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-Low
+class only,369,133,4.809099165576072,6,0.5685205395679663,IPSSM_table1_IPSSM_Moderate-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-Low
+class + AGE + SEX + cohort,369,133,6.42958099475095,6,0.3768254939736372,IPSSM_table1_IPSSM_Moderate-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-Low
+class + AGE + SEX + TG (treatment-known),226,93,5.151176654798746,6,0.5245751097036977,IPSSM_table1_IPSSM_Moderate-Low,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-Low
+class only,235,138,5.640277574878837,6,0.4646669578733687,IPSSM_bernard_IPSSM_Moderate-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-High
+class + AGE + SEX,235,138,5.660628194796118,6,0.4622590292302574,IPSSM_bernard_IPSSM_Moderate-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-High
+class + AGE + SEX + TG (treatment-known),217,124,6.280392447119539,6,0.39252445259520563,IPSSM_bernard_IPSSM_Moderate-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Moderate-High
+class only,347,176,17.72875350836466,7,0.013255628330359301,IPSSM_table1_IPSSM_Moderate-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-High
+class + AGE + SEX + cohort,347,176,13.97789213967394,7,0.05157596312136586,IPSSM_table1_IPSSM_Moderate-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-High
+class + AGE + SEX + TG (treatment-known),217,124,6.280392447119539,6,0.39252445259520563,IPSSM_table1_IPSSM_Moderate-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Moderate-High
+class only,337,224,9.080263145115168,7,0.24694475292194087,IPSSM_bernard_IPSSM_High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_High
+class + AGE + SEX,337,224,11.619081139901027,7,0.11380215451362598,IPSSM_bernard_IPSSM_High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_High
+class + AGE + SEX + TG (treatment-known),323,213,11.403671141817767,7,0.12195464919410812,IPSSM_bernard_IPSSM_High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_High
+class only,580,368,12.738637050578745,8,0.12116429453484022,IPSSM_table1_IPSSM_High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_High
+class + AGE + SEX + cohort,580,368,14.844804589489286,8,0.06223432155941387,IPSSM_table1_IPSSM_High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_High
+class + AGE + SEX + TG (treatment-known),323,213,11.403671141817767,7,0.12195464919410812,IPSSM_table1_IPSSM_High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_High
+class only,432,330,31.378727880435235,8,1.2028219986071116e-4,IPSSM_bernard_IPSSM_Very-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-High
+class + AGE + SEX,432,330,39.143675741860534,8,4.622678375750217e-6,IPSSM_bernard_IPSSM_Very-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-High
+class + AGE + SEX + TG (treatment-known),417,316,43.037292899328804,8,8.643379134751318e-7,IPSSM_bernard_IPSSM_Very-High,"IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241)",IPSSM_Very-High
+class only,562,417,32.208013620715974,8,8.547984693269622e-5,IPSSM_table1_IPSSM_Very-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-High
+class + AGE + SEX + cohort,562,417,43.00196638778925,8,8.776804924534325e-7,IPSSM_table1_IPSSM_Very-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-High
+class + AGE + SEX + TG (treatment-known),417,316,43.037292899328804,8,8.643379134751318e-7,IPSSM_table1_IPSSM_Very-High,"IPSS-M individual, Table-1 definition incl. Kewan (n=3,477)",IPSSM_Very-High
+class only,1142,785,59.50164785180641,8,5.837216065033438e-10,IPSSM_pooled_VH_H_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Very-High + High (n=1,142)"
+class + AGE + SEX + cohort,1142,785,72.3677290188225,8,1.6573635520139432e-12,IPSSM_pooled_VH_H_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Very-High + High (n=1,142)"
+class + AGE + SEX + TG (treatment-known),740,529,59.14478094952301,8,6.856981186597342e-10,IPSSM_pooled_VH_H_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Very-High + High (n=1,142)"
+class only,1619,447,18.334963730836535,7,0.010546736319924145,IPSSM_pooled_L_VL_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Low + Very-Low (n=1,619)"
+class + AGE + SEX + cohort,1619,447,25.818117375921247,7,5.427755110584892e-4,IPSSM_pooled_L_VL_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Low + Very-Low (n=1,619)"
+class + AGE + SEX + TG (treatment-known),944,269,20.533296315783446,6,0.0022244300271880677,IPSSM_pooled_L_VL_table1,"IPSS-M pooled, Table-1 definition incl. Kewan","Low + Very-Low (n=1,619)"
+class only,769,554,49.145623672136026,8,5.961932117512353e-8,IPSSM_pooled_VH_H_bernard,"IPSS-M pooled, Bernard only",Very-High + High (n=769)
+class + AGE + SEX,769,554,59.60041812430063,8,5.582699563122905e-10,IPSSM_pooled_VH_H_bernard,"IPSS-M pooled, Bernard only",Very-High + High (n=769)
+class + AGE + SEX + TG (treatment-known),740,529,59.14478094952301,8,6.856981186597342e-10,IPSSM_pooled_VH_H_bernard,"IPSS-M pooled, Bernard only",Very-High + High (n=769)
+class only,994,297,17.103063456756445,6,0.008911841446698744,IPSSM_pooled_L_VL_bernard,"IPSS-M pooled, Bernard only",Low + Very-Low (n=994)
+class + AGE + SEX,994,297,20.591486580844958,6,0.0021717288063303536,IPSSM_pooled_L_VL_bernard,"IPSS-M pooled, Bernard only",Low + Very-Low (n=994)
+class + AGE + SEX + TG (treatment-known),944,269,20.533296315783446,6,0.0022244300271880677,IPSSM_pooled_L_VL_bernard,"IPSS-M pooled, Bernard only",Low + Very-Low (n=994)
+class only,264,194,27.907019684654642,6,9.78277008113931e-5,IPSSM_MDSAML_IPSSM_Very-High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Very-High
+class + AGE + SEX + cohort,264,194,28.384409501609525,6,7.952304605417297e-5,IPSSM_MDSAML_IPSSM_Very-High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Very-High
+class + AGE + SEX + TG (treatment-known),199,149,28.231633484638678,6,8.497839168300986e-5,IPSSM_MDSAML_IPSSM_Very-High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Very-High
+class only,159,102,5.3192961902163916,6,0.5035603976516208,IPSSM_MDSAML_IPSSM_High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_High
+class + AGE + SEX + cohort,159,102,5.058151179187803,6,0.5363767494377022,IPSSM_MDSAML_IPSSM_High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_High
+class + AGE + SEX + TG (treatment-known),79,56,2.3534962845216683,6,0.8844899824389906,IPSSM_MDSAML_IPSSM_High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_High
+class only,68,34,7.112778223850313,5,0.21238706751430053,IPSSM_MDSAML_IPSSM_Moderate-High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Moderate-High
+class + AGE + SEX + cohort,68,34,5.087061034110178,5,0.4053478822579703,IPSSM_MDSAML_IPSSM_Moderate-High,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Moderate-High
+class only,76,16,1.4064549461689069,3,0.7040223558897445,IPSSM_MDSAML_IPSSM_Low,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Low
+class + AGE + SEX + cohort,76,16,0.8523888521811642,3,0.8368995476587171,IPSSM_MDSAML_IPSSM_Low,"IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11)",IPSSM_Low

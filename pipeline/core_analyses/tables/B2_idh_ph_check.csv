@@ -1,0 +1,21 @@
+model,term,chisq,df,p
+IDH1 or IDH2 (n=all): class + AGE + disease3 + cohort,class,45.336348069030606,8,3.177348747055069e-7
+IDH1 or IDH2 (n=all): class + AGE + disease3 + cohort,AGE,4.750341701961869,1,0.02929247717194825
+IDH1 or IDH2 (n=all): class + AGE + disease3 + cohort,disease3,37.87369375402197,2,5.968042355249006e-9
+IDH1 or IDH2 (n=all): class + AGE + disease3 + cohort,cohort,36.87836152114831,2,9.816700582746799e-9
+IDH1 or IDH2 (n=all): class + AGE + disease3 + cohort,GLOBAL,59.52699664875579,13,6.382070570262544e-8
+IDH1-mutant: class + AGE + disease3 + cohort,class,31.065810459544096,8,1.367640466982193e-4
+IDH1-mutant: class + AGE + disease3 + cohort,AGE,3.6870757238131184,1,0.05483567689261137
+IDH1-mutant: class + AGE + disease3 + cohort,disease3,13.840199603253623,2,9.877313584155608e-4
+IDH1-mutant: class + AGE + disease3 + cohort,cohort,23.407918601728902,2,8.261046356892284e-6
+IDH1-mutant: class + AGE + disease3 + cohort,GLOBAL,39.630224892255214,13,1.5850580011637618e-4
+IDH2-mutant: class + AGE + disease3 + cohort,class,30.090549743749047,8,2.0372748484537387e-4
+IDH2-mutant: class + AGE + disease3 + cohort,AGE,1.3932057467761065,1,0.23786447094685953
+IDH2-mutant: class + AGE + disease3 + cohort,disease3,27.078836592764542,2,1.3179694563651422e-6
+IDH2-mutant: class + AGE + disease3 + cohort,cohort,17.889192001168613,2,1.3044015737058722e-4
+IDH2-mutant: class + AGE + disease3 + cohort,GLOBAL,43.31010655252594,13,3.9907658264010936e-5
+IDH-mutant within ELN2022-evaluable AML (S6 set): class + AGE + disease3 + cohort,class,3.6633937451497864,5,0.5988208286636933
+IDH-mutant within ELN2022-evaluable AML (S6 set): class + AGE + disease3 + cohort,AGE,1.7553134302219269,1,0.18521015211098982
+IDH-mutant within ELN2022-evaluable AML (S6 set): class + AGE + disease3 + cohort,disease3,7.0779316682681666,2,0.02904334719493454
+IDH-mutant within ELN2022-evaluable AML (S6 set): class + AGE + disease3 + cohort,cohort,1.1511461602241653,1,0.2833093466506865
+IDH-mutant within ELN2022-evaluable AML (S6 set): class + AGE + disease3 + cohort,GLOBAL,13.119101127350843,9,0.15729070710714235

@@ -1,0 +1,4 @@
+retained patients: 5497 (excluded 1683)
+features: 45 of 50
+dropped constant features: NPM1, inv.16., inv.3., t.6.9., t.8.21.
+row order verified: TRUE | values identical: TRUE

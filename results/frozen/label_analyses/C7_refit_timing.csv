@@ -1,0 +1,2 @@
+config,n_train,n_feat,bernoulli_min,em_iters_done,mean_sec_per_em_iter,last_elapsed_min,finished,timed_out
+LOCO_Kewan,5823,50,NA,0,NA,45,FALSE,FALSE

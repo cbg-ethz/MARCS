@@ -1,0 +1,156 @@
+"panel","class","feature","label","type","relative_frequency","size"
+1,"TP53-complex","NF1","NF1","Gene",1,3
+1,"TP53-complex","RUNX1","RUNX1","Gene",0.142060902664492,0.94094616639478
+1,"TP53-complex","SRSF2","SRSF2","Gene",0.0325003871237247,0.678000929096939
+1,"TP53-complex","TP53","TP53","Gene",1,3
+1,"TP53-complex","X.8","+8","Cytogenetic lesion",1,3
+1,"TP53-complex","complex","CK","Cytogenetic lesion",1,3
+1,"TP53-complex","X.17","-17","Cytogenetic lesion",1,3
+1,"TP53-complex","X.5","-5","Cytogenetic lesion",1,3
+1,"TP53-complex","X.7","-7","Cytogenetic lesion",1,3
+1,"TP53-complex","BM_BLASTS","Blasts","Hematological variable",0.601123289477834,2.0426958947468
+1,"TP53-complex","WBC","WBC","Hematological variable",0.354051894739657,1.44972454737518
+1,"TP53-complex","AGE","Age","Covariate",0.704509635855891,2.29082312605414
+2,"RUNX1/BCOR high-blast","ASXL1","ASXL1","Gene",0.562983494238555,1.95116038617253
+2,"RUNX1/BCOR high-blast","BCOR","BCOR","Gene",1,3
+2,"RUNX1/BCOR high-blast","CBL","CBL","Gene",0.484621309370988,1.76309114249037
+2,"RUNX1/BCOR high-blast","ETV6","ETV6","Gene",1,3
+2,"RUNX1/BCOR high-blast","GNAS","GNAS","Gene",1,3
+2,"RUNX1/BCOR high-blast","KRAS","KRAS","Gene",0.870813397129186,2.68995215311005
+2,"RUNX1/BCOR high-blast","RUNX1","RUNX1","Gene",1,3
+2,"RUNX1/BCOR high-blast","SRSF2","SRSF2","Gene",1,3
+2,"RUNX1/BCOR high-blast","STAG2","STAG2","Gene",1,3
+2,"RUNX1/BCOR high-blast","TET2","TET2","Gene",0.429173562837912,1.63001655081099
+2,"RUNX1/BCOR high-blast","IDH2","IDH2","Gene",1,3
+2,"RUNX1/BCOR high-blast","NRAS","NRAS","Gene",0.553058589870904,1.92734061569017
+2,"RUNX1/BCOR high-blast","CEBPA","CEBPA","Gene",0.333659730722154,1.40078335373317
+2,"RUNX1/BCOR high-blast","BM_BLASTS","Blasts","Hematological variable",0.546147442419758,1.91075386180742
+2,"RUNX1/BCOR high-blast","HB","Hb","Hematological variable",0.801741580227942,2.52417979254706
+2,"RUNX1/BCOR high-blast","WBC","WBC","Hematological variable",0.486550905953408,1.76772217428818
+2,"RUNX1/BCOR high-blast","SEX","Sex","Covariate",1,3
+3,"spliceosome–chromatin myelodysplasia-related","ASXL1","ASXL1","Gene",0.149390461253297,0.958537107007913
+3,"spliceosome–chromatin myelodysplasia-related","BCOR","BCOR","Gene",0.776129854739375,2.4627116513745
+3,"spliceosome–chromatin myelodysplasia-related","DNMT3A","DNMT3A","Gene",0.460475960139589,1.70514230433501
+3,"spliceosome–chromatin myelodysplasia-related","EZH2","EZH2","Gene",0.214756837569255,1.11541641016621
+3,"spliceosome–chromatin myelodysplasia-related","GATA2","GATA2","Gene",0.836220578045019,2.60692938730804
+3,"spliceosome–chromatin myelodysplasia-related","GNAS","GNAS","Gene",0.156078860898138,0.974589266155531
+3,"spliceosome–chromatin myelodysplasia-related","IDH1","IDH1","Gene",0.868228157384784,2.68374757772348
+3,"spliceosome–chromatin myelodysplasia-related","MPL","MPL","Gene",0.0795180722891566,0.790843373493976
+3,"spliceosome–chromatin myelodysplasia-related","PTPN11","PTPN11","Gene",0.57073148336405,1.96975556007372
+3,"spliceosome–chromatin myelodysplasia-related","RUNX1","RUNX1","Gene",0.737039065352318,2.36889375684556
+3,"spliceosome–chromatin myelodysplasia-related","SF3B1","SF3B1","Gene",0.147048177168659,0.952915625204782
+3,"spliceosome–chromatin myelodysplasia-related","SRSF2","SRSF2","Gene",0.140114945029969,0.936275868071926
+3,"spliceosome–chromatin myelodysplasia-related","STAG2","STAG2","Gene",0.22913131565357,1.14991515756857
+3,"spliceosome–chromatin myelodysplasia-related","TET2","TET2","Gene",0.195820445877277,1.06996907010546
+3,"spliceosome–chromatin myelodysplasia-related","U2AF1","U2AF1","Gene",0.281153184165232,1.27476764199656
+3,"spliceosome–chromatin myelodysplasia-related","IDH2","IDH2","Gene",0.402021308373992,1.56485114009758
+3,"spliceosome–chromatin myelodysplasia-related","NRAS","NRAS","Gene",1,3
+3,"spliceosome–chromatin myelodysplasia-related","FLT3","FLT3","Gene",0.484872895387045,1.76369494892891
+3,"spliceosome–chromatin myelodysplasia-related","X.8","+8","Cytogenetic lesion",0.775127116002814,2.46030507840675
+3,"spliceosome–chromatin myelodysplasia-related","complex","CK","Cytogenetic lesion",0.0519075538210903,0.724578129170617
+3,"spliceosome–chromatin myelodysplasia-related","X.17","-17","Cytogenetic lesion",0.0124335726745365,0.629840574418888
+3,"spliceosome–chromatin myelodysplasia-related","X.7","-7","Cytogenetic lesion",0.338308837888552,1.41194121093252
+3,"spliceosome–chromatin myelodysplasia-related","inv.3.","inv(3)","Cytogenetic lesion",1,3
+3,"spliceosome–chromatin myelodysplasia-related","t.6.9.","t(6;9)","Cytogenetic lesion",0.102096698482241,0.845032076357378
+3,"spliceosome–chromatin myelodysplasia-related","t.9.22.","t(9;22)","Cytogenetic lesion",1,3
+3,"spliceosome–chromatin myelodysplasia-related","PLT","PLT","Hematological variable",0.35687139025684,1.45649133661642
+3,"spliceosome–chromatin myelodysplasia-related","WBC","WBC","Hematological variable",0.792811708832349,2.50274810119764
+3,"spliceosome–chromatin myelodysplasia-related","AGE","Age","Covariate",0.627471364657397,2.10593127517775
+3,"spliceosome–chromatin myelodysplasia-related","SEX","Sex","Covariate",0.776830860177947,2.46439406442707
+4,"U2AF1/ASXL1 dysplastic","ASXL1","ASXL1","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","CBL","CBL","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","CUX1","CUX1","Gene",0.81857536402991,2.56458087367178
+4,"U2AF1/ASXL1 dysplastic","EZH2","EZH2","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","MPL","MPL","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","PHF6","PHF6","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","RUNX1","RUNX1","Gene",0.741505968778696,2.37961432506887
+4,"U2AF1/ASXL1 dysplastic","SF3B1","SF3B1","Gene",0.131085525024919,0.914605260059805
+4,"U2AF1/ASXL1 dysplastic","STAG2","STAG2","Gene",0.542399977162106,1.90175994518906
+4,"U2AF1/ASXL1 dysplastic","TET2","TET2","Gene",0.372391727451762,1.49374014588423
+4,"U2AF1/ASXL1 dysplastic","U2AF1","U2AF1","Gene",1,3
+4,"U2AF1/ASXL1 dysplastic","ZRSR2","ZRSR2","Gene",0.748517112153476,2.39644106916834
+4,"U2AF1/ASXL1 dysplastic","X.8","+8","Cytogenetic lesion",0.782570718269166,2.478169723846
+4,"U2AF1/ASXL1 dysplastic","HB","Hb","Hematological variable",0.564637751100923,1.95513060264221
+4,"U2AF1/ASXL1 dysplastic","PLT","PLT","Hematological variable",0.596532056629211,2.03167693591011
+4,"U2AF1/ASXL1 dysplastic","SEX","Sex","Covariate",0.910600400015095,2.78544096003623
+5,"NPM1-mutant AML","BCOR","BCOR","Gene",0.0544061851242036,0.730574844298089
+5,"NPM1-mutant AML","DNMT3A","DNMT3A","Gene",1,3
+5,"NPM1-mutant AML","IDH1","IDH1","Gene",1,3
+5,"NPM1-mutant AML","NPM1","NPM1","Gene",1,3
+5,"NPM1-mutant AML","PTPN11","PTPN11","Gene",1,3
+5,"NPM1-mutant AML","RAD21","RAD21","Gene",1,3
+5,"NPM1-mutant AML","SRSF2","SRSF2","Gene",0.0641044179029662,0.753850602967119
+5,"NPM1-mutant AML","STAG2","STAG2","Gene",0.0666334819105369,0.759920356585289
+5,"NPM1-mutant AML","TET2","TET2","Gene",0.212316790713429,1.10956029771223
+5,"NPM1-mutant AML","IDH2","IDH2","Gene",0.622270742358079,2.09344978165939
+5,"NPM1-mutant AML","NRAS","NRAS","Gene",0.680781906566697,2.23387657576007
+5,"NPM1-mutant AML","FLT3","FLT3","Gene",1,3
+5,"NPM1-mutant AML","HB","Hb","Hematological variable",0.553597042042521,1.92863290090205
+5,"NPM1-mutant AML","PLT","PLT","Hematological variable",0.363214329366534,1.47171439047968
+5,"NPM1-mutant AML","WBC","WBC","Hematological variable",1,3
+5,"NPM1-mutant AML","AGE","Age","Covariate",0.487504009079022,1.77000962178965
+5,"NPM1-mutant AML","SEX","Sex","Covariate",0.573966620805168,1.9775198899324
+6,"oligomutated MDS/AML","BCOR","BCOR","Gene",0.636978664416586,2.12874879459981
+6,"oligomutated MDS/AML","DNMT3A","DNMT3A","Gene",0.405998059122126,1.5743953418931
+6,"oligomutated MDS/AML","ETV6","ETV6","Gene",0.308174740484429,1.33961937716263
+6,"oligomutated MDS/AML","GATA2","GATA2","Gene",0.179509303721489,1.03082232893157
+6,"oligomutated MDS/AML","IDH1","IDH1","Gene",0.396669966063348,1.55200791855204
+6,"oligomutated MDS/AML","RUNX1","RUNX1","Gene",0.125517003676471,0.901240808823529
+6,"oligomutated MDS/AML","SF3B1","SF3B1","Gene",0.124958102899279,0.89989944695827
+6,"oligomutated MDS/AML","SRSF2","SRSF2","Gene",0.0385501882872354,0.692520451889365
+6,"oligomutated MDS/AML","STAG2","STAG2","Gene",0.124414241085035,0.898594178604084
+6,"oligomutated MDS/AML","U2AF1","U2AF1","Gene",0.326490283613445,1.38357668067227
+6,"oligomutated MDS/AML","IDH2","IDH2","Gene",0.29766878342246,1.3144050802139
+6,"oligomutated MDS/AML","X.5","-5","Cytogenetic lesion",0.0877848483586069,0.810683636060657
+6,"oligomutated MDS/AML","X.7","-7","Cytogenetic lesion",0.141946676926585,0.940672024623803
+6,"oligomutated MDS/AML","BM_BLASTS","Blasts","Hematological variable",0.369601597229401,1.48704383335056
+6,"oligomutated MDS/AML","PLT","PLT","Hematological variable",0.470596031033278,1.72943047447987
+6,"oligomutated MDS/AML","SEX","Sex","Covariate",0.785845588235294,2.48602941176471
+7,"rearrangement-defined AML","GATA2","GATA2","Gene",1,3
+7,"rearrangement-defined AML","JAK2","JAK2","Gene",0.103213447039921,0.84771227289581
+7,"rearrangement-defined AML","KIT","KIT","Gene",1,3
+7,"rearrangement-defined AML","PHF6","PHF6","Gene",0.0439201451905626,0.70540834845735
+7,"rearrangement-defined AML","RAD21","RAD21","Gene",0.433536173089926,1.64048681541582
+7,"rearrangement-defined AML","TET2","TET2","Gene",0.0576399431311598,0.738335863514783
+7,"rearrangement-defined AML","U2AF1","U2AF1","Gene",0.0208620689655172,0.650068965517241
+7,"rearrangement-defined AML","WT1","WT1","Gene",1,3
+7,"rearrangement-defined AML","NRAS","NRAS","Gene",0.84152027759705,2.61964866623292
+7,"rearrangement-defined AML","CEBPA","CEBPA","Gene",1,3
+7,"rearrangement-defined AML","FLT3","FLT3","Gene",0.395975340817963,1.55034081796311
+7,"rearrangement-defined AML","X.8","+8","Cytogenetic lesion",0.475460237360994,1.74110456966639
+7,"rearrangement-defined AML","complex","CK","Cytogenetic lesion",0.0260523519752729,0.662525644740655
+7,"rearrangement-defined AML","X.17","-17","Cytogenetic lesion",0.00869873705122747,0.620876968922946
+7,"rearrangement-defined AML","inv.16.","inv(16)","Cytogenetic lesion",1,3
+7,"rearrangement-defined AML","t.6.9.","t(6;9)","Cytogenetic lesion",1,3
+7,"rearrangement-defined AML","t.8.21.","t(8;21)","Cytogenetic lesion",1,3
+7,"rearrangement-defined AML","t.9.11.","t(9;11)","Cytogenetic lesion",1,3
+7,"rearrangement-defined AML","t.v.11.","t(v;11)","Cytogenetic lesion",1,3
+7,"rearrangement-defined AML","BM_BLASTS","Blasts","Hematological variable",1,3
+7,"rearrangement-defined AML","WBC","WBC","Hematological variable",0.907510128132655,2.77802430751837
+7,"rearrangement-defined AML","AGE","Age","Covariate",0.339372686538087,1.41449444769141
+8,"low-blast myelodysplastic/CMML-like","CBL","CBL","Gene",0.817260787992495,2.56142589118199
+8,"low-blast myelodysplastic/CMML-like","CUX1","CUX1","Gene",1,3
+8,"low-blast myelodysplastic/CMML-like","KRAS","KRAS","Gene",1,3
+8,"low-blast myelodysplastic/CMML-like","RUNX1","RUNX1","Gene",0.121794871794872,0.892307692307692
+8,"low-blast myelodysplastic/CMML-like","SRSF2","SRSF2","Gene",0.471854304635762,1.73245033112583
+8,"low-blast myelodysplastic/CMML-like","TET2","TET2","Gene",1,3
+8,"low-blast myelodysplastic/CMML-like","ZRSR2","ZRSR2","Gene",1,3
+8,"low-blast myelodysplastic/CMML-like","HB","Hb","Hematological variable",1,3
+8,"low-blast myelodysplastic/CMML-like","WBC","WBC","Hematological variable",0.38578775220681,1.52589060529634
+8,"low-blast myelodysplastic/CMML-like","AGE","Age","Covariate",1,3
+8,"low-blast myelodysplastic/CMML-like","SEX","Sex","Covariate",0.880927291886196,2.71422550052687
+9,"SF3B1-dominant low-blast MDS","ASXL1","ASXL1","Gene",0.108026604899388,0.859263851758532
+9,"SF3B1-dominant low-blast MDS","CUX1","CUX1","Gene",0.398515147886481,1.55643635492755
+9,"SF3B1-dominant low-blast MDS","DNMT3A","DNMT3A","Gene",0.328041607629389,1.38729985831053
+9,"SF3B1-dominant low-blast MDS","JAK2","JAK2","Gene",1,3
+9,"SF3B1-dominant low-blast MDS","SF3B1","SF3B1","Gene",1,3
+9,"SF3B1-dominant low-blast MDS","SRSF2","SRSF2","Gene",0.0360361860669949,0.686486846560788
+9,"SF3B1-dominant low-blast MDS","STAG2","STAG2","Gene",0.0330077437904182,0.679218585097004
+9,"SF3B1-dominant low-blast MDS","TET2","TET2","Gene",0.258601450459617,1.22064348110308
+9,"SF3B1-dominant low-blast MDS","complex","CK","Cytogenetic lesion",0.027634591137377,0.666323018729705
+9,"SF3B1-dominant low-blast MDS","X.7","-7","Cytogenetic lesion",0.0258906931259219,0.662137663502212
+9,"SF3B1-dominant low-blast MDS","HB","Hb","Hematological variable",0.704188871417413,2.29005329140179
+9,"SF3B1-dominant low-blast MDS","PLT","PLT","Hematological variable",1,3
+9,"SF3B1-dominant low-blast MDS","WBC","WBC","Hematological variable",0.569368962389897,1.96648550973575
+9,"SF3B1-dominant low-blast MDS","AGE","Age","Covariate",0.957942044222181,2.89906090613323
+9,"SF3B1-dominant low-blast MDS","SEX","Sex","Covariate",0.71886231326574,2.32526955183778

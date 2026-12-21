@@ -1,0 +1,16 @@
+inside,class,ICC,n
+FALSE,RUNX1/BCOR high-blast,AML-TP53,3
+FALSE,RUNX1/BCOR high-blast,MDS/AML-TP53,1
+FALSE,spliceosome–chromatin myelodysplasia-related,AML-TP53,14
+FALSE,spliceosome–chromatin myelodysplasia-related,MDS/AML-TP53,1
+FALSE,U2AF1/ASXL1 dysplastic,MDS-TP53,3
+FALSE,oligomutated MDS/AML,AML-TP53,12
+FALSE,oligomutated MDS/AML,MDS-TP53,11
+FALSE,oligomutated MDS/AML,MDS/AML-TP53,18
+FALSE,rearrangement-defined AML,AML-TP53,4
+FALSE,low-blast myelodysplastic/CMML-like,MDS-TP53,1
+FALSE,low-blast myelodysplastic/CMML-like,MDS/AML-TP53,1
+FALSE,SF3B1-dominant low-blast MDS,MDS-TP53,2
+TRUE,TP53-complex,AML-TP53,175
+TRUE,TP53-complex,MDS-TP53,140
+TRUE,TP53-complex,MDS/AML-TP53,82

@@ -1,0 +1,83 @@
+definition,category,n,total,note
+ELN2022 | Table 1,ELN2022_favorable,749,3311,"RiskStrat_final on ELN-eligible (PD id or WHO2016 AML) minus the 352 ELN2024-scored; n=3,311 (681/1,251/1,379)"
+ELN2022 | Table 1,ELN2022_intermediate,1257,3311,"RiskStrat_final on ELN-eligible (PD id or WHO2016 AML) minus the 352 ELN2024-scored; n=3,311 (681/1,251/1,379)"
+ELN2022 | Table 1,ELN2022_adverse,1305,3311,"RiskStrat_final on ELN-eligible (PD id or WHO2016 AML) minus the 352 ELN2024-scored; n=3,311 (681/1,251/1,379)"
+ELN2022 | old Fig 4a-c / new Supp Fig 9,ELN2022_favorable,749,3311,"rule-based ELN2022 proxy on the same 3,311 (681/1,196/1,434); 94 non-AML-flagged Tazi pts get proxy instead of matrix label"
+ELN2022 | old Fig 4a-c / new Supp Fig 9,ELN2022_intermediate,1202,3311,"rule-based ELN2022 proxy on the same 3,311 (681/1,196/1,434); 94 non-AML-flagged Tazi pts get proxy instead of matrix label"
+ELN2022 | old Fig 4a-c / new Supp Fig 9,ELN2022_adverse,1360,3311,"rule-based ELN2022 proxy on the same 3,311 (681/1,196/1,434); 94 non-AML-flagged Tazi pts get proxy instead of matrix label"
+ELN2022 | Supp Table S6 (added value),ELN2022_favorable,749,3217,"same minus 94 non-AML-flagged Tazi pts (is_AML_flag): n=3,217"
+ELN2022 | Supp Table S6 (added value),ELN2022_intermediate,1181,3217,"same minus 94 non-AML-flagged Tazi pts (is_AML_flag): n=3,217"
+ELN2022 | Supp Table S6 (added value),ELN2022_adverse,1287,3217,"same minus 94 non-AML-flagged Tazi pts (is_AML_flag): n=3,217"
+"ELN2022 | old Fig 2A header (4,547)",ELN2022_adverse,1330,4547,"matrix column ELN2022_IPSSM (all cohorts incl. Bernard/Kewan ELN2022-labelled) minus 352: n=4,547"
+"ELN2022 | old Fig 2A header (4,547)",ELN2022_favorable,358,4547,"matrix column ELN2022_IPSSM (all cohorts incl. Bernard/Kewan ELN2022-labelled) minus 352: n=4,547"
+"ELN2022 | old Fig 2A header (4,547)",ELN2022_intermediate,2859,4547,"matrix column ELN2022_IPSSM (all cohorts incl. Bernard/Kewan ELN2022-labelled) minus 352: n=4,547"
+"ELN2022 | RiskStrat_final, all cohorts",ELN2022_adverse,2332,4929,"all patients carrying an ELN2022 label in RiskStrat_final (incl. 352 ELN2024-scored and non-AML-flagged Kewan): n=4,929; after <10/class trimming per stratum -> 724/1,760/2,425 = 4,909 (old Supp Fig 8 shows 717/1,712/2,459 = 4,888: NOT exactly reproducible)"
+"ELN2022 | RiskStrat_final, all cohorts",ELN2022_favorable,820,4929,"all patients carrying an ELN2022 label in RiskStrat_final (incl. 352 ELN2024-scored and non-AML-flagged Kewan): n=4,929; after <10/class trimming per stratum -> 724/1,760/2,425 = 4,909 (old Supp Fig 8 shows 717/1,712/2,459 = 4,888: NOT exactly reproducible)"
+"ELN2022 | RiskStrat_final, all cohorts",ELN2022_intermediate,1777,4929,"all patients carrying an ELN2022 label in RiskStrat_final (incl. 352 ELN2024-scored and non-AML-flagged Kewan): n=4,929; after <10/class trimming per stratum -> 724/1,760/2,425 = 4,909 (old Supp Fig 8 shows 717/1,712/2,459 = 4,888: NOT exactly reproducible)"
+ELN2022 | ELN2022_plot (is_AML_flag),ELN2022_adverse,1843,4116,"proxy for all AML-flagged patients, all cohorts: n=4,116"
+ELN2022 | ELN2022_plot (is_AML_flag),ELN2022_favorable,819,4116,"proxy for all AML-flagged patients, all cohorts: n=4,116"
+ELN2022 | ELN2022_plot (is_AML_flag),ELN2022_intermediate,1454,4116,"proxy for all AML-flagged patients, all cohorts: n=4,116"
+ELN2022 | Use_ELN2022 (master),ELN2022_adverse,1839,4108,"May-run cindex_summary subset (n=4,108; 4,110 in the May CSV)"
+ELN2022 | Use_ELN2022 (master),ELN2022_favorable,816,4108,"May-run cindex_summary subset (n=4,108; 4,110 in the May CSV)"
+ELN2022 | Use_ELN2022 (master),ELN2022_intermediate,1453,4108,"May-run cindex_summary subset (n=4,108; 4,110 in the May CSV)"
+ELN2024 | patients_3scores.csv (352),ELN2024_favorable,181,352,all 352 Tazi patients with ELN2024 less-intensive scores (Table 1 181/119/52)
+ELN2024 | patients_3scores.csv (352),ELN2024_intermediate,119,352,all 352 Tazi patients with ELN2024 less-intensive scores (Table 1 181/119/52)
+ELN2024 | patients_3scores.csv (352),ELN2024_adverse,52,352,all 352 Tazi patients with ELN2024 less-intensive scores (Table 1 181/119/52)
+ELN2024 | Use_ELN2024 Mac run (324),ELN2024_adverse,45,324,the 352 restricted to is_AML_flag: n=324 (Supp Table S6 row 2); 28 are not AML-flagged
+ELN2024 | Use_ELN2024 Mac run (324),ELN2024_favorable,167,324,the 352 restricted to is_AML_flag: n=324 (Supp Table S6 row 2); 28 are not AML-flagged
+ELN2024 | Use_ELN2024 Mac run (324),ELN2024_intermediate,112,324,the 352 restricted to is_AML_flag: n=324 (Supp Table S6 row 2); 28 are not AML-flagged
+"ELN2024 | Use_ELN2024 (master, 8)",ELN2024_adverse,2,8,master-table coding: only 8 (TreatmentGroup non-intensive AML)
+"ELN2024 | Use_ELN2024 (master, 8)",ELN2024_favorable,3,8,master-table coding: only 8 (TreatmentGroup non-intensive AML)
+"ELN2024 | Use_ELN2024 (master, 8)",ELN2024_intermediate,3,8,master-table coding: only 8 (TreatmentGroup non-intensive AML)
+"IPSS-M | Table 1 (3,477)",IPSSM_Very-Low,495,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | Table 1 (3,477)",IPSSM_Low,1124,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | Table 1 (3,477)",IPSSM_Moderate-Low,369,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | Table 1 (3,477)",IPSSM_Moderate-High,347,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | Table 1 (3,477)",IPSSM_High,580,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | Table 1 (3,477)",IPSSM_Very-High,562,3477,"Bernard matrix category (2,241) + Kewan non-ELN-eligible IPSSM_risk (1,236)"
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_Very-Low,291,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_Low,703,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_Moderate-Low,243,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_Moderate-High,235,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_High,337,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Fig 2A / Bernard matrix (2,241)",IPSSM_Very-High,432,2241,ELN2022_IPSSM matrix column IPSS-M categories (Bernard only; 40 IPSSM_NA excluded)
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_Very-Low,287,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_Low,693,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_Moderate-Low,231,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_Moderate-High,234,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_High,329,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | old Supp Fig 8 individual strata (2,188)",IPSSM_Very-High,414,2188,"Bernard matrix category, classes with <10 patients in the stratum omitted (generate_figures.R build_eln_grid min_cluster_n=10)"
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_Very-Low,291,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_Low,699,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_Moderate-Low,242,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_Moderate-High,230,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_High,329,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 categorical/continuous (2,201)",IPSSM_Very-High,410,2201,!is_AML_flag & IPSSM_risk & IPSSM_score non-NA & Bernard source (B_run_analysis.R)
+"IPSS-M | S6 extended (2,902)",IPSSM_Very-Low,443,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | S6 extended (2,902)",IPSSM_Low,962,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | S6 extended (2,902)",IPSSM_Moderate-Low,298,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | S6 extended (2,902)",IPSSM_Moderate-High,286,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | S6 extended (2,902)",IPSSM_High,436,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | S6 extended (2,902)",IPSSM_Very-High,477,2902,"!is_AML_flag & IPSSM_risk & IPSSM_score non-NA, Bernard + Kewan"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_Very-Low,496,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_Low,1124,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_Moderate-Low,372,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_Moderate-High,347,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_High,592,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | IPSSM_risk (3,598)",IPSSM_Very-High,667,3598,"all patients with an IPSS-M category in the master table (Bernard 2,241 + Kewan 1,357, incl. 658 AML-flagged Kewan)"
+"IPSS-M | pooled VH/High, RiskStrat_final",IPSSM_High,329,739,"Bernard only (432+337=769); old Fig 4d n=1,142 = Table 1 High+VH incl. Kewan (580+562) — not RiskStrat_final"
+"IPSS-M | pooled VH/High, RiskStrat_final",IPSSM_Very-High,410,739,"Bernard only (432+337=769); old Fig 4d n=1,142 = Table 1 High+VH incl. Kewan (580+562) — not RiskStrat_final"
+"IPSS-M | pooled VH/High, Table-1 definition (1,142)",IPSSM_High,580,1142,"Bernard matrix + Kewan non-ELN-eligible: 580 High + 562 VH = 1,142 = old Fig 4d"
+"IPSS-M | pooled VH/High, Table-1 definition (1,142)",IPSSM_Very-High,562,1142,"Bernard matrix + Kewan non-ELN-eligible: 580 High + 562 VH = 1,142 = old Fig 4d"
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2022_adverse,2332,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2022_favorable,820,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2022_intermediate,1777,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2024_adverse,2,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2024_favorable,3,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",ELN2024_intermediate,3,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_High,329,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_Low,701,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_Moderate-High,230,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_Moderate-Low,242,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_Very-High,410,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)
+"Pooled | RiskStrat_final != IPSSM_NA (7,140)",IPSSM_Very-Low,291,7140,old Supp Fig 10/12 training model; 12 levels (incl. 8 ELN2024)

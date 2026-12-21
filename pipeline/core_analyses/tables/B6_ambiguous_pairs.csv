@@ -1,0 +1,45 @@
+class,second,n
+SF3B1-dominant low-blast MDS,oligomutated MDS/AML,123
+oligomutated MDS/AML,SF3B1-dominant low-blast MDS,41
+rearrangement-defined AML,oligomutated MDS/AML,39
+rearrangement-defined AML,spliceosome–chromatin myelodysplasia-related,32
+spliceosome–chromatin myelodysplasia-related,rearrangement-defined AML,26
+spliceosome–chromatin myelodysplasia-related,oligomutated MDS/AML,19
+low-blast myelodysplastic/CMML-like,SF3B1-dominant low-blast MDS,18
+oligomutated MDS/AML,spliceosome–chromatin myelodysplasia-related,17
+oligomutated MDS/AML,rearrangement-defined AML,11
+low-blast myelodysplastic/CMML-like,RUNX1/BCOR high-blast,11
+low-blast myelodysplastic/CMML-like,oligomutated MDS/AML,10
+NPM1-mutant AML,spliceosome–chromatin myelodysplasia-related,8
+oligomutated MDS/AML,U2AF1/ASXL1 dysplastic,8
+RUNX1/BCOR high-blast,spliceosome–chromatin myelodysplasia-related,7
+oligomutated MDS/AML,TP53-complex,6
+SF3B1-dominant low-blast MDS,U2AF1/ASXL1 dysplastic,6
+TP53-complex,oligomutated MDS/AML,5
+RUNX1/BCOR high-blast,low-blast myelodysplastic/CMML-like,5
+spliceosome–chromatin myelodysplasia-related,NPM1-mutant AML,5
+U2AF1/ASXL1 dysplastic,SF3B1-dominant low-blast MDS,5
+SF3B1-dominant low-blast MDS,low-blast myelodysplastic/CMML-like,5
+spliceosome–chromatin myelodysplasia-related,RUNX1/BCOR high-blast,4
+spliceosome–chromatin myelodysplasia-related,U2AF1/ASXL1 dysplastic,4
+U2AF1/ASXL1 dysplastic,oligomutated MDS/AML,4
+RUNX1/BCOR high-blast,oligomutated MDS/AML,3
+oligomutated MDS/AML,NPM1-mutant AML,3
+rearrangement-defined AML,TP53-complex,3
+TP53-complex,SF3B1-dominant low-blast MDS,2
+TP53-complex,rearrangement-defined AML,2
+spliceosome–chromatin myelodysplasia-related,TP53-complex,2
+U2AF1/ASXL1 dysplastic,spliceosome–chromatin myelodysplasia-related,2
+NPM1-mutant AML,rearrangement-defined AML,2
+oligomutated MDS/AML,RUNX1/BCOR high-blast,2
+oligomutated MDS/AML,low-blast myelodysplastic/CMML-like,2
+SF3B1-dominant low-blast MDS,RUNX1/BCOR high-blast,2
+SF3B1-dominant low-blast MDS,spliceosome–chromatin myelodysplasia-related,2
+TP53-complex,RUNX1/BCOR high-blast,1
+TP53-complex,low-blast myelodysplastic/CMML-like,1
+TP53-complex,spliceosome–chromatin myelodysplasia-related,1
+U2AF1/ASXL1 dysplastic,TP53-complex,1
+U2AF1/ASXL1 dysplastic,low-blast myelodysplastic/CMML-like,1
+low-blast myelodysplastic/CMML-like,U2AF1/ASXL1 dysplastic,1
+low-blast myelodysplastic/CMML-like,rearrangement-defined AML,1
+low-blast myelodysplastic/CMML-like,spliceosome–chromatin myelodysplasia-related,1

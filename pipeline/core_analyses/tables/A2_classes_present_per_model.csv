@@ -1,0 +1,9 @@
+key,n,events,classes_present,classes_absent,class_counts
+AML_ELN2022_3217,3217,1931,9,,TP53-complex=259; RUNX1/BCOR=150; Spliceosome-chromatin=738; U2AF1/ASXL1=12; NPM1-mutant AML=1046; Oligomutated=228; Rearrangement-defined AML=775; CMML-like=7; SF3B1-dominant=2
+AML_ELN2022_3311,3311,2003,9,,TP53-complex=277; RUNX1/BCOR=162; Spliceosome-chromatin=748; U2AF1/ASXL1=21; NPM1-mutant AML=1046; Oligomutated=257; Rearrangement-defined AML=776; CMML-like=13; SF3B1-dominant=11
+AML_ELN2024_324,324,315,9,,TP53-complex=42; RUNX1/BCOR=37; Spliceosome-chromatin=107; U2AF1/ASXL1=2; NPM1-mutant AML=87; Oligomutated=22; Rearrangement-defined AML=25; CMML-like=1; SF3B1-dominant=1
+MDS_IPSSMcat_2201,2201,1061,8,NPM1-mutant AML,TP53-complex=229; RUNX1/BCOR=180; Spliceosome-chromatin=22; U2AF1/ASXL1=233; Oligomutated=509; Rearrangement-defined AML=1; CMML-like=307; SF3B1-dominant=720
+MDS_IPSSMcont_2201,2201,1061,8,NPM1-mutant AML,TP53-complex=229; RUNX1/BCOR=180; Spliceosome-chromatin=22; U2AF1/ASXL1=233; Oligomutated=509; Rearrangement-defined AML=1; CMML-like=307; SF3B1-dominant=720
+MDS_IPSSMcat_2902,2902,1292,8,NPM1-mutant AML,TP53-complex=262; RUNX1/BCOR=229; Spliceosome-chromatin=27; U2AF1/ASXL1=300; Oligomutated=656; Rearrangement-defined AML=2; CMML-like=394; SF3B1-dominant=1032
+MDS_IPSSMcont_2902,2902,1292,8,NPM1-mutant AML,TP53-complex=262; RUNX1/BCOR=229; Spliceosome-chromatin=27; U2AF1/ASXL1=300; Oligomutated=656; Rearrangement-defined AML=2; CMML-like=394; SF3B1-dominant=1032
+POOLED_7140,7140,3887,9,,TP53-complex=613; RUNX1/BCOR=471; Spliceosome-chromatin=912; U2AF1/ASXL1=359; NPM1-mutant AML=1145; Oligomutated=1071; Rearrangement-defined AML=870; CMML-like=510; SF3B1-dominant=1189

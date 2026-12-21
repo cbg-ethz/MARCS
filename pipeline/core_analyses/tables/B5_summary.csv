@@ -1,0 +1,2 @@
+n_overlap,n_cox,events,ARI,AMI,NMI,pct_reclassified,n_reclassified,crosstab_identical_to_27oct,OS_differs_from_master_n,n_bernard_groups,n_marcs_classes
+2279,2279,1115,0.2539953218694383,0.2866309043980513,0.2945002688806492,36.59499780605528,834,TRUE,0,18,9

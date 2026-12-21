@@ -1,0 +1,9 @@
+"refit_class","matched_frozen","profile_correlation","max_abs_prevalence_diff"
+"1","U2AF1/ASXL1 dysplastic",0.999474921475917,0.0266169271694133
+"2","spliceosome–chromatin myelodysplasia-related",0.996238884254193,0.104599160777385
+"3","SRSF2-dominant",0.983603510838873,0.28791770777386
+"4","oligomutated MDS/AML",0.95582649356564,0.331739168456135
+"5","SF3B1-dominant low-blast MDS",0.999740326042648,0.027359241307193
+"6","TP53-complex",0.999559144015029,0.0314909653615172
+"7","fusion-enriched AML",0.992950401996372,0.13062599900917
+"8","TET2-dominant low-blast",0.996333074870563,0.0850373031224095

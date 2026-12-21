@@ -1,0 +1,25 @@
+grp3,variable,n,median,q1,q3
+secondary-type AML,"Haemoglobin, g/dL",122,8.7999954,7.79999944775,9.599999625
+TET2-dominant,"Haemoglobin, g/dL",234,11.3,9.5,13
+other classes,"Haemoglobin, g/dL",171,9.2,8,10.9
+SRSF2-dominant,"Haemoglobin, g/dL",453,9.8,8.7,11
+secondary-type AML,"Platelets, 10^9/L",122,39,21,66.75
+TET2-dominant,"Platelets, 10^9/L",234,100,63,136.75
+other classes,"Platelets, 10^9/L",171,86,40.5,152
+SRSF2-dominant,"Platelets, 10^9/L",453,72,36,122
+secondary-type AML,"WBC, 10^9/L",122,14.45,4.425,38.785
+TET2-dominant,"WBC, 10^9/L",234,4.595,3.2,8.1
+other classes,"WBC, 10^9/L",171,6,2.715,23.245
+SRSF2-dominant,"WBC, 10^9/L",453,4.5,2.5,12.5
+SRSF2-dominant,"Monocytes, 10^9/L",151,0.19,0.07,0.535
+TET2-dominant,"Monocytes, 10^9/L",125,0.94,0.399,1.48
+other classes,"Monocytes, 10^9/L",53,0.4,0.18,0.7
+secondary-type AML,"Monocytes, 10^9/L",1,0,0,0
+secondary-type AML,"Marrow blasts, %",122,60.5,35.25,80
+TET2-dominant,"Marrow blasts, %",234,4,2,8
+other classes,"Marrow blasts, %",171,16,3,80
+SRSF2-dominant,"Marrow blasts, %",453,15,7,40
+secondary-type AML,"Panel mutations, n",122,4,3,4
+TET2-dominant,"Panel mutations, n",234,3,2,3
+other classes,"Panel mutations, n",171,3,2,4
+SRSF2-dominant,"Panel mutations, n",453,4,3,5

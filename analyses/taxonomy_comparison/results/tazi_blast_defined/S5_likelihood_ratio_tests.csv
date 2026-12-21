@@ -1,0 +1,17 @@
+"population","test","chisq","df","p"
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","MARCS added to age+sex",229.046813183268,6,1.22309161171686e-46
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","Tazi added to age+sex",241.293170233501,9,6.85786193329157e-47
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","MARCS added to Tazi+age+sex",46.4068890239341,6,2.45661542771486e-08
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","Tazi added to MARCS+age+sex",58.6532460741673,9,2.43489048650275e-09
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","MARCS added to ELN2022+age+sex",178.224628116395,6,8.08361281569842e-36
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","Tazi added to ELN2022+age+sex",189.82635304205,9,4.4757883511768e-36
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","MARCS added to Tazi+ELN2022+age+sex",47.1204067660383,6,1.77046352601449e-08
+"Tazi, blast-defined AML (no WHO 2022 genetic entity without blast threshold) (n=1556)","Tazi added to MARCS+ELN2022+age+sex",58.7221316916912,9,2.36179161140423e-09
+"Tazi, AML myelodysplasia-related only (n=844)","MARCS added to age+sex",150.463648249138,5,1.06372677609677e-30
+"Tazi, AML myelodysplasia-related only (n=844)","Tazi added to age+sex",128.196401797088,4,9.46398484327309e-27
+"Tazi, AML myelodysplasia-related only (n=844)","MARCS added to Tazi+age+sex",34.751162128774,5,1.686865549196e-06
+"Tazi, AML myelodysplasia-related only (n=844)","Tazi added to MARCS+age+sex",12.4839156767248,4,0.0140931523449485
+"Tazi, AML myelodysplasia-related only (n=844)","MARCS added to ELN2022+age+sex",149.293704730224,5,1.88739306883322e-30
+"Tazi, AML myelodysplasia-related only (n=844)","Tazi added to ELN2022+age+sex",127.003341827728,4,1.70272963855102e-26
+"Tazi, AML myelodysplasia-related only (n=844)","MARCS added to Tazi+ELN2022+age+sex",34.8950021169903,5,1.57901788166556e-06
+"Tazi, AML myelodysplasia-related only (n=844)","Tazi added to MARCS+ELN2022+age+sex",12.6046392144954,4,0.0133782161519227

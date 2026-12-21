@@ -1,0 +1,5 @@
+stat,value
+median p(TP53-complex) among 65 discordant,0.06552556592944052
+n with p(TP53-complex) > 0.10,27
+n with p(TP53-complex) > 0.25,5
+n for which TP53-complex is 2nd-ranked,31

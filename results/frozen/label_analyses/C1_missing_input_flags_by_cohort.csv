@@ -1,0 +1,19 @@
+system,flag,Tazi,Bernard,Kewan
+WHO22_missing,11q23 feature in complex karyotype (KMT2A fusion unconfirmed),25,6,0
+WHO22_missing,MDS/MPN from source diagnosis,0,309,0
+WHO22_missing,PB blasts not recorded,3542,299,1357
+WHO22_missing,SF3B1 VAF unknown,101,563,269
+WHO22_missing,TP53 allelic state proxied,261,0,77
+WHO22_missing,history not recorded,1444,0,242
+WHO22_missing,single CEBPA mutation: bZIP status unknown,168,47,15
+WHO22_missing,t(8;21)/inv(16) absent by cohort definition,0,2281,0
+WHO22_missing,translocations not measured,0,0,1357
+ICC22_missing,11q23 feature in complex karyotype (KMT2A fusion unconfirmed),25,6,0
+ICC22_missing,CEBPA bZIP status unknown,289,47,15
+ICC22_missing,MDS/MPN from source diagnosis,0,309,0
+ICC22_missing,PB blasts not recorded,3542,299,1357
+ICC22_missing,SF3B1 VAF unknown,101,563,269
+ICC22_missing,TP53 VAF unknown,261,272,77
+ICC22_missing,TP53 allelic state proxied,261,0,77
+ICC22_missing,t(8;21)/inv(16) absent by cohort definition,0,2281,0
+ICC22_missing,translocations not measured,0,0,1357

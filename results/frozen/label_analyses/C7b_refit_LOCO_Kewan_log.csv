@@ -1,0 +1,3 @@
+"config","step","em_run","iter","loglik","diff","n_train","n_feat","elapsed_min"
+"LOCO_Kewan","start",NA,NA,NA,NA,5823,50,0.0038979172706604
+"LOCO_Kewan","STOPPED_AT_TIMEBOX_bernoulli_unfinished",NA,NA,NA,NA,5823,50,45

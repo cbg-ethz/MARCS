@@ -1,0 +1,5 @@
+"population","cohort","n_before_complete","missing_IPSSM","n_complete","deaths","non_WHO_MDS_included"
+"WHO2022_MDS","Bernard",1944,33,1911,936,0
+"WHO2022_MDS","Kewan",1104,0,1104,385,0
+"previous_IPSSM_flag","Bernard",2203,0,2203,1061,298
+"previous_IPSSM_flag","Kewan",699,0,699,231,0

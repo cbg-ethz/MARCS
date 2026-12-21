@@ -1,0 +1,5 @@
+stratum,cause,n,events,k,LRT_chisq,df,p
+Very-High + High,AML transformation,757,244,7,15.014101830739037,6,0.020147317662341232
+Very-High + High,death without AML,757,332,7,33.86472888029948,6,7.144323725404503e-6
+Low + Very-Low,AML transformation,993,42,6,22.782260329559563,5,3.7150051780873456e-4
+Low + Very-Low,death without AML,993,264,6,12.620894914535711,5,0.027202601803818033

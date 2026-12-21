@@ -1,0 +1,21 @@
+"pop_id","population","test","chisq","df","p"
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to L0",106.366795978598,7,5.20130204859552e-20
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous | L0",23.5247600885941,7,0.00138041940663494
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous (spline) | L0",21.9111618959159,7,0.00263155357615908
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M categories | L0",48.2386820594038,7,3.19781262019408e-08
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to L1",115.921159196929,7,5.40883524609279e-22
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous | L1",28.3315737757421,7,0.000191453679702166
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous (spline) | L1",27.0825857480286,7,0.000322063163750669
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M categories | L1",56.7466510933264,7,6.71245112343106e-10
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to L2",121.008161108304,7,4.72401937260197e-23
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous | L2",31.1888360899447,7,5.73803705498436e-05
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous (spline) | L2",29.9859442795641,7,9.55250916708831e-05
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M categories | L2",61.6979148147566,7,6.90939701669801e-11
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to L3",120.865219707759,7,5.05928441159764e-23
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous | L3",27.6833015797038,7,0.000250921187257983
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous (spline) | L3",26.5283065536296,7,0.000405101043641967
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M categories | L3",59.2077384690037,7,2.17242817286343e-10
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to L4",109.391063397501,7,1.22820556435536e-20
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous | L4",27.1186307715197,7,0.000317284645675853
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M continuous (spline) | L4",26.2166152258251,7,0.000460690872389664
+"M7b","Pooled, IPSS-M higher risk (MH-VH), MDS only (Kewan secondary AML excluded), OS","MARCS added to IPSS-M categories | L4",58.1439543204015,7,3.53947455403831e-10

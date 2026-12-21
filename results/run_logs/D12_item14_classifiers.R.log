@@ -1,0 +1,141 @@
+00_setup.R: master n=7180; TG 3460/732/1515/1473; ELN2022 S6 n=3217, Fig4/Table1 n=3311; IPSS-M 2201/2902 ok; pooled n=7140
+B0_labels_B.R: ICC_27 and WHO_27 reproduce the 27 Oct S5/S4 crosstabs exactly (all cells).
+C0v3_setup_labels.R [labels v3]: WHO22 not assessable 366; ICC22 not assessable 573; LFS events 1173; AML transformations 360
+Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  17 ; coefficient may be infinite. 
+Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  17 ; coefficient may be infinite. 
+                                                        file n_columns
+1                        MARCS_master_patient_table_7180.csv       302
+2                                        Tazi_NCRIUK_AML.csv        10
+3                               binarized_corrected_data.csv        72
+4 undivided_binary_only_matrix_8k_filtered_DiagCorrected.csv        58
+5                                             raw_values.csv        59
+6                                       patients_3scores.csv        70
+                                             matching_columns
+1 ClusterNum; MARCS_class; TreatmentGroup; in_Tazi_NCRIUK_AML
+2                                                            
+3                                                            
+4                                                            
+5                                                            
+6                                                            
+     n deaths groups   ARI   AMI reclassified_vs_modal c_taxonomy c_class
+1 2279   1115     18 0.254 0.287                   834       0.68   0.677
+  c_both c_taxonomy_age c_class_age c_both_age LRT_class_over_taxonomy df_class
+1  0.698          0.699       0.696      0.715                    73.6        8
+  LRT_taxonomy_over_class df_tax LRT_class_over_taxonomy_age
+1                     132     17                          79
+  LRT_taxonomy_over_class_age p_class_over_tax p_tax_over_class
+1                         146         9.28e-13         9.48e-20
+  p_class_over_tax_age p_tax_over_class_age
+1             7.87e-14             1.59e-22
+                                   endpoint    n AML c_taxonomy_age c_class_age
+1 cause-specific AML transformation (+ age) 2279 360          0.757       0.753
+  c_both_age LRT_class_over_taxonomy df_class LRT_taxonomy_over_class df_tax
+1      0.783                      69        8                     102     17
+  p_class_over_tax p_tax_over_class
+1         7.93e-12         4.23e-14
+          class           feature Tazi | AML-side (>=20%)
+1  TP53-complex            DNMT3A                    9.78
+2  TP53-complex              KRAS                    1.81
+3  TP53-complex              TET2                    4.71
+4  TP53-complex              TP53                   68.84
+5  TP53-complex                +8                   21.74
+6  TP53-complex complex karyotype                   97.46
+7  TP53-complex      -17/del(17p)                   44.93
+8  TP53-complex        -5/del(5q)                   68.84
+9  TP53-complex        -7/del(7q)                   48.91
+10 TP53-complex           t(v;11)                    4.35
+11   RUNX1/BCOR             ASXL1                   25.60
+12   RUNX1/BCOR              BCOR                   11.90
+13   RUNX1/BCOR               CBL                    4.17
+14   RUNX1/BCOR            DNMT3A                   14.29
+15   RUNX1/BCOR              ETV6                    2.38
+16   RUNX1/BCOR              IDH1                   10.12
+17   RUNX1/BCOR              IDH2                   32.74
+18   RUNX1/BCOR              KRAS                   11.90
+19   RUNX1/BCOR              NRAS                   16.07
+20   RUNX1/BCOR             RUNX1                   49.40
+21   RUNX1/BCOR             SRSF2                   98.21
+22   RUNX1/BCOR             STAG2                   30.95
+23   RUNX1/BCOR              TET2                   38.10
+24   RUNX1/BCOR             CEBPA                   10.71
+25   RUNX1/BCOR                +8                   16.67
+26 Oligomutated             ASXL1                    7.86
+27 Oligomutated              BCOR                    6.55
+28 Oligomutated            DNMT3A                   29.26
+29 Oligomutated              IDH2                   27.95
+30 Oligomutated             RUNX1                    3.93
+31 Oligomutated             SF3B1                    4.37
+32 Oligomutated             U2AF1                    6.55
+33 Oligomutated complex karyotype                    2.18
+   Kewan | AML-side (>=20%) Tazi | MDS-side (<20%) Bernard | MDS-side (<20%)
+1                      4.55                  10.71                    14.894
+2                      0.00                  10.71                     0.851
+3                      4.55                   3.57                    10.213
+4                     54.55                  82.14                    79.149
+5                      4.55                  35.71                    22.128
+6                     95.45                  92.86                    97.021
+7                      0.00                  25.00                    13.191
+8                      0.00                  60.71                    62.128
+9                      4.55                  57.14                    44.681
+10                     0.00                  10.71                     2.128
+11                    54.17                  22.73                    71.658
+12                     4.17                   9.09                    18.717
+13                    12.50                   0.00                     5.348
+14                    16.67                  18.18                     8.021
+15                    12.50                   0.00                    12.834
+16                     8.33                   4.55                     5.348
+17                    16.67                  18.18                    28.877
+18                     8.33                   9.09                     4.278
+19                     4.17                  22.73                     8.556
+20                    62.50                  54.55                    47.059
+21                   100.00                  86.36                    93.048
+22                    16.67                  45.45                    52.406
+23                    75.00                  31.82                    36.898
+24                     8.33                   9.09                    10.160
+25                    25.00                  13.64                    11.230
+26                     2.27                   2.33                    14.444
+27                     9.09                  11.63                    10.000
+28                     4.55                  16.28                    21.667
+29                     2.27                  13.95                     3.148
+30                    11.36                  11.63                     6.667
+31                    13.64                   6.98                     9.444
+32                     2.27                  16.28                    14.630
+33                    13.64                   6.98                    11.296
+   Kewan | MDS-side (<20%)
+1                    7.692
+2                    0.000
+3                    5.769
+4                   94.231
+5                    0.000
+6                   98.077
+7                    0.000
+8                    0.000
+9                    1.923
+10                   0.000
+11                  72.973
+12                   4.054
+13                   8.108
+14                   0.000
+15                   4.054
+16                   2.703
+17                  20.270
+18                   4.054
+19                  16.216
+20                  56.757
+21                  95.946
+22                  39.189
+23                  39.189
+24                   1.351
+25                  10.811
+26                  11.207
+27                   4.741
+28                  15.086
+29                   0.862
+30                   6.034
+31                   4.310
+32                  15.086
+33                  10.776

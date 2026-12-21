@@ -1,0 +1,3 @@
+source,n_k9_rows_split_gt10pct,k9_row_sizes,k10_col_sizes
+27 Oct A_k9_vs_k10_crosstab.csv (BIC_AIC run),1,1157/725/577/406/956/1182/430/564/1183,193/446/548/644/1180/1158/530/1171/914/396
+run_mar26 marcs_k10.rds vs marcs_9k.rds (this analysis),3,613/475/913/363/1145/1088/870/520/1193,703/516/546/983/549/1117/809/249/296/1412

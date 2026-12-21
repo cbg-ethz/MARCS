@@ -1,0 +1,7 @@
+panel,endpoint,n,clusters_shown,p_logrank_clusters
+OS - ELN2022 adverse,OS,1935,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; NPM1-mutant AML; oligomutated MDS/AML; rearrangement-defined AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,8.441673720604354e-63
+OS - ELN2022 intermediate,OS,1446,spliceosome–chromatin myelodysplasia-related; NPM1-mutant AML; oligomutated MDS/AML; rearrangement-defined AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,0.0016061903195611316
+OS - ELN2022 favorable,OS,729,NPM1-mutant AML; oligomutated MDS/AML; rearrangement-defined AML,3.745186703225055e-5
+OS - IPSS-M Very-High/High,OS,738,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,2.011907007691812e-9
+PFS - IPSS-M Very-High/High,PFS,738,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,0.0506401064153727
+PFS - IPSS-M Low/Very-Low,PFS,992,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,1.4870830544594724e-4

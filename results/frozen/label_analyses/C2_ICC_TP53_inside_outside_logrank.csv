@@ -1,0 +1,4 @@
+set,n,events,k,chisq,df,p,groups
+OLD ICC_27 TP53 (412),412,355,2,7.482947975839172,1,0.006228601090612334,inside; outside
+NEW ICC 2022 TP53 (assessable),468,405,2,3.1360052784900008,1,0.07658116114667962,inside; outside
+NEW ICC 2022 TP53 (provisional incl. Kewan not assessable),504,436,2,2.8084366147185533,1,0.09376971747123272,inside; outside

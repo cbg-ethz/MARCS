@@ -1,0 +1,6 @@
+ID,cohort,HB_recorded,HB_corrected,from,to,post_to,WHO22s,ELN2022,TreatmentGroup
+PD22680c,Tazi,91,9.1,SRSF2-dominant,secondary-type AML,0.62,AML-MR,ELN2022_adverse,Intensive
+PD25133c,Tazi,67,6.7,SRSF2-dominant,secondary-type AML,0.684,AML-MR,ELN2022_adverse,Intensive
+PD25157c,Tazi,42,4.2,fusion-enriched AML,secondary-type AML,0.572,AML-DD,ELN2022_intermediate,Intensive
+PD25322a,Tazi,82,8.2,SRSF2-dominant,secondary-type AML,0.497,AML-MR,ELN2022_adverse,Intensive
+PD25465c,Tazi,91,9.1,SRSF2-dominant,secondary-type AML,0.615,AML-MR,ELN2022_adverse,Intensive

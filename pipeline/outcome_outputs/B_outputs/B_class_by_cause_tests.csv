@@ -1,0 +1,5 @@
+"taxonomy","adjustment","groups","interaction_chisq","df","chisq_per_df","p"
+"MARCS","IPSS-M rcs + age rcs + sex (x cause)",7,21.7316203729915,6,3.62193672883192,0.00135418196009681
+"IWG-PM","IPSS-M rcs + age rcs + sex (x cause)",17,42.1283412075954,16,2.63302132547472,0.000377576559130702
+"MARCS","age + sex (x cause)",7,58.4286620315579,6,9.73811033859298,9.38099025078889e-11
+"IWG-PM","age + sex (x cause)",17,73.0038321220673,16,4.5627395076292,2.9542076481582e-09

@@ -1,0 +1,172 @@
+n 475 
+
+== blasts: median, IQR, % >=20, % 10-19, % <5
+              25%      75%                            
+15.00000  7.00000 40.00000 40.42105 25.47368 17.26316 
+
+== ICC22 groups
+
+             AML MDS-CMML-MDS/MPN          MDS/AML               NA 
+            35.8             33.3             12.8             18.1 
+
+    AML with myelodysplasia-related gene mutations 
+                                               151 
+                                    Not assessable 
+                                                86 
+                            MDS with excess blasts 
+                                                70 
+                                          MDS, NOS 
+                                                64 
+MDS/AML with myelodysplasia-related gene mutations 
+                                                59 
+                                              CMML 
+                                                19 
+                             AML with mutated NPM1 
+                                                 7 
+            AML with in-frame bZIP CEBPA mutations 
+                                                 4 
+                             AML with mutated TP53 
+                                                 3 
+               AML with other KMT2A rearrangements 
+                                                 3 
+
+== WHO2016 top
+
+  MDS-EB2   AML NOS AML RUNX1   MDS-EB1   MDS-MLD      CMML    LR-MDS     MDS-U 
+      110       105        88        66        33        19        12         7 
+   HR-MDS  AML NPM1 
+        6         5 
+
+== cohort
+
+Bernard   Kewan    Tazi 
+    187      98     190 
+
+== all SRSF2-mutated patients: n and class distribution
+980 
+
+                                         SRSF2-dominant 
+                                                   46.2 
+                                TET2-dominant low-blast 
+                                                   23.9 
+spliceosome\342\200\223chromatin myelodysplasia-related 
+                                                   12.4 
+                                        NPM1-mutant AML 
+                                                    7.1 
+                           SF3B1-dominant low-blast MDS 
+                                                    4.2 
+                                   oligomutated MDS/AML 
+                                                    4.1 
+                                           TP53-complex 
+                                                    1.9 
+                                    fusion-enriched AML 
+                                                    0.1 
+
+== SRSF2 class share of SRSF2-mut by blast side (<20 / >=20)
+     side     n pct_in_class
+   <lgcl> <int>        <num>
+1:   TRUE   389         48.6
+2:  FALSE   591         44.7
+      feat    lo    hi
+    <fctr> <num> <num>
+ 1:  SRSF2  93.3  98.4
+ 2:  RUNX1  50.2  51.0
+ 3:  ASXL1  68.2  29.2
+ 4:   TET2  37.1  42.7
+ 5:  STAG2  48.4  29.2
+ 6:   IDH2  25.8  30.7
+ 7:    X.8  11.3  17.7
+ 8:   NRAS  11.7  14.6
+ 9:   BCOR  14.1  10.9
+10: DNMT3A   6.7  14.6
+11:  CEBPA   7.8  10.4
+12:   KRAS   4.6  11.5
+13:   IDH1   4.6   9.9
+14:   ETV6   9.5   3.6
+15:    CBL   5.7   5.2
+16:   FLT3   1.1   5.7
+Pearson r between sides (features >=5%): 0.893 
+NRAS lo 11.7 hi 14.6 p 0.4 
+KRAS lo 4.6 hi 11.5 p 0.0067 
+FLT3 lo 1.1 hi 5.7 p 0.0044 
+PTPN11 lo 2.8 hi 2.1 p 0.77 
+CBL lo 5.7 hi 5.2 p 1 
+RUNX1 lo 50.2 hi 51 p 0.93 
+ASXL1 lo 68.2 hi 29.2 p 3.6e-17 
+STAG2 lo 48.4 hi 29.2 p 2.8e-05 
+IDH2 lo 25.8 hi 30.7 p 0.25 
+IDH1 lo 4.6 hi 9.9 p 0.026 
+TET2 lo 37.1 hi 42.7 p 0.25 
+ETV6 lo 9.5 hi 3.6 p 0.017 
+WT1 lo 0 hi 1 p 0.16 
+NPM1 lo 0.7 hi 3.6 p 0.034 
+BCOR lo 14.1 hi 10.9 p 0.33 
+RAS/FLT3 signalling 25.4 32.3 p 0.12 
+
+== exclusivity in class: SF3B1, U2AF1, ZRSR2, EZH2, TP53, complex: 0.4 0 0 2.7 1.9 2.3 13.9 2.3 
+
+== within-class associations for network edges (OR; binary/tiers dichotomised at >0)
+IDH2  -RUNX1      OR 0.28 (0.18-0.44) p=3.7e-09   P(b|a=1)=29% P(b|a=0)=59%
+ETV6  -RUNX1      OR 0.15 (0.05-0.41) p=9.7e-06   P(b|a=1)=15% P(b|a=0)=53%
+RUNX1 -CBL        OR 0.12 (0.02-0.40) p=2.7e-05   P(b|a=1)=1% P(b|a=0)=10%
+ASXL1 -STAG2      OR 3.04 (2.04-4.57) p=9.4e-09   P(b|a=1)=53% P(b|a=0)=27%
+IDH2  -PTPN11     OR 0.00 (0.00-0.92) p=0.043   P(b|a=1)=0% P(b|a=0)=3%
+ETV6  -IDH2       OR 0.07 (0.00-0.44) p=0.00023   P(b|a=1)=3% P(b|a=0)=30%
+ASXL1 -BM_BLASTS  OR 0.39 (0.26-0.59) p=2.8e-06   P(b|a=1)=57% P(b|a=0)=77%
+ETV6  -BM_BLASTS  OR 0.16 (0.06-0.36) p=1.4e-06   P(b|a=1)=26% P(b|a=0)=69%
+WBC   -BM_BLASTS  OR 1.77 (1.17-2.70) p=0.0057   P(b|a=1)=74% P(b|a=0)=61%
+TET2  -PLT        OR 0.43 (0.28-0.64) p=1.3e-05   P(b|a=1)=30% P(b|a=0)=51%
+TET2  -IDH2       OR 0.10 (0.05-0.18) p=6.3e-19   P(b|a=1)=6% P(b|a=0)=42%
+TET2  -IDH1       OR 0.27 (0.08-0.72) p=0.0044   P(b|a=1)=3% P(b|a=0)=9%
+IDH2  -IDH1       OR 0.00 (0.00-0.29) p=4.2e-05   P(b|a=1)=0% P(b|a=0)=9%
+NRAS  -KRAS       OR 7.34 (3.28-16.31) p=5.1e-07   P(b|a=1)=26% P(b|a=0)=5%
+WBC   -NRAS       OR 3.11 (1.72-5.77) p=7.4e-05   P(b|a=1)=20% P(b|a=0)=8%
+STAG2 -BCOR       OR 2.99 (1.66-5.50) p=0.00013   P(b|a=1)=20% P(b|a=0)=8%
+ASXL1 -DNMT3A     OR 0.16 (0.06-0.36) p=3e-07   P(b|a=1)=3% P(b|a=0)=17%
+STAG2 -HB         OR 0.36 (0.24-0.54) p=1.5e-07   P(b|a=1)=49% P(b|a=0)=73%
+WBC   -STAG2      OR 0.38 (0.25-0.57) p=7.6e-07   P(b|a=1)=27% P(b|a=0)=50%
+
+BM_BLASTS coding levels in model data:
+
+  0   1   2 
+160 121 194 
+
+  0   1 
+278 197 
+
+  0   1 
+272 203 
+
+== IWG-PM molecular groups of class members
+
+    IDH-STAG2 ""-7/SETBP1""       bi-TET2       BCOR/L1         SRSF2 
+         62.0           9.6           8.6           4.8           4.8 
+        DDX41    EZH2-ASXL1      AML-like 
+          3.2           3.2           1.1 
+n IWG 187 
+
+== where do IWG-PM SRSF2-related groups go
+    iwg_molgroup      V1
+          <char> <table>
+ 1:        SRSF2    28.6
+ 2:        SRSF2    18.4
+ 3:        SRSF2    42.9
+ 4:        SRSF2     2.0
+ 5:        SRSF2     8.2
+ 6:    IDH-STAG2    11.1
+ 7:    IDH-STAG2    53.5
+ 8:    IDH-STAG2     3.7
+ 9:    IDH-STAG2    15.7
+10:    IDH-STAG2    15.7
+11:    IDH-STAG2     0.5
+12:      bi-TET2    22.8
+13:      bi-TET2     5.5
+14:      bi-TET2    66.9
+15:      bi-TET2     0.7
+16:      bi-TET2     2.4
+17:      bi-TET2     1.7
+
+== Tazi secondary flag in class AML
+
+   1    2    3 <NA> 
+  80   40   20   50 

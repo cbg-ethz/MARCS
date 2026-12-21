@@ -1,0 +1,5 @@
+model,term,chisq,df,p
+MDS/AML: class + AGE + cohort | strata(sub),class,5.455175143908028,8,0.7080009927700397
+MDS/AML: class + AGE + cohort | strata(sub),AGE,3.9373764430691787,1,0.04722437270129955
+MDS/AML: class + AGE + cohort | strata(sub),cohort,10.173384480666062,2,0.006178422862446546
+MDS/AML: class + AGE + cohort | strata(sub),GLOBAL,20.58824158844226,11,0.03789671596414205

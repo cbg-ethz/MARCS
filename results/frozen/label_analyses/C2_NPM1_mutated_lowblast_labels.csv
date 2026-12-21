@@ -1,0 +1,18 @@
+class,cohort,ICC,WHO,n
+TP53-complex,Bernard,AML-NPM1,AML-NPM1,1
+RUNX1/BCOR high-blast,Bernard,MDS-EB,AML-NPM1,1
+RUNX1/BCOR high-blast,Kewan,Not assessable,AML-NPM1,1
+U2AF1/ASXL1 dysplastic,Bernard,CMML,AML-NPM1,1
+NPM1-mutant AML,Tazi,AML-NPM1,AML-NPM1,25
+NPM1-mutant AML,Tazi,Not assessable,AML-NPM1,7
+NPM1-mutant AML,Bernard,AML-NPM1,AML-NPM1,7
+NPM1-mutant AML,Bernard,CMML,AML-NPM1,2
+NPM1-mutant AML,Bernard,MDS-EB,AML-NPM1,1
+NPM1-mutant AML,Kewan,AML-NPM1,AML-NPM1,1
+oligomutated MDS/AML,Tazi,AML-NPM1,AML-NPM1,4
+oligomutated MDS/AML,Bernard,AML-NPM1,AML-NPM1,5
+oligomutated MDS/AML,Bernard,MDS-EB,AML-NPM1,2
+oligomutated MDS/AML,Bernard,MDS-NOS,AML-NPM1,4
+oligomutated MDS/AML,Kewan,AML-NPM1,AML-NPM1,1
+oligomutated MDS/AML,Kewan,MDS-EB,AML-NPM1,1
+oligomutated MDS/AML,Kewan,MDS-NOS,AML-NPM1,2

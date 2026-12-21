@@ -1,0 +1,4 @@
+treatment,n_table1,n_OS_panel_reproduced,classes_omitted_OS,n_OS_panel_paper,n_PFS_available,n_PFS_panel_reproduced,classes_omitted_PFS,n_PFS_panel_paper
+Intensive,3460,3460, (n=  ),3454,270,263,Spliceosome-chromatin (n= 3 ); NPM1-mutant AML (n= 3 ); Rearrangement-defined AML (n= 1 ),257
+Non-Intensive,732,732, (n=  ),725,380,367,Spliceosome-chromatin (n= 9 ); NPM1-mutant AML (n= 3 ); Rearrangement-defined AML (n= 1 ),360
+Untreated,1515,1498,Spliceosome-chromatin (n= 12 ); NPM1-mutant AML (n= 4 ); Rearrangement-defined AML (n= 1 ),1474,1515,1498,Spliceosome-chromatin (n= 12 ); NPM1-mutant AML (n= 4 ); Rearrangement-defined AML (n= 1 ),1474

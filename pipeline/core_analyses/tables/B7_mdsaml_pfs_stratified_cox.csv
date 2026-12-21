@@ -1,0 +1,2 @@
+model,n,events,chisq,df,p
+"PFS: class + age | strata(subtype), Bernard ICC MDS/AML",363,136,8.91045331684245,7,0.25914925813694606

@@ -1,0 +1,8 @@
+"pop_id","population","group","n","deaths","model_group"
+"E4","Tazi, genetically defined AML, OS","low-blast myelodysplastic/CMML-like",3,2,"pooled (rare groups)"
+"E4","Tazi, genetically defined AML, OS","NPM1-mutant AML",1001,523,"NPM1-mutant AML"
+"E4","Tazi, genetically defined AML, OS","oligomutated MDS/AML",7,3,"pooled (rare groups)"
+"E4","Tazi, genetically defined AML, OS","rearrangement-defined AML",456,197,"rearrangement-defined AML"
+"E4","Tazi, genetically defined AML, OS","RUNX1/BCOR high-blast",13,7,"pooled (rare groups)"
+"E4","Tazi, genetically defined AML, OS","spliceosome–chromatin myelodysplasia-related",56,43,"spliceosome–chromatin myelodysplasia-related"
+"E4","Tazi, genetically defined AML, OS","TP53-complex",4,4,"pooled (rare groups)"

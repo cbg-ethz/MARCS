@@ -1,0 +1,38 @@
+"profile","rule","n"
+"original_complete_hierarchy","-7/SETBP1",48
+"original_complete_hierarchy","AML-like",1336
+"original_complete_hierarchy","bi-TET2",285
+"original_complete_hierarchy","CCUS-like",7
+"original_complete_hierarchy","der(1;7)",381
+"original_complete_hierarchy","IDH-STAG2",26
+"original_complete_hierarchy","mNOS",21
+"original_complete_hierarchy","TP53-complex",14
+"original_complete_hierarchy","U2AF1 Q157",66
+"original_complete_hierarchy","U2AF1 S34",66
+"requested_only","-7/SETBP1",48
+"requested_only","AML-like",502
+"requested_only","bi-TET2",285
+"requested_only","CCUS-like",6
+"requested_only","der(1;7)",381
+"requested_only","IDH-STAG2",26
+"requested_only","mNOS",21
+"requested_only","U2AF1 Q157",66
+"requested_only","U2AF1 S34",66
+"structural_omission","-7/SETBP1",48
+"structural_omission","bi-TET2",285
+"structural_omission","CCUS-like",6
+"structural_omission","IDH-STAG2",26
+"structural_omission","mNOS",21
+"structural_omission","U2AF1 Q157",66
+"structural_omission","U2AF1 S34",66
+"structural_U2AF1","-7/SETBP1",48
+"structural_U2AF1","bi-TET2",285
+"structural_U2AF1","CCUS-like",6
+"structural_U2AF1","IDH-STAG2",26
+"structural_U2AF1","mNOS",21
+"structural_U2AF1_chr7","bi-TET2",275
+"structural_U2AF1_chr7","CCUS-like",6
+"structural_U2AF1_chr7","IDH-STAG2",25
+"structural_U2AF1_chr7","mNOS",21
+"gene_level_proxies","CCUS-like",6
+"gene_level_proxies","mNOS",21

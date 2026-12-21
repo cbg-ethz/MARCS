@@ -1,0 +1,7 @@
+"","fusion-enriched AML","NPM1-mutant AML","oligomutated MDS/AML","SF3B1-dominant low-blast MDS","spliceosome–chromatin myelodysplasia-related","SRSF2-dominant","TET2-dominant low-blast","TP53-complex","U2AF1/ASXL1 dysplastic"
+"AML-CBFB::MYH11",79,1,10,1,79,0,0,4,0
+"AML-DEK::NUP214",22,0,2,0,9,0,0,0,0
+"AML-KMT2A",53,3,7,0,30,2,0,26,1
+"AML-MECOM",6,0,7,1,26,3,0,5,0
+"AML-NPM1",567,137,59,3,354,15,3,4,1
+"AML-RUNX1::RUNX1T1",93,2,22,0,41,2,0,3,0

@@ -1,0 +1,20 @@
+Warning message:
+package ‘aricode’ was built under R version 4.5.2 
+     n deaths strict_assigned provisional_assigned       ARI
+1 1357    535              21                 1336 0.2116808
+                                                 endpoint   B
+1 Overall survival only; no Kewan transformation endpoint 500
+                                model   n deaths c_apparent  c_optimism
+base                             base 699    231  0.7547381 0.005807771
+MARCS                           MARCS 699    231  0.7643847 0.011346003
+available_taxonomy available_taxonomy 699    231  0.7584723 0.017493806
+both                             both 699    231  0.7670737 0.022850318
+                   c_corrected B_ok
+base                 0.7489304  500
+MARCS                0.7530387  500
+available_taxonomy   0.7409785  500
+both                 0.7442234  500
+                            contrast delta_corrected           lo         hi
+2.5%  MARCS minus available_taxonomy     0.012060203 -0.007563530 0.02230015
+2.5%1               MARCS minus base     0.004108315 -0.003455682 0.01891391
+2.5%2  available_taxonomy minus base    -0.007951888 -0.010510972 0.01057846

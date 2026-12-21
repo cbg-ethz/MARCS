@@ -1,0 +1,3914 @@
+{
+  "B1_IDH_mut_n": {
+    "value": 912,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": "IDH1 and/or IDH2 mutated"
+  },
+  "B1_IDH_classes_represented": {
+    "value": 9,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": ""
+  },
+  "B1_IDH_top1_class": {
+    "value": "RUNX1/BCOR high-blast",
+    "n": 475,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": "n=164, 34.5% of class"
+  },
+  "B1_IDH_top2_class": {
+    "value": "NPM1-mutant AML",
+    "n": 1145,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": "n=322, 28.1% of class"
+  },
+  "B1_FLT3_in_NPM1_class": {
+    "value": 688,
+    "n": 1145,
+    "events": {},
+    "subset": "NPM1-mutant AML",
+    "script": "B1_table3_genotypes.R",
+    "note": "60.1%"
+  },
+  "B1_FLT3_in_spliceosome_class": {
+    "value": 266,
+    "n": 913,
+    "events": {},
+    "subset": "spliceosome–chromatin myelodysplasia-related",
+    "script": "B1_table3_genotypes.R",
+    "note": "29.1%"
+  },
+  "B1_TP53mut_total": {
+    "value": 610,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": ""
+  },
+  "B1_TP53mut_outside_TP53complex": {
+    "value": 150,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": ""
+  },
+  "B1_TP53mut_in_TP53complex": {
+    "value": 460,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B1_table3_genotypes.R",
+    "note": "75.0% of class"
+  },
+  "B1_KMT2A_union_n": {
+    "value": 159,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B1_table3_genotypes.R",
+    "note": "t(9;11)=50, t(v;11)=111, both=2"
+  },
+  "cohort_median_age": {
+    "value": 64,
+    "n": 7180,
+    "events": {},
+    "subset": "all 7,180",
+    "script": "A1_reconcile.R",
+    "note": "IQR 52-74; Table 1 value 64; Results text value 66"
+  },
+  "cohort_median_blasts": {
+    "value": 20,
+    "n": 7180,
+    "events": {},
+    "subset": "all 7,180",
+    "script": "A1_reconcile.R",
+    "note": "IQR 3-70; Table 1 value 20; Results text value 14"
+  },
+  "cohort_median_hb": {
+    "value": 9.5,
+    "n": 7180,
+    "events": {},
+    "subset": "all 7,180",
+    "script": "A1_reconcile.R",
+    "note": "IQR 8.1999969-11; Table 1 value 9.5; Results text value 9.4"
+  },
+  "cohort_median_plt": {
+    "value": 83,
+    "n": 7180,
+    "events": {},
+    "subset": "all 7,180",
+    "script": "A1_reconcile.R",
+    "note": "IQR 40-160; Table 1 value 83; Results text value 84"
+  },
+  "cohort_median_wbc": {
+    "value": 6,
+    "n": 7180,
+    "events": {},
+    "subset": "all 7,180",
+    "script": "A1_reconcile.R",
+    "note": "IQR 3-20.125; Table 1 value 6; Results text value 5.4"
+  },
+  "treatment_intensive_n": {
+    "value": 3460,
+    "n": {},
+    "events": {},
+    "subset": "Table-1 coding",
+    "script": "A1_reconcile.R",
+    "note": "master TreatmentGroup with the 352 patients_3scores.csv patients moved Intensive->Non-Intensive"
+  },
+  "treatment_nonintensive_n": {
+    "value": 732,
+    "n": {},
+    "events": {},
+    "subset": "Table-1 coding",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "treatment_untreated_n": {
+    "value": 1515,
+    "n": {},
+    "events": {},
+    "subset": "Table-1 coding",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "treatment_missing_n": {
+    "value": 1473,
+    "n": {},
+    "events": {},
+    "subset": "Table-1 coding",
+    "script": "A1_reconcile.R",
+    "note": "1,357 Kewan + 114 Bernard + 2 IPSSM_df_clinical-only"
+  },
+  "del5q_WHO2022_n": {
+    "value": 62,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": "harmonized WHO 2022 MDS-5q retained; none had source WHO2016 'MDS-del5q'"
+  },
+  "del5q_ICC_n": {
+    "value": 136,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "del5q_excluded_source_isolated_n": {
+    "value": 216,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": "raw_values.csv rows not in master with source WHO_2016 == MDS-del5q (plus 84 APL excluded)"
+  },
+  "del5q_WHO2022_TP53complex_n": {
+    "value": 44,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "del5q_ICC_TP53complex_n": {
+    "value": 93,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "pooled_7140_LRT_chisq": {
+    "value": 465.976582271403,
+    "n": 7140,
+    "events": 3887,
+    "subset": "RiskStrat_final != IPSSM_NA",
+    "script": "A1_reconcile.R",
+    "note": "pooled 12-level factor + 9-class; reproduces old Supp Fig 10/12 training bars (May run 459.8 / 443.8 / 0.044); text 196.7/180.7 not reproducible"
+  },
+  "pooled_7140_delta_AIC": {
+    "value": 449.976582271403,
+    "n": 7140,
+    "events": 3887,
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "pooled_7140_c_base": {
+    "value": 0.629733132769846,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "pooled_7140_c_ext": {
+    "value": 0.673925730003621,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A1_reconcile.R",
+    "note": ""
+  },
+  "B2_IDH_n": {
+    "value": 912,
+    "n": 912,
+    "events": 567,
+    "subset": "IDH1 and/or IDH2 mutated",
+    "script": "B2_idh_subgroup.R",
+    "note": ""
+  },
+  "B2_IDH1_n": {
+    "value": 336,
+    "n": {},
+    "events": {},
+    "subset": "IDH1",
+    "script": "B2_idh_subgroup.R",
+    "note": ""
+  },
+  "B2_IDH2_n": {
+    "value": 584,
+    "n": {},
+    "events": {},
+    "subset": "IDH2",
+    "script": "B2_idh_subgroup.R",
+    "note": ""
+  },
+  "B2_IDH_both_n": {
+    "value": 8,
+    "n": {},
+    "events": {},
+    "subset": "IDH1 and IDH2",
+    "script": "B2_idh_subgroup.R",
+    "note": ""
+  },
+  "B2_IDH_any_logrank_p_all": {
+    "value": 1.16645978359046e-14,
+    "n": 912,
+    "events": 567,
+    "subset": "IDH1 or IDH2 (n=all)",
+    "script": "B2_idh_subgroup.R",
+    "note": "9 classes"
+  },
+  "B2_IDH_any_cox_unadj_LRT_p": {
+    "value": 2.83503976469349e-10,
+    "n": 912,
+    "events": 567,
+    "subset": "IDH1 or IDH2 (n=all)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=61.10 df=8; model: class"
+  },
+  "B2_IDH_any_cox_adj_age_dis_coh_LRT_p": {
+    "value": 7.84672774923802e-07,
+    "n": 912,
+    "events": 567,
+    "subset": "IDH1 or IDH2 (n=all)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=43.26 df=8; model: class + AGE + disease3 + cohort"
+  },
+  "B2_IDH_any_cox_adj_age_aml_coh_LRT_p": {
+    "value": 1.11797150855854e-07,
+    "n": 912,
+    "events": 567,
+    "subset": "IDH1 or IDH2 (n=all)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=47.72 df=8; model: class + AGE + aml2 + cohort"
+  },
+  "B2_IDH_any_cox_adj_age_dis_coh_tg_LRT_p": {
+    "value": 2.9537982924045e-05,
+    "n": 839,
+    "events": 528,
+    "subset": "IDH1 or IDH2 (n=all)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=34.76 df=8; model: class + AGE + disease3 + cohort + TG"
+  },
+  "B2_IDH1_logrank_p_all": {
+    "value": 0.000187800999732018,
+    "n": 336,
+    "events": 205,
+    "subset": "IDH1-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "9 classes"
+  },
+  "B2_IDH1_cox_unadj_LRT_p": {
+    "value": 0.00169950511929886,
+    "n": 336,
+    "events": 205,
+    "subset": "IDH1-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=24.77 df=8; model: class"
+  },
+  "B2_IDH1_cox_adj_age_dis_coh_LRT_p": {
+    "value": 0.0107551469182104,
+    "n": 336,
+    "events": 205,
+    "subset": "IDH1-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=19.89 df=8; model: class + AGE + disease3 + cohort"
+  },
+  "B2_IDH1_cox_adj_age_aml_coh_LRT_p": {
+    "value": 0.00568501209540174,
+    "n": 336,
+    "events": 205,
+    "subset": "IDH1-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=21.61 df=8; model: class + AGE + aml2 + cohort"
+  },
+  "B2_IDH1_cox_adj_age_dis_coh_tg_LRT_p": {
+    "value": 0.016727320727292,
+    "n": 304,
+    "events": 186,
+    "subset": "IDH1-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=18.67 df=8; model: class + AGE + disease3 + cohort + TG"
+  },
+  "B2_IDH2_logrank_p_all": {
+    "value": 6.40186124862377e-13,
+    "n": 584,
+    "events": 368,
+    "subset": "IDH2-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "9 classes"
+  },
+  "B2_IDH2_cox_unadj_LRT_p": {
+    "value": 3.43766469688204e-07,
+    "n": 584,
+    "events": 368,
+    "subset": "IDH2-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=45.16 df=8; model: class"
+  },
+  "B2_IDH2_cox_adj_age_dis_coh_LRT_p": {
+    "value": 0.000343585183080661,
+    "n": 584,
+    "events": 368,
+    "subset": "IDH2-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=28.80 df=8; model: class + AGE + disease3 + cohort"
+  },
+  "B2_IDH2_cox_adj_age_aml_coh_LRT_p": {
+    "value": 7.88111749675947e-05,
+    "n": 584,
+    "events": 368,
+    "subset": "IDH2-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=32.40 df=8; model: class + AGE + aml2 + cohort"
+  },
+  "B2_IDH2_cox_adj_age_dis_coh_tg_LRT_p": {
+    "value": 0.00294309058656242,
+    "n": 543,
+    "events": 348,
+    "subset": "IDH2-mutant",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=23.35 df=8; model: class + AGE + disease3 + cohort + TG"
+  },
+  "B2_IDH_ELN_logrank_p_all": {
+    "value": 2.32293513069701e-10,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant within ELN2022-evaluable AML (S6 set)",
+    "script": "B2_idh_subgroup.R",
+    "note": "6 classes"
+  },
+  "B2_IDH_ELN_cox_unadj_LRT_p": {
+    "value": 3.2190084177396e-06,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant within ELN2022-evaluable AML (S6 set)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=33.34 df=5; model: class"
+  },
+  "B2_IDH_ELN_cox_adj_age_dis_coh_LRT_p": {
+    "value": 0.000148165684074315,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant within ELN2022-evaluable AML (S6 set)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=24.86 df=5; model: class + AGE + disease3 + cohort"
+  },
+  "B2_IDH_ELN_cox_adj_age_aml_coh_LRT_p": {
+    "value": 0.000150403678439367,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant within ELN2022-evaluable AML (S6 set)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=24.83 df=5; model: class + AGE + cohort"
+  },
+  "B2_IDH_ELN_cox_adj_age_dis_coh_tg_LRT_p": {
+    "value": 0.000127677922777259,
+    "n": 599,
+    "events": 370,
+    "subset": "IDH-mutant within ELN2022-evaluable AML (S6 set)",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=25.20 df=5; model: class + AGE + disease3"
+  },
+  "B2_IDH_ELN_class_added_to_ELN2022_p": {
+    "value": 0.000127787493729543,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant, ELN2022-evaluable AML",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=25.19 df=5"
+  },
+  "B2_IDH_ELN_ELN2022_added_to_class_p": {
+    "value": 0.0871608649451312,
+    "n": 610,
+    "events": 378,
+    "subset": "IDH-mutant, ELN2022-evaluable AML",
+    "script": "B2_idh_subgroup.R",
+    "note": "chisq=4.88 df=2"
+  },
+  "WS_ELN2022_adverse_OS_n": {
+    "value": 1360,
+    "n": 1360,
+    "events": 1030,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_adverse",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=276; RUNX1/BCOR=155; Spliceosome-chromatin=566; U2AF1/ASXL1=21; NPM1-mutant AML=80; Oligomutated=106; Rearrangement-defined AML=145; CMML-like=9; SF3B1-dominant=2"
+  },
+  "WS_ELN2022_adverse_OS_p_displayed": {
+    "value": 1.79881527897409e-36,
+    "n": 1349,
+    "events": 1030,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_adverse",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=7), as in generate_figures.R; Holm (family) 5.4e-36"
+  },
+  "WS_ELN2022_adverse_OS_p_all": {
+    "value": 2.45392827995958e-35,
+    "n": 1360,
+    "events": 1030,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=9); Holm 7.36e-35"
+  },
+  "WS_ELN2022_intermediate_OS_n": {
+    "value": 1202,
+    "n": 1202,
+    "events": 674,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_intermediate",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=0; RUNX1/BCOR=0; Spliceosome-chromatin=175; U2AF1/ASXL1=0; NPM1-mutant AML=561; Oligomutated=145; Rearrangement-defined AML=311; CMML-like=1; SF3B1-dominant=9"
+  },
+  "WS_ELN2022_intermediate_OS_p_displayed": {
+    "value": 0.0714973086050125,
+    "n": 1192,
+    "events": 674,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_intermediate",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=4), as in generate_figures.R; Holm (family) 0.0715"
+  },
+  "WS_ELN2022_intermediate_OS_p_all": {
+    "value": 0.118613084564079,
+    "n": 1202,
+    "events": 674,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=6); Holm 0.119"
+  },
+  "WS_ELN2022_favorable_OS_n": {
+    "value": 749,
+    "n": 749,
+    "events": 299,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_favorable",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=1; RUNX1/BCOR=7; Spliceosome-chromatin=7; U2AF1/ASXL1=0; NPM1-mutant AML=405; Oligomutated=6; Rearrangement-defined AML=320; CMML-like=3; SF3B1-dominant=0"
+  },
+  "WS_ELN2022_favorable_OS_p_displayed": {
+    "value": 1.18164122003471e-05,
+    "n": 725,
+    "events": 299,
+    "subset": "ELN2022 (old Fig 4 / Supp Fig 9 definition, n=3,311) ELN2022_favorable",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=2), as in generate_figures.R; Holm (family) 2.36e-05"
+  },
+  "WS_ELN2022_favorable_OS_p_all": {
+    "value": 0.000157512025713345,
+    "n": 749,
+    "events": 299,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 0.000315"
+  },
+  "WS_IPSSM_VH_H_pooled_OS_n": {
+    "value": 1142,
+    "n": 1142,
+    "events": 785,
+    "subset": "IPSS-M pooled, Table-1 definition incl. Kewan Very-High + High (n=1,142)",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=256; RUNX1/BCOR=212; Spliceosome-chromatin=50; U2AF1/ASXL1=209; NPM1-mutant AML=11; Oligomutated=257; Rearrangement-defined AML=58; CMML-like=59; SF3B1-dominant=30"
+  },
+  "WS_IPSSM_VH_H_pooled_OS_p_displayed": {
+    "value": 1.665731841839e-11,
+    "n": 1142,
+    "events": 785,
+    "subset": "IPSS-M pooled, Table-1 definition incl. Kewan Very-High + High (n=1,142)",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=9), as in generate_figures.R; Holm (family) 3.33e-11"
+  },
+  "WS_IPSSM_VH_H_pooled_OS_p_all": {
+    "value": 1.665731841839e-11,
+    "n": 1142,
+    "events": 785,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=9); Holm 1.67e-11"
+  },
+  "WS_IPSSM_VH_H_pooled_PFS_n": {
+    "value": 769,
+    "n": 769,
+    "events": 247,
+    "subset": "IPSS-M pooled, Bernard only Very-High + High (n=769)",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=210; RUNX1/BCOR=148; Spliceosome-chromatin=21; U2AF1/ASXL1=154; NPM1-mutant AML=9; Oligomutated=166; Rearrangement-defined AML=3; CMML-like=35; SF3B1-dominant=23"
+  },
+  "WS_IPSSM_VH_H_pooled_PFS_p_displayed": {
+    "value": 0.0283594590407205,
+    "n": 757,
+    "events": 247,
+    "subset": "IPSS-M pooled, Bernard only Very-High + High (n=769)",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=7), as in generate_figures.R; Holm (family) 0.0284"
+  },
+  "WS_IPSSM_VH_H_pooled_PFS_p_all": {
+    "value": 0.0623189263724662,
+    "n": 769,
+    "events": 247,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=9); Holm 0.0623"
+  },
+  "WS_IPSSM_L_VL_pooled_PFS_n": {
+    "value": 994,
+    "n": 994,
+    "events": 43,
+    "subset": "IPSS-M pooled, Bernard only Low + Very-Low (n=994)",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=12; RUNX1/BCOR=11; Spliceosome-chromatin=0; U2AF1/ASXL1=13; NPM1-mutant AML=1; Oligomutated=199; Rearrangement-defined AML=0; CMML-like=192; SF3B1-dominant=566"
+  },
+  "WS_IPSSM_L_VL_pooled_PFS_p_displayed": {
+    "value": 0.000144057782253323,
+    "n": 993,
+    "events": 43,
+    "subset": "IPSS-M pooled, Bernard only Low + Very-Low (n=994)",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=6), as in generate_figures.R; Holm (family) 0.000288"
+  },
+  "WS_IPSSM_L_VL_pooled_PFS_p_all": {
+    "value": 1.30567153317014e-53,
+    "n": 994,
+    "events": 43,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 2.61e-53"
+  },
+  "WS_IPSSM_Very-Low_bernard_OS_n": {
+    "value": 291,
+    "n": 291,
+    "events": 57,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=1; RUNX1/BCOR=2; Spliceosome-chromatin=0; U2AF1/ASXL1=1; NPM1-mutant AML=0; Oligomutated=33; Rearrangement-defined AML=0; CMML-like=54; SF3B1-dominant=200"
+  },
+  "WS_IPSSM_Very-Low_bernard_OS_p_displayed": {
+    "value": 0.253435295803842,
+    "n": 287,
+    "events": 57,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=3), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_Very-Low_bernard_OS_p_all": {
+    "value": 0.140816508091475,
+    "n": 291,
+    "events": 57,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=6); Holm 0.422"
+  },
+  "WS_IPSSM_Very-Low_bernard_PFS_n": {
+    "value": 291,
+    "n": 291,
+    "events": 4,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=1; RUNX1/BCOR=2; Spliceosome-chromatin=0; U2AF1/ASXL1=1; NPM1-mutant AML=0; Oligomutated=33; Rearrangement-defined AML=0; CMML-like=54; SF3B1-dominant=200"
+  },
+  "WS_IPSSM_Very-Low_bernard_PFS_p_displayed": {
+    "value": 0.00634245177768171,
+    "n": 287,
+    "events": 4,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=3), as in generate_figures.R; Holm (family) 0.0381"
+  },
+  "WS_IPSSM_Very-Low_bernard_PFS_p_all": {
+    "value": 6.26110797356918e-10,
+    "n": 291,
+    "events": 4,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=6); Holm 3.13e-09"
+  },
+  "WS_IPSSM_Low_bernard_OS_n": {
+    "value": 703,
+    "n": 703,
+    "events": 240,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=11; RUNX1/BCOR=9; Spliceosome-chromatin=0; U2AF1/ASXL1=12; NPM1-mutant AML=1; Oligomutated=166; Rearrangement-defined AML=0; CMML-like=138; SF3B1-dominant=366"
+  },
+  "WS_IPSSM_Low_bernard_OS_p_displayed": {
+    "value": 0.16264419498637,
+    "n": 693,
+    "events": 240,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=5), as in generate_figures.R; Holm (family) 0.813"
+  },
+  "WS_IPSSM_Low_bernard_OS_p_all": {
+    "value": 7.03254968652879e-14,
+    "n": 703,
+    "events": 240,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 4.22e-13"
+  },
+  "WS_IPSSM_Low_bernard_PFS_n": {
+    "value": 703,
+    "n": 703,
+    "events": 39,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=11; RUNX1/BCOR=9; Spliceosome-chromatin=0; U2AF1/ASXL1=12; NPM1-mutant AML=1; Oligomutated=166; Rearrangement-defined AML=0; CMML-like=138; SF3B1-dominant=366"
+  },
+  "WS_IPSSM_Low_bernard_PFS_p_displayed": {
+    "value": 0.0277883179746599,
+    "n": 693,
+    "events": 39,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=5), as in generate_figures.R; Holm (family) 0.111"
+  },
+  "WS_IPSSM_Low_bernard_PFS_p_all": {
+    "value": 5.24462727062032e-36,
+    "n": 703,
+    "events": 39,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 3.15e-35"
+  },
+  "WS_IPSSM_Low_MDSAML_PFS_n": {
+    "value": 13,
+    "n": 13,
+    "events": 4,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=0; RUNX1/BCOR=0; Spliceosome-chromatin=0; U2AF1/ASXL1=0; NPM1-mutant AML=0; Oligomutated=12; Rearrangement-defined AML=0; CMML-like=1; SF3B1-dominant=0"
+  },
+  "WS_IPSSM_Low_MDSAML_PFS_p_displayed": {
+    "value": {},
+    "n": 12,
+    "events": 4,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=1), as in generate_figures.R; Holm (family) NA"
+  },
+  "WS_IPSSM_Low_MDSAML_PFS_p_all": {
+    "value": 0.772829992684448,
+    "n": 13,
+    "events": 4,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=2); Holm 1"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_OS_n": {
+    "value": 243,
+    "n": 243,
+    "events": 97,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=3; RUNX1/BCOR=8; Spliceosome-chromatin=1; U2AF1/ASXL1=27; NPM1-mutant AML=0; Oligomutated=68; Rearrangement-defined AML=0; CMML-like=47; SF3B1-dominant=89"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_OS_p_displayed": {
+    "value": 0.286221092788096,
+    "n": 231,
+    "events": 97,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=4), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_OS_p_all": {
+    "value": 0.374902358647389,
+    "n": 243,
+    "events": 97,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 0.445"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_PFS_n": {
+    "value": 243,
+    "n": 243,
+    "events": 24,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=3; RUNX1/BCOR=8; Spliceosome-chromatin=1; U2AF1/ASXL1=27; NPM1-mutant AML=0; Oligomutated=68; Rearrangement-defined AML=0; CMML-like=47; SF3B1-dominant=89"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_PFS_p_displayed": {
+    "value": 0.0213051963352741,
+    "n": 231,
+    "events": 24,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=4), as in generate_figures.R; Holm (family) 0.107"
+  },
+  "WS_IPSSM_Moderate-Low_bernard_PFS_p_all": {
+    "value": 0.114885189260653,
+    "n": 243,
+    "events": 24,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 0.345"
+  },
+  "WS_IPSSM_Moderate-Low_MDSAML_PFS_n": {
+    "value": 15,
+    "n": 15,
+    "events": 5,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=0; RUNX1/BCOR=0; Spliceosome-chromatin=0; U2AF1/ASXL1=0; NPM1-mutant AML=0; Oligomutated=11; Rearrangement-defined AML=0; CMML-like=4; SF3B1-dominant=0"
+  },
+  "WS_IPSSM_Moderate-Low_MDSAML_PFS_p_displayed": {
+    "value": {},
+    "n": 11,
+    "events": 5,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Moderate-Low",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=1), as in generate_figures.R; Holm (family) NA"
+  },
+  "WS_IPSSM_Moderate-Low_MDSAML_PFS_p_all": {
+    "value": 0.680005771016566,
+    "n": 15,
+    "events": 5,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=2); Holm 1"
+  },
+  "WS_IPSSM_Moderate-High_bernard_OS_n": {
+    "value": 235,
+    "n": 235,
+    "events": 138,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=10; RUNX1/BCOR=16; Spliceosome-chromatin=1; U2AF1/ASXL1=40; NPM1-mutant AML=0; Oligomutated=90; Rearrangement-defined AML=0; CMML-like=33; SF3B1-dominant=45"
+  },
+  "WS_IPSSM_Moderate-High_bernard_OS_p_displayed": {
+    "value": 0.525315151971263,
+    "n": 234,
+    "events": 138,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=6), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_Moderate-High_bernard_OS_p_all": {
+    "value": 0.222687727123347,
+    "n": 235,
+    "events": 138,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 0.445"
+  },
+  "WS_IPSSM_Moderate-High_bernard_PFS_n": {
+    "value": 235,
+    "n": 235,
+    "events": 38,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=10; RUNX1/BCOR=16; Spliceosome-chromatin=1; U2AF1/ASXL1=40; NPM1-mutant AML=0; Oligomutated=90; Rearrangement-defined AML=0; CMML-like=33; SF3B1-dominant=45"
+  },
+  "WS_IPSSM_Moderate-High_bernard_PFS_p_displayed": {
+    "value": 0.177891700562429,
+    "n": 234,
+    "events": 38,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=6), as in generate_figures.R; Holm (family) 0.534"
+  },
+  "WS_IPSSM_Moderate-High_bernard_PFS_p_all": {
+    "value": 0.00844194452924055,
+    "n": 235,
+    "events": 38,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 0.0338"
+  },
+  "WS_IPSSM_Moderate-High_MDSAML_PFS_n": {
+    "value": 38,
+    "n": 38,
+    "events": 11,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=1; RUNX1/BCOR=2; Spliceosome-chromatin=0; U2AF1/ASXL1=3; NPM1-mutant AML=0; Oligomutated=25; Rearrangement-defined AML=0; CMML-like=7; SF3B1-dominant=0"
+  },
+  "WS_IPSSM_Moderate-High_MDSAML_PFS_p_displayed": {
+    "value": {},
+    "n": 25,
+    "events": 11,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Moderate-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=1), as in generate_figures.R; Holm (family) NA"
+  },
+  "WS_IPSSM_Moderate-High_MDSAML_PFS_p_all": {
+    "value": 0.174141009538374,
+    "n": 38,
+    "events": 11,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=5); Holm 0.871"
+  },
+  "WS_IPSSM_High_bernard_OS_n": {
+    "value": 337,
+    "n": 337,
+    "events": 224,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=34; RUNX1/BCOR=63; Spliceosome-chromatin=7; U2AF1/ASXL1=89; NPM1-mutant AML=1; Oligomutated=92; Rearrangement-defined AML=0; CMML-like=31; SF3B1-dominant=20"
+  },
+  "WS_IPSSM_High_bernard_OS_p_displayed": {
+    "value": 0.649857764273152,
+    "n": 329,
+    "events": 224,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=6), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_High_bernard_OS_p_all": {
+    "value": 4.40283648382546e-07,
+    "n": 337,
+    "events": 224,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=8); Holm 2.2e-06"
+  },
+  "WS_IPSSM_High_bernard_PFS_n": {
+    "value": 337,
+    "n": 337,
+    "events": 87,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=34; RUNX1/BCOR=63; Spliceosome-chromatin=7; U2AF1/ASXL1=89; NPM1-mutant AML=1; Oligomutated=92; Rearrangement-defined AML=0; CMML-like=31; SF3B1-dominant=20"
+  },
+  "WS_IPSSM_High_bernard_PFS_p_displayed": {
+    "value": 0.853520220805543,
+    "n": 329,
+    "events": 87,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=6), as in generate_figures.R; Holm (family) 0.955"
+  },
+  "WS_IPSSM_High_bernard_PFS_p_all": {
+    "value": 0.949658997310566,
+    "n": 337,
+    "events": 87,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=8); Holm 1"
+  },
+  "WS_IPSSM_High_MDSAML_PFS_n": {
+    "value": 81,
+    "n": 81,
+    "events": 25,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=7; RUNX1/BCOR=12; Spliceosome-chromatin=2; U2AF1/ASXL1=12; NPM1-mutant AML=0; Oligomutated=39; Rearrangement-defined AML=0; CMML-like=8; SF3B1-dominant=1"
+  },
+  "WS_IPSSM_High_MDSAML_PFS_p_displayed": {
+    "value": 0.835102041782286,
+    "n": 63,
+    "events": 25,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=3), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_High_MDSAML_PFS_p_all": {
+    "value": 0.647807014380167,
+    "n": 81,
+    "events": 25,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 1"
+  },
+  "WS_IPSSM_Very-High_bernard_OS_n": {
+    "value": 432,
+    "n": 432,
+    "events": 330,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=176; RUNX1/BCOR=85; Spliceosome-chromatin=14; U2AF1/ASXL1=65; NPM1-mutant AML=8; Oligomutated=74; Rearrangement-defined AML=3; CMML-like=4; SF3B1-dominant=3"
+  },
+  "WS_IPSSM_Very-High_bernard_OS_p_displayed": {
+    "value": 8.06965729290394e-06,
+    "n": 414,
+    "events": 330,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=5), as in generate_figures.R; Holm (family) 4.84e-05"
+  },
+  "WS_IPSSM_Very-High_bernard_OS_p_all": {
+    "value": 7.45319738789109e-05,
+    "n": 432,
+    "events": 330,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=9); Holm 0.000298"
+  },
+  "WS_IPSSM_Very-High_bernard_PFS_n": {
+    "value": 432,
+    "n": 432,
+    "events": 160,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=176; RUNX1/BCOR=85; Spliceosome-chromatin=14; U2AF1/ASXL1=65; NPM1-mutant AML=8; Oligomutated=74; Rearrangement-defined AML=3; CMML-like=4; SF3B1-dominant=3"
+  },
+  "WS_IPSSM_Very-High_bernard_PFS_p_displayed": {
+    "value": 0.47745335641627,
+    "n": 414,
+    "events": 160,
+    "subset": "IPSS-M individual, Bernard matrix category (old Supp Fig 8, n=2,241) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=5), as in generate_figures.R; Holm (family) 0.955"
+  },
+  "WS_IPSSM_Very-High_bernard_PFS_p_all": {
+    "value": 0.723384172400115,
+    "n": 432,
+    "events": 160,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=9); Holm 1"
+  },
+  "WS_IPSSM_Very-High_MDSAML_PFS_n": {
+    "value": 203,
+    "n": 203,
+    "events": 87,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "TP53-complex=72; RUNX1/BCOR=44; Spliceosome-chromatin=9; U2AF1/ASXL1=26; NPM1-mutant AML=0; Oligomutated=47; Rearrangement-defined AML=2; CMML-like=3; SF3B1-dominant=0"
+  },
+  "WS_IPSSM_Very-High_MDSAML_PFS_p_displayed": {
+    "value": 0.883220165316223,
+    "n": 189,
+    "events": 87,
+    "subset": "IPSS-M individual, ICC MDS/AML patients only (old Supp Fig 9 / new Supp Fig 11) IPSSM_Very-High",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on classes with >=10 patients (k=4), as in generate_figures.R; Holm (family) 1"
+  },
+  "WS_IPSSM_Very-High_MDSAML_PFS_p_all": {
+    "value": 0.917145633162946,
+    "n": 203,
+    "events": 87,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "log-rank on all classes present (k=7); Holm 1"
+  },
+  "WS_ELN2022_intermediate_adjusted_p_1": {
+    "value": 0.0751826330086449,
+    "n": 1202,
+    "events": 674,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "class only"
+  },
+  "WS_ELN2022_intermediate_adjusted_p_2": {
+    "value": 0.00432836697890172,
+    "n": 1202,
+    "events": 674,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "class + AGE + SEX + cohort"
+  },
+  "WS_ELN2022_intermediate_adjusted_p_3": {
+    "value": 0.00621009840399044,
+    "n": 1200,
+    "events": 673,
+    "subset": "",
+    "script": "A3_within_strata.R",
+    "note": "class + AGE + SEX (treatment-known)"
+  },
+  "B3_tp53complex_n": {
+    "value": 613,
+    "n": {},
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_tp53complex_TP53mut_pct": {
+    "value": 75.0407830342578,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "n=460"
+  },
+  "B3_tp53complex_complex_pct": {
+    "value": 97.0636215334421,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "n=595"
+  },
+  "B3_tp53complex_any5_7_17_pct": {
+    "value": 76.0195758564437,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "n=466"
+  },
+  "B3_tp53complex_neither_TP53_nor_complex_n": {
+    "value": 3,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_tp53complex_blasts_median": {
+    "value": 18,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "IQR 7-59; <10%: 30.8%, 10-19%: 20.6%, >=20%: 48.6%"
+  },
+  "B3_iccTP53_total": {
+    "value": 412,
+    "n": {},
+    "events": {},
+    "subset": "ICC AML-TP53 + MDS/AML-TP53 + MDS-TP53 (ICC_27)",
+    "script": "B3_tp53_discordance.R",
+    "note": "     AML TP53     MDS-TP53 MDS/AML TP53           248           42          122 "
+  },
+  "B3_iccTP53_discordant_n": {
+    "value": 65,
+    "n": 412,
+    "events": {},
+    "subset": "ICC TP53-defined",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_discordant_OS_logrank_p": {
+    "value": 0.00622860109061233,
+    "n": 412,
+    "events": 355,
+    "subset": "ICC TP53-defined, in vs out",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_discordant_OS_HR_adj_age_cohort": {
+    "value": 0.708117753978959,
+    "n": 412,
+    "events": 355,
+    "subset": "ICC TP53-defined, out vs in",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 0.53-0.95, P=0.0216"
+  },
+  "B3_discordant_median_OS_out": {
+    "value": 0.793976728268309,
+    "n": 65,
+    "events": 54,
+    "subset": "ICC TP53 outside class",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 0.58-0.97; inside: 0.46 (0.36-0.53)"
+  },
+  "B3_TP53mut_total": {
+    "value": 610,
+    "n": {},
+    "events": {},
+    "subset": "TP53 binary feature = 1",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_TP53mut_outside_n": {
+    "value": 150,
+    "n": 610,
+    "events": {},
+    "subset": "TP53-mutated outside TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_TP53mut_OS_logrank_p": {
+    "value": 1.975457060918e-11,
+    "n": 610,
+    "events": 508,
+    "subset": "TP53-mutated in vs out",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_TP53mut_OS_HR_adj_age_cohort": {
+    "value": 0.506251058419313,
+    "n": 610,
+    "events": 508,
+    "subset": "TP53-mutated, out vs in",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 0.41-0.63, P=9.32e-10; median out 1.16 vs in 0.55"
+  },
+  "B3_kmt2a_who_tv11_in_class_n": {
+    "value": 21,
+    "n": {},
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "TP53 16, complex 21, -5 9, -7 6, -17 7, any5/7/17 15; median top1 1.000, margin 1.000; feature t(v;11)=20"
+  },
+  "B3_blastquartile_logrank_p_TP53_complex": {
+    "value": 6.05718476009563e-13,
+    "n": 406,
+    "events": 348,
+    "subset": "TP53-complex; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_RUNX1_BCOR_high_blast": {
+    "value": 0.0120225971382037,
+    "n": 327,
+    "events": 238,
+    "subset": "RUNX1/BCOR high-blast; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_spliceosome_chromatin_myelodysplasia_related": {
+    "value": 0.678215892725894,
+    "n": 494,
+    "events": 386,
+    "subset": "spliceosome–chromatin myelodysplasia-related; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_U2AF1_ASXL1_dysplastic": {
+    "value": 0.0923583982884081,
+    "n": 251,
+    "events": 152,
+    "subset": "U2AF1/ASXL1 dysplastic; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_NPM1_mutant_AML": {
+    "value": 0.205437333615649,
+    "n": 693,
+    "events": 399,
+    "subset": "NPM1-mutant AML; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_oligomutated_MDS_AML": {
+    "value": 0.0001971147935241,
+    "n": 693,
+    "events": 358,
+    "subset": "oligomutated MDS/AML; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_rearrangement_defined_AML": {
+    "value": 0.145049457901422,
+    "n": 422,
+    "events": 217,
+    "subset": "rearrangement-defined AML; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_low_blast_myelodysplastic_CMML_like": {
+    "value": 0.526430822636641,
+    "n": 327,
+    "events": 127,
+    "subset": "low-blast myelodysplastic/CMML-like; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_blastquartile_logrank_p_SF3B1_dominant_low_blast_MDS": {
+    "value": 0.00207791710561763,
+    "n": 735,
+    "events": 270,
+    "subset": "SF3B1-dominant low-blast MDS; BM_BLASTS_PCT",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_tp53complex_cox_blasts_per10_adj": {
+    "value": 1.02490797605861,
+    "n": 613,
+    "events": 518,
+    "subset": "TP53-complex, BM_BLASTS all members, + age + cohort",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 0.983-1.068, P=0.246; with TG: HR 1.022 P=0.319 (n=524); BM_PCT subset adj: HR 1.033 P=0.248 (n=406)"
+  },
+  "B3_tp53complex_treatment_logrank_p": {
+    "value": 0.178349221540417,
+    "n": 524,
+    "events": 459,
+    "subset": "TP53-complex with TG",
+    "script": "B3_tp53_discordance.R",
+    "note": "     Intensive Non-Intensive     Untreated            292           133            99 "
+  },
+  "B3_tp53complex_treatment_LRT_adj_age_blasts_p": {
+    "value": 0.696710391649727,
+    "n": 524,
+    "events": 459,
+    "subset": "TP53-complex with TG",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_tp53complex_WHO_AML_vs_MDS_logrank_p": {
+    "value": 7.36905178929681e-07,
+    "n": 605,
+    "events": 510,
+    "subset": "TP53-complex, WHO AML vs MDS",
+    "script": "B3_tp53_discordance.R",
+    "note": "adj age+cohort HR 2.19 (1.79-2.67) P=1.47e-14"
+  },
+  "B3_tp53complex_blastbins_logrank_p": {
+    "value": 2.34592936480933e-08,
+    "n": 613,
+    "events": 518,
+    "subset": "TP53-complex, <10/10-19/>=20",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_tp53complex_margin_lt0.10_pct": {
+    "value": 1.95758564437194,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": ""
+  },
+  "B3_discordant_margin_lt0.10_pct": {
+    "value": 9.23076923076923,
+    "n": 65,
+    "events": {},
+    "subset": "65 discordant ICC TP53",
+    "script": "B3_tp53_discordance.R",
+    "note": "median top1 0.836, median margin 0.686"
+  },
+  "B3_bernard_allelic_multi_vs_mono_in_vs_out_fisher_p": {
+    "value": 7.40639717511796e-22,
+    "n": 272,
+    "events": {},
+    "subset": "Bernard TP53-mutated (feature) with allelic call",
+    "script": "B3_tp53_discordance.R",
+    "note": "            |             inside TP53-complex outside |   mono-hit                   20      59 |   multi-hit                 166      27"
+  },
+  "TRT_fig6_Intensive_OS_n_displayed": {
+    "value": 3460,
+    "n": 3460,
+    "events": 2052,
+    "subset": "Table-1 coding; Intensive",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=3454"
+  },
+  "TRT_fig6_Intensive_OS_p_displayed": {
+    "value": 5.40551593865027e-101,
+    "n": 3460,
+    "events": 2052,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 9 displayed classes; all-class P=5.41e-101; paper <0.0001"
+  },
+  "TRT_fig6_Intensive_PFS_n_displayed": {
+    "value": 263,
+    "n": 270,
+    "events": 75,
+    "subset": "Table-1 coding; Intensive",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=257"
+  },
+  "TRT_fig6_Intensive_PFS_p_displayed": {
+    "value": 0.527280987904895,
+    "n": 263,
+    "events": 75,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 6 displayed classes; all-class P=1.21e-16; paper 0.63"
+  },
+  "TRT_fig6_NonIntensive_OS_n_displayed": {
+    "value": 732,
+    "n": 732,
+    "events": 615,
+    "subset": "Table-1 coding; Non-Intensive",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=725"
+  },
+  "TRT_fig6_NonIntensive_OS_p_displayed": {
+    "value": 7.87975612940582e-43,
+    "n": 732,
+    "events": 615,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 9 displayed classes; all-class P=7.88e-43; paper <0.0001"
+  },
+  "TRT_fig6_NonIntensive_PFS_n_displayed": {
+    "value": 367,
+    "n": 380,
+    "events": 137,
+    "subset": "Table-1 coding; Non-Intensive",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=360"
+  },
+  "TRT_fig6_NonIntensive_PFS_p_displayed": {
+    "value": 1.31202542307174e-05,
+    "n": 367,
+    "events": 137,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 6 displayed classes; all-class P=2.81e-05; paper <0.0001"
+  },
+  "TRT_fig6_Untreated_OS_n_displayed": {
+    "value": 1498,
+    "n": 1515,
+    "events": 642,
+    "subset": "Table-1 coding; Untreated",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=1474"
+  },
+  "TRT_fig6_Untreated_OS_p_displayed": {
+    "value": 1.53676169587364e-58,
+    "n": 1498,
+    "events": 642,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 6 displayed classes; all-class P=9.14e-64; paper <0.0001"
+  },
+  "TRT_fig6_Untreated_PFS_n_displayed": {
+    "value": 1498,
+    "n": 1515,
+    "events": 138,
+    "subset": "Table-1 coding; Untreated",
+    "script": "A4_treatment.R",
+    "note": "classes <20 omitted; paper panel n=1474"
+  },
+  "TRT_fig6_Untreated_PFS_p_displayed": {
+    "value": 6.2275022461175e-57,
+    "n": 1498,
+    "events": 138,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "log-rank on 6 displayed classes; all-class P=3.88e-57; paper <0.0001"
+  },
+  "TRT_withinclass_TP53complex_OS_p": {
+    "value": 0.178349221540417,
+    "n": 524,
+    "events": 459,
+    "subset": "class TP53-complex; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 292 / non-intensive 133 / untreated 99; Holm 0.178; paper P=0.18"
+  },
+  "TRT_withinclass_RUNX1BCOR_OS_p": {
+    "value": 8.81512250423744e-06,
+    "n": 374,
+    "events": 274,
+    "subset": "class RUNX1/BCOR; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 176 / non-intensive 91 / untreated 107; Holm 4.41e-05; paper P=1e-04"
+  },
+  "TRT_withinclass_Spliceosomechromatin_OS_p": {
+    "value": 2.21540875252128e-36,
+    "n": 812,
+    "events": 612,
+    "subset": "class Spliceosome-chromatin; arms Intensive; Non-Intensive",
+    "script": "A4_treatment.R",
+    "note": "intensive 691 / non-intensive 121 / untreated 12; Holm 1.77e-35; paper P=1e-04"
+  },
+  "TRT_withinclass_U2AF1ASXL1_OS_p": {
+    "value": 0.0154334984996059,
+    "n": 250,
+    "events": 153,
+    "subset": "class U2AF1/ASXL1; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 46 / non-intensive 58 / untreated 146; Holm 0.0463; paper P=0.019"
+  },
+  "TRT_withinclass_NPM1mutantAML_OS_p": {
+    "value": 8.06905984841317e-44,
+    "n": 1135,
+    "events": 641,
+    "subset": "class NPM1-mutant AML; arms Intensive; Non-Intensive",
+    "script": "A4_treatment.R",
+    "note": "intensive 1045 / non-intensive 90 / untreated 4; Holm 7.26e-43; paper P=1e-04"
+  },
+  "TRT_withinclass_Oligomutated_OS_p": {
+    "value": 1.01600995052962e-07,
+    "n": 786,
+    "events": 405,
+    "subset": "class Oligomutated; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 357 / non-intensive 130 / untreated 299; Holm 6.1e-07; paper P=1e-04"
+  },
+  "TRT_withinclass_RearrangementdefinedAML_OS_p": {
+    "value": 2.86991925554204e-15,
+    "n": 801,
+    "events": 398,
+    "subset": "class Rearrangement-defined AML; arms Intensive; Non-Intensive",
+    "script": "A4_treatment.R",
+    "note": "intensive 774 / non-intensive 27 / untreated 1; Holm 2.01e-14; paper P=1e-04"
+  },
+  "TRT_withinclass_CMMLlike_OS_p": {
+    "value": 0.00435399278706148,
+    "n": 324,
+    "events": 124,
+    "subset": "class CMML-like; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 38 / non-intensive 42 / untreated 244; Holm 0.0174; paper P=0.0033"
+  },
+  "TRT_withinclass_SF3B1dominant_OS_p": {
+    "value": 0.0846909147334294,
+    "n": 684,
+    "events": 243,
+    "subset": "class SF3B1-dominant; arms Intensive; Non-Intensive; Untreated",
+    "script": "A4_treatment.R",
+    "note": "intensive 41 / non-intensive 40 / untreated 603; Holm 0.169; paper P=0.085"
+  },
+  "TRT_TP53complex_treatment_adjusted_LRT_p": {
+    "value": 0.0232241083030913,
+    "n": 524,
+    "events": 459,
+    "subset": "",
+    "script": "A4_treatment.R",
+    "note": "treatment LRT adjusted for AGE + BM_BLASTS + cohort"
+  },
+  "B3_tp53complex_blasts_Bernard_HR_per10_adj_age": {
+    "value": 1.74564595340765,
+    "n": 235,
+    "events": 180,
+    "subset": "TP53-complex, Bernard members (blasts 0-19%)",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 1.34-2.28 P=4.5e-05; quartile log-rank P=7.6e-05; Tazi: HR 1.01 P=0.51, quartile P=0.18 (n=304)"
+  },
+  "B3_tp53complex_bins_10_19_vs_lt10_HR_strat_cohort": {
+    "value": 1.55166995798442,
+    "n": 613,
+    "events": 518,
+    "subset": "TP53-complex",
+    "script": "B3_tp53_discordance.R",
+    "note": "95% CI 1.19-2.03 P=0.0013; >=20 vs 10-19: HR 0.86 (0.60-1.23) P=0.40; >=20 vs <10: HR 1.33 P=0.16"
+  },
+  "B4_ARI_k9_k10": {
+    "value": 0.686726965976098,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B4_k9_k10_mapping.R",
+    "note": "AMI 0.6883 NMI 0.6890; after merging the split: ARI 0.6867 AMI 0.6883"
+  },
+  "B4_split_class": {
+    "value": "RUNX1/BCOR high-blast;spliceosome–chromatin myelodysplasia-related",
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B4_k9_k10_mapping.R",
+    "note": ""
+  },
+  "VAL_n": {
+    "value": 1035,
+    "n": 1035,
+    "events": 639,
+    "subset": "Bayer et al., Dx AML or MDS",
+    "script": "A5_validation.R",
+    "note": ""
+  },
+  "VAL_class_only_LRT_chisq": {
+    "value": 238.625518122611,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "8 df; published 238.6"
+  },
+  "VAL_class_only_c": {
+    "value": 0.666395591461131,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "bootstrap 95% CI 0.6421-0.6894; published 0.666"
+  },
+  "VAL_AML_class_only_c": {
+    "value": 0.658624833793597,
+    "n": 543,
+    "events": 345,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "all 543 AML; bootstrap 95% CI 0.6293-0.6894; published 0.659"
+  },
+  "VAL_MDS_class_only_c": {
+    "value": 0.706396783976303,
+    "n": 492,
+    "events": 294,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "all 492 MDS; bootstrap 95% CI 0.6789-0.7348; published 0.706"
+  },
+  "VAL_AML_class_only_c_displayed506": {
+    "value": 0.651879512073687,
+    "n": 506,
+    "events": 313,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "classes with >=25 AML patients only"
+  },
+  "VAL_MDS_class_only_c_displayed483": {
+    "value": 0.704787505281408,
+    "n": 483,
+    "events": 289,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "classes with >=25 MDS patients only"
+  },
+  "VAL_risk_c": {
+    "value": 0.620552672409181,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "ELN2022/IPSS-M pooled 9-level; bootstrap 95% CI 0.6094-0.6536; published 0.621"
+  },
+  "VAL_risk_plus_marcs_c": {
+    "value": 0.690504788400835,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "bootstrap 95% CI 0.6725-0.7180"
+  },
+  "VAL_delta_c_risk_to_both": {
+    "value": 0.0699521159916537,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "bootstrap 95% CI 0.0455 to 0.0830"
+  },
+  "VAL_add_MARCS_LRT_chisq": {
+    "value": 140.476200031559,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "8 df, p=1.89e-26; dAIC 124.48; published 140.5 / 124.5"
+  },
+  "VAL_add_MARCS_delta_AIC": {
+    "value": 124.476200031559,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": ""
+  },
+  "VAL_add_risk_LRT_chisq": {
+    "value": 55.8457599558433,
+    "n": 1035,
+    "events": 639,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "8 df, p=3.02e-09; dAIC 39.85; published 55.8 / 39.9"
+  },
+  "VAL_add_risk_delta_AIC": {
+    "value": 39.8457599558433,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": ""
+  },
+  "VAL_panel_threshold": {
+    "value": 25,
+    "n": {},
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "validate_marcs_external.R plot_km: classes with < 25 patients in the subset omitted from KM panels (Fig 5c 506/543; Fig 5d 483/492)"
+  },
+  "VAL_AML_ELN2022_add_MARCS_LRT_chisq": {
+    "value": 59.2832810400073,
+    "n": 543,
+    "events": 345,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "df 7 p 2.1e-10; c 0.6107 -> 0.6564"
+  },
+  "VAL_MDS_IPSSM_add_MARCS_LRT_chisq": {
+    "value": 102.653334807016,
+    "n": 492,
+    "events": 294,
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "df 7 p 3.05e-19; c 0.6550 -> 0.7511"
+  },
+  "VAL_median_AGE": {
+    "value": 66,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "discovery median 64; 55.2% of validation above discovery cut"
+  },
+  "VAL_median_HB": {
+    "value": 9.3,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "discovery median 9.5; 42.1% of validation above discovery cut"
+  },
+  "VAL_median_PLT": {
+    "value": 64,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "discovery median 83; 41.1% of validation above discovery cut"
+  },
+  "VAL_median_WBC": {
+    "value": 4,
+    "n": 1035,
+    "events": {},
+    "subset": "",
+    "script": "A5_validation.R",
+    "note": "discovery median 6; 34.8% of validation above discovery cut"
+  },
+  "B4_classes_mapped_by_two_k10_clusters": {
+    "value": "RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related",
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B4_k9_k10_mapping.R",
+    "note": "RUNX1/BCOR high-blast: k10 5+8 sizes k10_5 282, k10_8 58, other k10 135 | spliceosome–chromatin myelodysplasia-related: k10 1+9 sizes k10_1 540, k10_9 158, other k10 215"
+  },
+  "B4_k9_classes_without_own_k10_cluster": {
+    "value": "low-blast myelodysplastic/CMML-like",
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B4_k9_k10_mapping.R",
+    "note": ""
+  },
+  "FU_median_years_all": {
+    "value": 5.04109589041096,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "reverse KM; 95% CI 4.92-5.16"
+  },
+  "FU_median_years_Tazi": {
+    "value": 6.169863014,
+    "n": 3542,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 5.99-6.34"
+  },
+  "FU_median_years_Bernard": {
+    "value": 3.83561643835616,
+    "n": 2281,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 3.68-3.99"
+  },
+  "FU_median_years_Kewan": {
+    "value": 3.2975,
+    "n": 1357,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 3.08-3.66"
+  },
+  "OS_TP53complex_n": {
+    "value": 613,
+    "n": 613,
+    "events": 518,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_TP53complex_deaths": {
+    "value": 518,
+    "n": 613,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_TP53complex_median_years": {
+    "value": 0.632876712,
+    "n": 613,
+    "events": 518,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.556-0.715; reached=TRUE"
+  },
+  "OS_TP53complex_2y": {
+    "value": 0.164225405505563,
+    "n": 613,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.136-0.199"
+  },
+  "OS_TP53complex_5y": {
+    "value": 0.0664622264462288,
+    "n": 613,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.046-0.095"
+  },
+  "OS_TP53complex_RMST5y": {
+    "value": 1.1341408043396,
+    "n": 613,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.059; diff vs TP53-complex 0.000 (se 0.083)"
+  },
+  "OS_TP53complex_HR_vs_oligo": {
+    "value": 3.66237325329449,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 3.241-4.138"
+  },
+  "OS_RUNX1BCOR_n": {
+    "value": 475,
+    "n": 475,
+    "events": 332,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_RUNX1BCOR_deaths": {
+    "value": 332,
+    "n": 475,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_RUNX1BCOR_median_years": {
+    "value": 1.45653661875428,
+    "n": 475,
+    "events": 332,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.306-1.688; reached=TRUE"
+  },
+  "OS_RUNX1BCOR_2y": {
+    "value": 0.373170569960442,
+    "n": 475,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.329-0.423"
+  },
+  "OS_RUNX1BCOR_5y": {
+    "value": 0.18904631759635,
+    "n": 475,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.151-0.236"
+  },
+  "OS_RUNX1BCOR_RMST5y": {
+    "value": 2.05344367712094,
+    "n": 475,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.086; diff vs TP53-complex 0.919 (se 0.104)"
+  },
+  "OS_RUNX1BCOR_HR_vs_TP53": {
+    "value": 0.518097163176309,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.451-0.595, p=1.1e-20; adjusted (age, sex, cohort) HR 0.431 (0.375-0.496)"
+  },
+  "OS_RUNX1BCOR_HR_vs_oligo": {
+    "value": 1.89746519302467,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.654-2.177"
+  },
+  "OS_Spliceosomechromatin_n": {
+    "value": 913,
+    "n": 913,
+    "events": 670,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_Spliceosomechromatin_deaths": {
+    "value": 670,
+    "n": 913,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_Spliceosomechromatin_median_years": {
+    "value": 1.26575342465753,
+    "n": 913,
+    "events": 670,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.142-1.402; reached=TRUE"
+  },
+  "OS_Spliceosomechromatin_2y": {
+    "value": 0.37447494303756,
+    "n": 913,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.344-0.408"
+  },
+  "OS_Spliceosomechromatin_5y": {
+    "value": 0.243583409305666,
+    "n": 913,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.216-0.275"
+  },
+  "OS_Spliceosomechromatin_RMST5y": {
+    "value": 2.08848206768947,
+    "n": 913,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.064; diff vs TP53-complex 0.954 (se 0.087)"
+  },
+  "OS_Spliceosomechromatin_HR_vs_TP53": {
+    "value": 0.492255032512194,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.439-0.553, p=2.7e-33; adjusted (age, sex, cohort) HR 0.465 (0.411-0.527)"
+  },
+  "OS_Spliceosomechromatin_HR_vs_oligo": {
+    "value": 1.80282166487223,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.609-2.020"
+  },
+  "OS_U2AF1ASXL1_n": {
+    "value": 363,
+    "n": 363,
+    "events": 212,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_U2AF1ASXL1_deaths": {
+    "value": 212,
+    "n": 363,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_U2AF1ASXL1_median_years": {
+    "value": 1.88219178082192,
+    "n": 363,
+    "events": 212,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.652-2.216; reached=TRUE"
+  },
+  "OS_U2AF1ASXL1_2y": {
+    "value": 0.485854188537963,
+    "n": 363,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.431-0.548"
+  },
+  "OS_U2AF1ASXL1_5y": {
+    "value": 0.194018624037281,
+    "n": 363,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.142-0.265"
+  },
+  "OS_U2AF1ASXL1_RMST5y": {
+    "value": 2.48084576777807,
+    "n": 363,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.103; diff vs TP53-complex 1.347 (se 0.119)"
+  },
+  "OS_U2AF1ASXL1_HR_vs_TP53": {
+    "value": 0.409308580098313,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.349-0.480, p=8.7e-28; adjusted (age, sex, cohort) HR 0.380 (0.322-0.448)"
+  },
+  "OS_U2AF1ASXL1_HR_vs_oligo": {
+    "value": 1.499040796096,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.278-1.758"
+  },
+  "OS_NPM1mutantAML_n": {
+    "value": 1145,
+    "n": 1145,
+    "events": 645,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_NPM1mutantAML_deaths": {
+    "value": 645,
+    "n": 1145,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_NPM1mutantAML_median_years": {
+    "value": 2.75616438356164,
+    "n": 1145,
+    "events": 645,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 2.181-3.841; reached=TRUE"
+  },
+  "OS_NPM1mutantAML_2y": {
+    "value": 0.545769471242549,
+    "n": 1145,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.518-0.576"
+  },
+  "OS_NPM1mutantAML_5y": {
+    "value": 0.442705393458739,
+    "n": 1145,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.414-0.473"
+  },
+  "OS_NPM1mutantAML_RMST5y": {
+    "value": 2.86506888520154,
+    "n": 1145,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.062; diff vs TP53-complex 1.731 (se 0.085)"
+  },
+  "OS_NPM1mutantAML_HR_vs_TP53": {
+    "value": 0.280152106287563,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.249-0.315, p=8.2e-100; adjusted (age, sex, cohort) HR 0.266 (0.233-0.302)"
+  },
+  "OS_NPM1mutantAML_HR_vs_oligo": {
+    "value": 1.02602158092167,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.915-1.151"
+  },
+  "OS_Oligomutated_n": {
+    "value": 1088,
+    "n": 1088,
+    "events": 532,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_Oligomutated_deaths": {
+    "value": 532,
+    "n": 1088,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_Oligomutated_median_years": {
+    "value": 3.37260273972603,
+    "n": 1088,
+    "events": 532,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 2.877-4.060; reached=TRUE"
+  },
+  "OS_Oligomutated_2y": {
+    "value": 0.613876567038557,
+    "n": 1088,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.583-0.646"
+  },
+  "OS_Oligomutated_5y": {
+    "value": 0.41559385717556,
+    "n": 1088,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.382-0.452"
+  },
+  "OS_Oligomutated_RMST5y": {
+    "value": 3.08560556105303,
+    "n": 1088,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.063; diff vs TP53-complex 1.951 (se 0.086)"
+  },
+  "OS_Oligomutated_HR_vs_TP53": {
+    "value": 0.273046991892629,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.242-0.309, p=2.3e-96; adjusted (age, sex, cohort) HR 0.279 (0.247-0.316)"
+  },
+  "OS_RearrangementdefinedAML_n": {
+    "value": 870,
+    "n": 870,
+    "events": 435,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_RearrangementdefinedAML_deaths": {
+    "value": 435,
+    "n": 870,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_RearrangementdefinedAML_median_years": {
+    "value": 4.931506849,
+    "n": 870,
+    "events": 435,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 3.667-7.205; reached=TRUE"
+  },
+  "OS_RearrangementdefinedAML_2y": {
+    "value": 0.627113823796439,
+    "n": 870,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.595-0.661"
+  },
+  "OS_RearrangementdefinedAML_5y": {
+    "value": 0.495410960843839,
+    "n": 870,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.462-0.531"
+  },
+  "OS_RearrangementdefinedAML_RMST5y": {
+    "value": 3.19701361358381,
+    "n": 870,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.068; diff vs TP53-complex 2.063 (se 0.090)"
+  },
+  "OS_RearrangementdefinedAML_HR_vs_TP53": {
+    "value": 0.230363914062613,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.202-0.262, p=1.2e-109; adjusted (age, sex, cohort) HR 0.267 (0.232-0.307)"
+  },
+  "OS_RearrangementdefinedAML_HR_vs_oligo": {
+    "value": 0.843678637387146,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.743-0.958"
+  },
+  "OS_CMMLlike_n": {
+    "value": 520,
+    "n": 520,
+    "events": 182,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_CMMLlike_deaths": {
+    "value": 182,
+    "n": 520,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_CMMLlike_median_years": {
+    "value": 6.21,
+    "n": 520,
+    "events": 182,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 5.085-9.218; reached=TRUE"
+  },
+  "OS_CMMLlike_2y": {
+    "value": 0.793519156148283,
+    "n": 520,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.756-0.833"
+  },
+  "OS_CMMLlike_5y": {
+    "value": 0.557636819107178,
+    "n": 520,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.506-0.615"
+  },
+  "OS_CMMLlike_RMST5y": {
+    "value": 3.789059917399,
+    "n": 520,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.082; diff vs TP53-complex 2.655 (se 0.101)"
+  },
+  "OS_CMMLlike_HR_vs_TP53": {
+    "value": 0.17585268466052,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.148-0.208, p=2.7e-89; adjusted (age, sex, cohort) HR 0.149 (0.125-0.177)"
+  },
+  "OS_CMMLlike_HR_vs_oligo": {
+    "value": 0.644038168820713,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.544-0.762"
+  },
+  "OS_SF3B1dominant_n": {
+    "value": 1193,
+    "n": 1193,
+    "events": 390,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_SF3B1dominant_deaths": {
+    "value": 390,
+    "n": 1193,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_SF3B1dominant_median_years": {
+    "value": 6.15583333333333,
+    "n": 1193,
+    "events": 390,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 5.723-6.877; reached=TRUE"
+  },
+  "OS_SF3B1dominant_2y": {
+    "value": 0.841904527291133,
+    "n": 1193,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.819-0.866"
+  },
+  "OS_SF3B1dominant_5y": {
+    "value": 0.587390203908345,
+    "n": 1193,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.550-0.627"
+  },
+  "OS_SF3B1dominant_RMST5y": {
+    "value": 4.02194351077951,
+    "n": 1193,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "se 0.050; diff vs TP53-complex 2.888 (se 0.077)"
+  },
+  "OS_SF3B1dominant_HR_vs_TP53": {
+    "value": 0.162370193834315,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.142-0.185, p=2.1e-158; adjusted (age, sex, cohort) HR 0.147 (0.128-0.170)"
+  },
+  "OS_SF3B1dominant_HR_vs_oligo": {
+    "value": 0.594660255031032,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.522-0.678"
+  },
+  "PFS_TP53complex_median_years": {
+    "value": 2.25753424657534,
+    "n": 235,
+    "events": 72,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.630-NA"
+  },
+  "PFS_RUNX1BCOR_median_years": {
+    "value": 2.92602739726027,
+    "n": 187,
+    "events": 55,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 2.249-NA"
+  },
+  "PFS_Spliceosomechromatin_median_years": {
+    "value": 1.95342465753425,
+    "n": 24,
+    "events": 8,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 1.334-NA"
+  },
+  "PFS_U2AF1ASXL1_median_years": {
+    "value": 4.2986301369863,
+    "n": 238,
+    "events": 61,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 3.332-NA"
+  },
+  "PFS_NPM1mutantAML_median_years": {
+    "value": {},
+    "n": 10,
+    "events": 3,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.764-NA"
+  },
+  "PFS_Oligomutated_median_years": {
+    "value": {},
+    "n": 540,
+    "events": 101,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI NA-NA"
+  },
+  "PFS_RearrangementdefinedAML_median_years": {
+    "value": {},
+    "n": 3,
+    "events": 1,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 0.063-NA"
+  },
+  "PFS_CMMLlike_median_years": {
+    "value": {},
+    "n": 317,
+    "events": 31,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI 8.940-NA"
+  },
+  "PFS_SF3B1dominant_median_years": {
+    "value": {},
+    "n": 727,
+    "events": 28,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": "95% CI NA-NA"
+  },
+  "OS_9class_logrank_p": {
+    "value": 1.48053591828486e-267,
+    "n": 7180,
+    "events": 3916,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "chisq 1263.9, 8 df"
+  },
+  "OS_9class_cox_c": {
+    "value": 0.655794669247439,
+    "n": 7180,
+    "events": 3916,
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "OS_9class_PH_global_p": {
+    "value": 3.12628159799873e-83,
+    "n": 7180,
+    "events": {},
+    "subset": "",
+    "script": "A6_survival_core.R",
+    "note": "cox.zph chisq 408.3, 8 df"
+  },
+  "PFS_9class_logrank_p_all": {
+    "value": 2.13496890898166e-63,
+    "n": 2281,
+    "events": 360,
+    "subset": "Bernard",
+    "script": "A6_survival_core.R",
+    "note": ""
+  },
+  "PFS_6class_logrank_p_displayed": {
+    "value": 4.14475567288477e-63,
+    "n": 2244,
+    "events": 348,
+    "subset": "Bernard, classes >= 40",
+    "script": "A6_survival_core.R",
+    "note": "TP53-complex; RUNX1/BCOR; U2AF1/ASXL1; Oligomutated; CMML-like; SF3B1-dominant"
+  },
+  "B5_n_overlap": {
+    "value": 2279,
+    "n": {},
+    "events": {},
+    "subset": "master x Bernard MOLECULAR_GROUP",
+    "script": "B5_bernard_concordance.R",
+    "note": ""
+  },
+  "B5_ARI": {
+    "value": 0.253995321869438,
+    "n": 2279,
+    "events": {},
+    "subset": "Bernard overlap",
+    "script": "B5_bernard_concordance.R",
+    "note": "AMI 0.2866 NMI 0.2945"
+  },
+  "B5_pct_reclassified": {
+    "value": 36.5949978060553,
+    "n": 2279,
+    "events": {},
+    "subset": "Bernard overlap",
+    "script": "B5_bernard_concordance.R",
+    "note": "n=834"
+  },
+  "B5_forward_LRT_chisq": {
+    "value": 73.6288961579103,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "df=8 P=9.28e-13; c 0.6804 -> 0.6977"
+  },
+  "B5_reverse_LRT_chisq": {
+    "value": 131.536409541779,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "df=17 P=9.48e-20; c 0.6770 -> 0.6977"
+  },
+  "B5_cindex_Bernard": {
+    "value": 0.680368113670265,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI 0.6646-0.7007 (B=1000)"
+  },
+  "B5_cindex_MARCS": {
+    "value": 0.677005898053606,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI 0.6606-0.6928 (B=1000)"
+  },
+  "B5_cindex_Both": {
+    "value": 0.697667866984986,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI 0.6831-0.7180 (B=1000)"
+  },
+  "B5_delta_c_MARCS_minus_Bernard": {
+    "value": -0.00336221561665895,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI -0.0202 to 0.0075; boot P=0.342"
+  },
+  "B5_delta_c_Both_minus_Bernard": {
+    "value": 0.0172997533147207,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI 0.0100 to 0.0263; boot P=0"
+  },
+  "B5_delta_c_Both_minus_MARCS": {
+    "value": 0.0206619689313796,
+    "n": 2279,
+    "events": 1115,
+    "subset": "Bernard overlap with OS>0",
+    "script": "B5_bernard_concordance.R",
+    "note": "bootstrap 95% CI 0.0151 to 0.0336; boot P=0"
+  },
+  "B6_runx1_bcor_both_pct_RUNX1BCOR_class": {
+    "value": 8.21052631578947,
+    "n": 475,
+    "events": {},
+    "subset": "RUNX1/BCOR high-blast",
+    "script": "B6_class_architecture.R",
+    "note": "RUNX1-only 42.3%, BCOR-only 4.6%; spliceosome-chromatin both 5.3%"
+  },
+  "B6_rearr_any_rearrangement_feature_n": {
+    "value": 473,
+    "n": 870,
+    "events": {},
+    "subset": "rearrangement-defined AML",
+    "script": "B6_class_architecture.R",
+    "note": "54.4%; no rearrangement feature 397; no rearrangement and no CEBPA 253"
+  },
+  "B6_rearr_ICC_rearrangement_label_n": {
+    "value": 395,
+    "n": 870,
+    "events": {},
+    "subset": "rearrangement-defined AML",
+    "script": "B6_class_architecture.R",
+    "note": "ICC AML NOS 276; CEBPAbi 105; MR-Cyto 55; MR-Gen 23"
+  },
+  "B6_npm1_ICC_AML_NPM1_n": {
+    "value": 1079,
+    "n": 1145,
+    "events": {},
+    "subset": "NPM1-mutant AML",
+    "script": "B6_class_architecture.R",
+    "note": "MDS/MDS-AML labels 11; CMML 3; NPM1 feature negative 47; blasts<20 43"
+  },
+  "B6_margin_lt0.10_pct_all": {
+    "value": 6.32311977715877,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B6_class_architecture.R",
+    "note": "range by class 0.9%-11.6%; top1<0.5: 5.8%"
+  },
+  "B7_mdsaml_stratified_cox_class_LRT_p": {
+    "value": 0.000673020567014095,
+    "n": 650,
+    "events": 427,
+    "subset": "ICC MDS/AML (n=650), strata = subtype, + age + cohort",
+    "script": "B7_mdsaml_interface.R",
+    "note": "chisq=27.12 df=8; unadjusted chisq=29.35 P=0.000275; +TG chisq=10.69 P=0.22 (n=449)"
+  },
+  "B7_logrank_OS_MR-Gen_ge10": {
+    "value": 3.01206209084302e-06,
+    "n": 297,
+    "events": 182,
+    "subset": "ICC MDS/AML MR-Gen, classes n>=10",
+    "script": "B7_mdsaml_interface.R",
+    "note": "all-classes P=2.82e-06 (n=299)"
+  },
+  "B7_logrank_OS_MR-Cyto_ge10": {
+    "value": 0.583075476607926,
+    "n": 110,
+    "events": 82,
+    "subset": "ICC MDS/AML MR-Cyto, classes n>=10",
+    "script": "B7_mdsaml_interface.R",
+    "note": "all-classes P=0.561 (n=127)"
+  },
+  "B7_logrank_OS_TP53_ge10": {
+    "value": 0.144266448589831,
+    "n": 119,
+    "events": 97,
+    "subset": "ICC MDS/AML TP53, classes n>=10",
+    "script": "B7_mdsaml_interface.R",
+    "note": "all-classes P=0.311 (n=122)"
+  },
+  "B7_logrank_OS_NOS_ge10": {
+    "value": 0.116474114642775,
+    "n": 91,
+    "events": 42,
+    "subset": "ICC MDS/AML NOS, classes n>=10",
+    "script": "B7_mdsaml_interface.R",
+    "note": "all-classes P=0.324 (n=102)"
+  },
+  "B7_pfs_Bernard_mdsaml_n": {
+    "value": 363,
+    "n": {},
+    "events": {},
+    "subset": "ICC MDS/AML (ICC_27) in Bernard",
+    "script": "B7_mdsaml_interface.R",
+    "note": "MR-Gen 158, MR-Cyto 68, TP53 86, NOS 51"
+  },
+  "B7_pfs_matrixICC_Bernard_mdsaml_n": {
+    "value": 391,
+    "n": {},
+    "events": {},
+    "subset": "ICC MDS/AML (matrix labels) in Bernard",
+    "script": "B7_mdsaml_interface.R",
+    "note": "MDS/AML MR-Cyto 60, MDS/AML MR-Gen 140, MDS/AML NOS 118, MDS/AML TP53 73"
+  },
+  "B7_pfs_stratified_cox_class_LRT_p": {
+    "value": 0.259149258136946,
+    "n": 363,
+    "events": 136,
+    "subset": "Bernard ICC MDS/AML, strata = subtype, + age",
+    "script": "B7_mdsaml_interface.R",
+    "note": "chisq=8.91 df=7"
+  },
+  "B8_n_seeds": {
+    "value": 100,
+    "n": {},
+    "events": {},
+    "subset": "k=9 EM restarts",
+    "script": "B8_seed_stability.R",
+    "note": "published objective -72619.524 = best seed 68; 1 seeds identical to published (ARI>0.9999)"
+  },
+  "B8_seeds_within_1_loglik_of_best": {
+    "value": 1,
+    "n": 100,
+    "events": {},
+    "subset": "k=9 EM restarts",
+    "script": "B8_seed_stability.R",
+    "note": "within 10 units: 2; distinct partition groups (ARI<0.999): 100; objective-based optima: 35"
+  },
+  "B8_ARI_vs_published_median": {
+    "value": 0.937041388136438,
+    "n": 100,
+    "events": {},
+    "subset": "all seeds",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.923-0.948; min 0.671; top-10 pairwise median 0.915 (min 0.654)"
+  },
+  "B8_patient_stability_median_all100": {
+    "value": 0.956225546605293,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.952-0.979; same-class-as-final median 1.000 (IQR 0.990-1.000)"
+  },
+  "B8_patient_stability_median_top10": {
+    "value": 0.940938362465501,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.912-0.982"
+  },
+  "B8_class_stability_cocl_all100_median_TP53_complex": {
+    "value": 0.982140522875817,
+    "n": 613,
+    "events": {},
+    "subset": "TP53-complex",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.982-0.982; top10 median 0.974; Jaccard>0.8 in 100% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_RUNX1_BCOR_high_blast": {
+    "value": 0.956181434599156,
+    "n": 475,
+    "events": {},
+    "subset": "RUNX1/BCOR high-blast",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.953-0.958; top10 median 0.934; Jaccard>0.8 in 97% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_spliceosome_chromatin_myelodysplasia_related": {
+    "value": 0.950043859649123,
+    "n": 913,
+    "events": {},
+    "subset": "spliceosome–chromatin myelodysplasia-related",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.942-0.954; top10 median 0.877; Jaccard>0.8 in 97% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_U2AF1_ASXL1_dysplastic": {
+    "value": 0.963259668508287,
+    "n": 363,
+    "events": {},
+    "subset": "U2AF1/ASXL1 dysplastic",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.963-0.963; top10 median 0.980; Jaccard>0.8 in 99% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_NPM1_mutant_AML": {
+    "value": 0.995865384615385,
+    "n": 1145,
+    "events": {},
+    "subset": "NPM1-mutant AML",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.996-0.996; top10 median 0.995; Jaccard>0.8 in 100% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_oligomutated_MDS_AML": {
+    "value": 0.951554737810488,
+    "n": 1088,
+    "events": {},
+    "subset": "oligomutated MDS/AML",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.945-0.952; top10 median 0.941; Jaccard>0.8 in 99% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_rearrangement_defined_AML": {
+    "value": 0.956225546605293,
+    "n": 870,
+    "events": {},
+    "subset": "rearrangement-defined AML",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.956-0.956; top10 median 0.932; Jaccard>0.8 in 99% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_low_blast_myelodysplastic_CMML_like": {
+    "value": 0.951811175337187,
+    "n": 520,
+    "events": {},
+    "subset": "low-blast myelodysplastic/CMML-like",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.949-0.952; top10 median 0.906; Jaccard>0.8 in 97% of seeds"
+  },
+  "B8_class_stability_cocl_all100_median_SF3B1_dominant_low_blast_MDS": {
+    "value": 0.978632550335571,
+    "n": 1193,
+    "events": {},
+    "subset": "SF3B1-dominant low-blast MDS",
+    "script": "B8_seed_stability.R",
+    "note": "IQR 0.979-0.979; top10 median 0.982; Jaccard>0.8 in 99% of seeds"
+  },
+  "B9_class_by_cohort_chisq": {
+    "value": 4471.74178087474,
+    "n": 7180,
+    "events": {},
+    "subset": "all",
+    "script": "B9_cohort_consistency.R",
+    "note": "df=16 P=0; May run: 46251.14"
+  },
+  "B9_cohort_x_class_interaction_p": {
+    "value": 1.58234714035036e-08,
+    "n": 7180,
+    "events": 3916,
+    "subset": "pooled, strata(cohort), + age + sex",
+    "script": "B9_cohort_consistency.R",
+    "note": "chisq=68.9 df=16; covariate-cohort version chisq=85.4 df=16 P=1.78e-11"
+  },
+  "B9_cindex_class_alone_Tazi": {
+    "value": 0.615281834951988,
+    "n": 3542,
+    "events": 2266,
+    "subset": "Tazi",
+    "script": "B9_cohort_consistency.R",
+    "note": "SE 0.0058; class LRT (adj age+sex) chisq=365.5 df=8 P=4.49e-74; k=9 classes"
+  },
+  "B9_cindex_class_alone_Bernard": {
+    "value": 0.677166541722555,
+    "n": 2281,
+    "events": 1115,
+    "subset": "Bernard",
+    "script": "B9_cohort_consistency.R",
+    "note": "SE 0.0085; class LRT (adj age+sex) chisq=392.4 df=8 P=7.99e-80; k=9 classes"
+  },
+  "B9_cindex_class_alone_Kewan": {
+    "value": 0.709187973430267,
+    "n": 1357,
+    "events": 535,
+    "subset": "Kewan",
+    "script": "B9_cohort_consistency.R",
+    "note": "SE 0.0112; class LRT (adj age+sex) chisq=271.3 df=8 P=5.28e-54; k=9 classes"
+  },
+  "AV_AML_ELN2022_n": {
+    "value": 3217,
+    "n": 3217,
+    "events": 1931,
+    "subset": "ELN-eligible (PD id | WHO2016 AML) & not ELN2024-scored & is_AML_flag; ELN2022_plot proxy",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_LRT_chisq": {
+    "value": 155.290824396914,
+    "n": 3217,
+    "events": 1931,
+    "subset": "ELN-eligible (PD id | WHO2016 AML) & not ELN2024-scored & is_AML_flag; ELN2022_plot proxy",
+    "script": "A2_added_value.R",
+    "note": "df=8"
+  },
+  "AV_AML_ELN2022_LRT_df": {
+    "value": 8,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_LRT_p": {
+    "value": 1.54208121981877e-29,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_delta_AIC": {
+    "value": 139.290824396914,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_AML_ELN2022_c_score": {
+    "value": 0.611831549938021,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5992-0.6228 (B=1000)"
+  },
+  "AV_AML_ELN2022_c_score_plus_marcs": {
+    "value": 0.636852269370335,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6243-0.6490"
+  },
+  "AV_AML_ELN2022_c_marcs_alone": {
+    "value": 0.609983797906655,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5996-0.6232"
+  },
+  "AV_AML_ELN2022_delta_c": {
+    "value": 0.0250207194323139,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0208 to 0.0309"
+  },
+  "AV_AML_ELN2022_delta_c_lo": {
+    "value": 0.0207689114784489,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_delta_c_hi": {
+    "value": 0.0309191372742102,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_cv_c_score": {
+    "value": 0.607911591343371,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_AML_ELN2022_cv_c_marcs": {
+    "value": 0.601619706609966,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_AML_ELN2022_cv_c_both": {
+    "value": 0.632010984291534,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_AML_ELN2022_fig4denom_n": {
+    "value": 3311,
+    "n": 3311,
+    "events": 2003,
+    "subset": "ELN-eligible & not ELN2024-scored (3,311), eln2022_fig4",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_fig4denom_LRT_chisq": {
+    "value": 170.050741626204,
+    "n": 3311,
+    "events": 2003,
+    "subset": "ELN-eligible & not ELN2024-scored (3,311), eln2022_fig4",
+    "script": "A2_added_value.R",
+    "note": "df=8"
+  },
+  "AV_AML_ELN2022_fig4denom_LRT_df": {
+    "value": 8,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_fig4denom_LRT_p": {
+    "value": 1.25850929796261e-32,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_fig4denom_delta_AIC": {
+    "value": 154.050741626204,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_AML_ELN2022_fig4denom_c_score": {
+    "value": 0.611628723007499,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5994-0.6227 (B=1000)"
+  },
+  "AV_AML_ELN2022_fig4denom_c_score_plus_marcs": {
+    "value": 0.637144782505846,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6249-0.6492"
+  },
+  "AV_AML_ELN2022_fig4denom_c_marcs_alone": {
+    "value": 0.610691844849826,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5996-0.6230"
+  },
+  "AV_AML_ELN2022_fig4denom_delta_c": {
+    "value": 0.0255160594983466,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0209 to 0.0311"
+  },
+  "AV_AML_ELN2022_fig4denom_delta_c_lo": {
+    "value": 0.0208862565901849,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_fig4denom_delta_c_hi": {
+    "value": 0.0311223069989463,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2022_fig4denom_cv_c_score": {
+    "value": 0.607785868253661,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_AML_ELN2022_fig4denom_cv_c_marcs": {
+    "value": 0.602855244503254,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_AML_ELN2022_fig4denom_cv_c_both": {
+    "value": 0.633109217823215,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_AML_ELN2024_n": {
+    "value": 324,
+    "n": 324,
+    "events": 315,
+    "subset": "324 AML-flagged patients_3scores patients, ELN2024 LI categories",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2024_LRT_chisq": {
+    "value": 9.42479463543532,
+    "n": 324,
+    "events": 315,
+    "subset": "324 AML-flagged patients_3scores patients, ELN2024 LI categories",
+    "script": "A2_added_value.R",
+    "note": "df=8"
+  },
+  "AV_AML_ELN2024_LRT_df": {
+    "value": 8,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2024_LRT_p": {
+    "value": 0.307736819918132,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2024_delta_AIC": {
+    "value": -6.57520536456468,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_AML_ELN2024_c_score": {
+    "value": 0.57395689522933,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5430-0.6036 (B=1000)"
+  },
+  "AV_AML_ELN2024_c_score_plus_marcs": {
+    "value": 0.592259165516184,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5603-0.6297"
+  },
+  "AV_AML_ELN2024_c_marcs_alone": {
+    "value": 0.560151096793987,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.5362-0.6045"
+  },
+  "AV_AML_ELN2024_delta_c": {
+    "value": 0.0183022702868538,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0015 to 0.0456"
+  },
+  "AV_AML_ELN2024_delta_c_lo": {
+    "value": 0.00145907424513152,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2024_delta_c_hi": {
+    "value": 0.0456251842443378,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_AML_ELN2024_cv_c_score": {
+    "value": 0.564212302500383,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_AML_ELN2024_cv_c_marcs": {
+    "value": 0.529166666666667,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_AML_ELN2024_cv_c_both": {
+    "value": 0.560872066267832,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcat_2201_n": {
+    "value": 2201,
+    "n": 2201,
+    "events": 1061,
+    "subset": "Bernard, !is_AML_flag, IPSSM_risk & IPSSM_score non-NA",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2201_LRT_chisq": {
+    "value": 33.8370504125887,
+    "n": 2201,
+    "events": 1061,
+    "subset": "Bernard, !is_AML_flag, IPSSM_risk & IPSSM_score non-NA",
+    "script": "A2_added_value.R",
+    "note": "df=7"
+  },
+  "AV_MDS_IPSSMcat_2201_LRT_df": {
+    "value": 7,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2201_LRT_p": {
+    "value": 1.84770083043678e-05,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2201_delta_AIC": {
+    "value": 19.8370504125887,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_MDS_IPSSMcat_2201_c_score": {
+    "value": 0.735742793756575,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7195-0.7500 (B=1000)"
+  },
+  "AV_MDS_IPSSMcat_2201_c_score_plus_marcs": {
+    "value": 0.743405408263691,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7265-0.7585"
+  },
+  "AV_MDS_IPSSMcat_2201_c_marcs_alone": {
+    "value": 0.67474296817596,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6564-0.6910"
+  },
+  "AV_MDS_IPSSMcat_2201_delta_c": {
+    "value": 0.00766261450711525,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0040 to 0.0116"
+  },
+  "AV_MDS_IPSSMcat_2201_delta_c_lo": {
+    "value": 0.00399657249503702,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2201_delta_c_hi": {
+    "value": 0.0115731190028969,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2201_cv_c_score": {
+    "value": 0.730973015505962,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcat_2201_cv_c_marcs": {
+    "value": 0.666016868958953,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_MDS_IPSSMcat_2201_cv_c_both": {
+    "value": 0.737997381341546,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcont_2201_n": {
+    "value": 2201,
+    "n": 2201,
+    "events": 1061,
+    "subset": "same 2,201",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2201_LRT_chisq": {
+    "value": 10.4660292176122,
+    "n": 2201,
+    "events": 1061,
+    "subset": "same 2,201",
+    "script": "A2_added_value.R",
+    "note": "df=7"
+  },
+  "AV_MDS_IPSSMcont_2201_LRT_df": {
+    "value": 7,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2201_LRT_p": {
+    "value": 0.163665801641243,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2201_delta_AIC": {
+    "value": -3.53397078238777,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_MDS_IPSSMcont_2201_c_score": {
+    "value": 0.749292654418374,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7329-0.7649 (B=1000)"
+  },
+  "AV_MDS_IPSSMcont_2201_c_score_plus_marcs": {
+    "value": 0.7502961578014,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7339-0.7663"
+  },
+  "AV_MDS_IPSSMcont_2201_c_marcs_alone": {
+    "value": 0.67474296817596,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6564-0.6910"
+  },
+  "AV_MDS_IPSSMcont_2201_delta_c": {
+    "value": 0.00100350338302579,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI -0.0003 to 0.0039"
+  },
+  "AV_MDS_IPSSMcont_2201_delta_c_lo": {
+    "value": -0.000331017704096936,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2201_delta_c_hi": {
+    "value": 0.00389161358827014,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2201_cv_c_score": {
+    "value": 0.74912525916274,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcont_2201_cv_c_marcs": {
+    "value": 0.666016868958953,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_MDS_IPSSMcont_2201_cv_c_both": {
+    "value": 0.747801013526578,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcat_2902_n": {
+    "value": 2902,
+    "n": 2902,
+    "events": 1292,
+    "subset": "Bernard + Kewan, !is_AML_flag, IPSSM_risk & IPSSM_score non-NA",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2902_LRT_chisq": {
+    "value": 43.8113518558384,
+    "n": 2902,
+    "events": 1292,
+    "subset": "Bernard + Kewan, !is_AML_flag, IPSSM_risk & IPSSM_score non-NA",
+    "script": "A2_added_value.R",
+    "note": "df=7"
+  },
+  "AV_MDS_IPSSMcat_2902_LRT_df": {
+    "value": 7,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2902_LRT_p": {
+    "value": 2.32454864260353e-07,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2902_delta_AIC": {
+    "value": 29.8113518558384,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_MDS_IPSSMcat_2902_c_score": {
+    "value": 0.733275231147272,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7193-0.7464 (B=1000)"
+  },
+  "AV_MDS_IPSSMcat_2902_c_score_plus_marcs": {
+    "value": 0.739294068365692,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7259-0.7529"
+  },
+  "AV_MDS_IPSSMcat_2902_c_marcs_alone": {
+    "value": 0.67917592504818,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6636-0.6955"
+  },
+  "AV_MDS_IPSSMcat_2902_delta_c": {
+    "value": 0.00601883721842067,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0035 to 0.0105"
+  },
+  "AV_MDS_IPSSMcat_2902_delta_c_lo": {
+    "value": 0.00350919558205654,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2902_delta_c_hi": {
+    "value": 0.0105162946665143,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcat_2902_cv_c_score": {
+    "value": 0.728673478453138,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcat_2902_cv_c_marcs": {
+    "value": 0.674125352819404,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_MDS_IPSSMcat_2902_cv_c_both": {
+    "value": 0.73549788792267,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcont_2902_n": {
+    "value": 2902,
+    "n": 2902,
+    "events": 1292,
+    "subset": "same 2,902",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2902_LRT_chisq": {
+    "value": 13.9314238236366,
+    "n": 2902,
+    "events": 1292,
+    "subset": "same 2,902",
+    "script": "A2_added_value.R",
+    "note": "df=7"
+  },
+  "AV_MDS_IPSSMcont_2902_LRT_df": {
+    "value": 7,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2902_LRT_p": {
+    "value": 0.0524145764768881,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2902_delta_AIC": {
+    "value": -0.0685761763634218,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_MDS_IPSSMcont_2902_c_score": {
+    "value": 0.745903771066799,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7315-0.7594 (B=1000)"
+  },
+  "AV_MDS_IPSSMcont_2902_c_score_plus_marcs": {
+    "value": 0.747482307536922,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.7340-0.7605"
+  },
+  "AV_MDS_IPSSMcont_2902_c_marcs_alone": {
+    "value": 0.67917592504818,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6636-0.6955"
+  },
+  "AV_MDS_IPSSMcont_2902_delta_c": {
+    "value": 0.0015785364701234,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0003 to 0.0041"
+  },
+  "AV_MDS_IPSSMcont_2902_delta_c_lo": {
+    "value": 0.000255471486880729,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2902_delta_c_hi": {
+    "value": 0.00411697835940694,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_MDS_IPSSMcont_2902_cv_c_score": {
+    "value": 0.745794333150854,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_MDS_IPSSMcont_2902_cv_c_marcs": {
+    "value": 0.674125352819404,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_MDS_IPSSMcont_2902_cv_c_both": {
+    "value": 0.74552329439395,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_POOLED_7140_n": {
+    "value": 7140,
+    "n": 7140,
+    "events": 3887,
+    "subset": "RiskStrat_final != IPSSM_NA (12-level pooled annotation)",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_POOLED_7140_LRT_chisq": {
+    "value": 460.447730155072,
+    "n": 7140,
+    "events": 3887,
+    "subset": "RiskStrat_final != IPSSM_NA (12-level pooled annotation)",
+    "script": "A2_added_value.R",
+    "note": "df=8"
+  },
+  "AV_POOLED_7140_LRT_df": {
+    "value": 8,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_POOLED_7140_LRT_p": {
+    "value": 2.13312817536386e-94,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_POOLED_7140_delta_AIC": {
+    "value": 444.447730155072,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "AIC(score alone) - AIC(score + MARCS); positive favours MARCS"
+  },
+  "AV_POOLED_7140_c_score": {
+    "value": 0.631736422414542,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6246-0.6442 (B=1000)"
+  },
+  "AV_POOLED_7140_c_score_plus_marcs": {
+    "value": 0.675681033403194,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6673-0.6844"
+  },
+  "AV_POOLED_7140_c_marcs_alone": {
+    "value": 0.656416264341562,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.6456-0.6648"
+  },
+  "AV_POOLED_7140_delta_c": {
+    "value": 0.043944610988652,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "bootstrap 95% CI 0.0345 to 0.0497"
+  },
+  "AV_POOLED_7140_delta_c_lo": {
+    "value": 0.0345455645425276,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_POOLED_7140_delta_c_hi": {
+    "value": 0.0497420997571566,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": ""
+  },
+  "AV_POOLED_7140_cv_c_score": {
+    "value": 0.629037729176059,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "AV_POOLED_7140_cv_c_marcs": {
+    "value": 0.651796843450676,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean (class labels fixed; clustering not refit)"
+  },
+  "AV_POOLED_7140_cv_c_both": {
+    "value": 0.673167270078275,
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "10-fold CV x5, mean"
+  },
+  "classes_absent_AML_ELN2022_3217": {
+    "value": "",
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=259; RUNX1/BCOR=150; Spliceosome-chromatin=738; U2AF1/ASXL1=12; NPM1-mutant AML=1046; Oligomutated=228; Rearrangement-defined AML=775; CMML-like=7; SF3B1-dominant=2"
+  },
+  "classes_absent_AML_ELN2022_3311": {
+    "value": "",
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=277; RUNX1/BCOR=162; Spliceosome-chromatin=748; U2AF1/ASXL1=21; NPM1-mutant AML=1046; Oligomutated=257; Rearrangement-defined AML=776; CMML-like=13; SF3B1-dominant=11"
+  },
+  "classes_absent_AML_ELN2024_324": {
+    "value": "",
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=42; RUNX1/BCOR=37; Spliceosome-chromatin=107; U2AF1/ASXL1=2; NPM1-mutant AML=87; Oligomutated=22; Rearrangement-defined AML=25; CMML-like=1; SF3B1-dominant=1"
+  },
+  "classes_absent_MDS_IPSSMcat_2201": {
+    "value": "NPM1-mutant AML",
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=229; RUNX1/BCOR=180; Spliceosome-chromatin=22; U2AF1/ASXL1=233; Oligomutated=509; Rearrangement-defined AML=1; CMML-like=307; SF3B1-dominant=720"
+  },
+  "classes_absent_MDS_IPSSMcont_2201": {
+    "value": "NPM1-mutant AML",
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=229; RUNX1/BCOR=180; Spliceosome-chromatin=22; U2AF1/ASXL1=233; Oligomutated=509; Rearrangement-defined AML=1; CMML-like=307; SF3B1-dominant=720"
+  },
+  "classes_absent_MDS_IPSSMcat_2902": {
+    "value": "NPM1-mutant AML",
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=262; RUNX1/BCOR=229; Spliceosome-chromatin=27; U2AF1/ASXL1=300; Oligomutated=656; Rearrangement-defined AML=2; CMML-like=394; SF3B1-dominant=1032"
+  },
+  "classes_absent_MDS_IPSSMcont_2902": {
+    "value": "NPM1-mutant AML",
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=262; RUNX1/BCOR=229; Spliceosome-chromatin=27; U2AF1/ASXL1=300; Oligomutated=656; Rearrangement-defined AML=2; CMML-like=394; SF3B1-dominant=1032"
+  },
+  "classes_absent_POOLED_7140": {
+    "value": "",
+    "n": 7140,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "TP53-complex=613; RUNX1/BCOR=471; Spliceosome-chromatin=912; U2AF1/ASXL1=359; NPM1-mutant AML=1145; Oligomutated=1071; Rearrangement-defined AML=870; CMML-like=510; SF3B1-dominant=1189"
+  },
+  "IDI_NRI_AML_ELN2022_3217_IDI": {
+    "value": 0.0305505493145548,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0232 to 0.0425, p=0 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2022_3217_continuous_NRI": {
+    "value": 0.0770982801914215,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0237 to 0.1540, p=0 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2022_3217_median_improvement": {
+    "value": 0.031015507753877,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0035 to 0.0520, p=0.106 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2022_3311_IDI": {
+    "value": 0.0322237443125333,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0252 to 0.0430, p=0 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2022_3311_continuous_NRI": {
+    "value": 0.084273099899292,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0188 to 0.1365, p=0.0133 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2022_3311_median_improvement": {
+    "value": 0.0300150075037519,
+    "n": 3311,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0075 to 0.0560, p=0.199 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2024_324_IDI": {
+    "value": 0.0322484474563014,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0118 to 0.1058, p=0.00664 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2024_324_continuous_NRI": {
+    "value": 0.380471393465996,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.1057 to 0.5097, p=0.00664 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_AML_ELN2024_324_median_improvement": {
+    "value": 0.00800400200100049,
+    "n": 324,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0000 to 0.1256, p=0.0133 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2201_IDI": {
+    "value": 0.0102623176240098,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0037 to 0.0219, p=0.00664 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2201_continuous_NRI": {
+    "value": -0.0522239208221436,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.1170 to 0.0947, p=0.551 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2201_median_improvement": {
+    "value": -0.00100050025012505,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0150 to 0.0120, p=0.518 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2201_IDI": {
+    "value": -0.00069077810160334,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0028 to 0.0060, p=1.11 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2201_continuous_NRI": {
+    "value": -0.0361180901527405,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.1515 to 0.1090, p=0.924 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2201_median_improvement": {
+    "value": 0,
+    "n": 2201,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0095 to 0.0125, p=1.02 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2902_IDI": {
+    "value": 0.0113124144999679,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI 0.0039 to 0.0208, p=0 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2902_continuous_NRI": {
+    "value": -0.0842824280261993,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.1341 to 0.1389, p=0.279 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcat_2902_median_improvement": {
+    "value": -0.00700350175087538,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0205 to 0.0060, p=0.226 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2902_IDI": {
+    "value": 0.000539830178716838,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0019 to 0.0066, p=0.392 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2902_continuous_NRI": {
+    "value": -0.0932980477809906,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.1749 to 0.0563, p=0.458 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "IDI_NRI_MDS_IPSSMcont_2902_median_improvement": {
+    "value": -0.0030015007503752,
+    "n": 2902,
+    "events": {},
+    "subset": "",
+    "script": "A2_added_value.R",
+    "note": "95% CI -0.0120 to 0.0060, p=0.518 (t0=2y, IDI.INF, 300 perturbations)"
+  },
+  "AV_AML_ELN2022_AUC_score_1y": {
+    "value": 0.63070060766127,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6178-0.6553"
+  },
+  "AV_AML_ELN2022_AUC_score_2y": {
+    "value": 0.661065436567895,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6466-0.6819"
+  },
+  "AV_AML_ELN2022_AUC_score_5y": {
+    "value": 0.6735323448774,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6524-0.6923"
+  },
+  "AV_AML_ELN2022_AUC_class_1y": {
+    "value": 0.643372845737748,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6230-0.6638"
+  },
+  "AV_AML_ELN2022_AUC_class_2y": {
+    "value": 0.649313265348055,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6307-0.6679"
+  },
+  "AV_AML_ELN2022_AUC_class_5y": {
+    "value": 0.662014434394259,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6423-0.6817"
+  },
+  "AV_AML_ELN2022_AUC_scoreclass_1y": {
+    "value": 0.668001542406791,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6517-0.6912"
+  },
+  "AV_AML_ELN2022_AUC_scoreclass_2y": {
+    "value": 0.692431698829268,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6759-0.7120"
+  },
+  "AV_AML_ELN2022_AUC_scoreclass_5y": {
+    "value": 0.70386809978751,
+    "n": 3217,
+    "events": {},
+    "subset": "",
+    "script": "A2b_timeROC_iid_3217.R",
+    "note": "Uno IPCW AUC; 95% CI 0.6815-0.7212"
+  }
+}

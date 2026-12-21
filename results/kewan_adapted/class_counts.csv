@@ -1,0 +1,285 @@
+"profile","population","group","n","deaths"
+"original_complete_hierarchy","all_Kewan","AML-like",13,6
+"original_complete_hierarchy","all_Kewan","DDX41",8,2
+"original_complete_hierarchy","frozen_MDS","DDX41",4,1
+"original_complete_hierarchy","WHO_v3_MDS","DDX41",5,1
+"original_complete_hierarchy","source_MDS_blasts_lt20","AML-like",5,1
+"original_complete_hierarchy","source_MDS_blasts_lt20","DDX41",5,1
+"requested_only","all_Kewan","-7/SETBP1",17,3
+"requested_only","all_Kewan","AML-like",13,6
+"requested_only","all_Kewan","BCOR/L1",20,9
+"requested_only","all_Kewan","CCUS-like",15,4
+"requested_only","all_Kewan","DDX41",8,2
+"requested_only","all_Kewan","EZH2-ASXL1",22,13
+"requested_only","all_Kewan","IDH-STAG2",47,27
+"requested_only","all_Kewan","mNOS",97,26
+"requested_only","all_Kewan","No-event",178,56
+"requested_only","all_Kewan","SF3B1",122,38
+"requested_only","all_Kewan","SRSF2",32,15
+"requested_only","all_Kewan","ZRSR2",9,4
+"requested_only","frozen_MDS","-7/SETBP1",10,2
+"requested_only","frozen_MDS","BCOR/L1",13,3
+"requested_only","frozen_MDS","CCUS-like",8,3
+"requested_only","frozen_MDS","DDX41",4,1
+"requested_only","frozen_MDS","EZH2-ASXL1",15,10
+"requested_only","frozen_MDS","IDH-STAG2",24,11
+"requested_only","frozen_MDS","mNOS",50,5
+"requested_only","frozen_MDS","No-event",82,19
+"requested_only","frozen_MDS","SF3B1",82,21
+"requested_only","frozen_MDS","SRSF2",19,9
+"requested_only","frozen_MDS","ZRSR2",8,3
+"requested_only","WHO_v3_MDS","-7/SETBP1",15,2
+"requested_only","WHO_v3_MDS","BCOR/L1",15,5
+"requested_only","WHO_v3_MDS","CCUS-like",12,3
+"requested_only","WHO_v3_MDS","DDX41",5,1
+"requested_only","WHO_v3_MDS","EZH2-ASXL1",20,12
+"requested_only","WHO_v3_MDS","IDH-STAG2",44,24
+"requested_only","WHO_v3_MDS","mNOS",76,11
+"requested_only","WHO_v3_MDS","No-event",134,38
+"requested_only","WHO_v3_MDS","SF3B1",117,34
+"requested_only","WHO_v3_MDS","SRSF2",28,11
+"requested_only","WHO_v3_MDS","ZRSR2",9,4
+"requested_only","source_MDS_blasts_lt20","-7/SETBP1",15,2
+"requested_only","source_MDS_blasts_lt20","AML-like",5,1
+"requested_only","source_MDS_blasts_lt20","BCOR/L1",15,5
+"requested_only","source_MDS_blasts_lt20","CCUS-like",12,3
+"requested_only","source_MDS_blasts_lt20","DDX41",5,1
+"requested_only","source_MDS_blasts_lt20","EZH2-ASXL1",20,12
+"requested_only","source_MDS_blasts_lt20","IDH-STAG2",44,24
+"requested_only","source_MDS_blasts_lt20","mNOS",76,11
+"requested_only","source_MDS_blasts_lt20","No-event",134,38
+"requested_only","source_MDS_blasts_lt20","SF3B1",117,34
+"requested_only","source_MDS_blasts_lt20","SRSF2",28,11
+"requested_only","source_MDS_blasts_lt20","ZRSR2",9,4
+"structural_omission","all_Kewan","-7/SETBP1",43,11
+"structural_omission","all_Kewan","AML-like",13,6
+"structural_omission","all_Kewan","BCOR/L1",27,13
+"structural_omission","all_Kewan","CCUS-like",33,11
+"structural_omission","all_Kewan","DDX41",8,2
+"structural_omission","all_Kewan","del(5q)",15,10
+"structural_omission","all_Kewan","EZH2-ASXL1",35,22
+"structural_omission","all_Kewan","IDH-STAG2",64,40
+"structural_omission","all_Kewan","mNOS",185,59
+"structural_omission","all_Kewan","No-event",200,66
+"structural_omission","all_Kewan","SF3B1",160,52
+"structural_omission","all_Kewan","SRSF2",42,21
+"structural_omission","all_Kewan","TP53-complex",121,75
+"structural_omission","all_Kewan","ZRSR2",10,4
+"structural_omission","frozen_MDS","-7/SETBP1",22,5
+"structural_omission","frozen_MDS","BCOR/L1",16,5
+"structural_omission","frozen_MDS","CCUS-like",17,6
+"structural_omission","frozen_MDS","DDX41",4,1
+"structural_omission","frozen_MDS","del(5q)",4,2
+"structural_omission","frozen_MDS","EZH2-ASXL1",24,16
+"structural_omission","frozen_MDS","IDH-STAG2",34,20
+"structural_omission","frozen_MDS","mNOS",92,14
+"structural_omission","frozen_MDS","No-event",85,19
+"structural_omission","frozen_MDS","SF3B1",107,30
+"structural_omission","frozen_MDS","SRSF2",21,10
+"structural_omission","frozen_MDS","TP53-complex",63,36
+"structural_omission","frozen_MDS","ZRSR2",8,3
+"structural_omission","WHO_v3_MDS","-7/SETBP1",39,8
+"structural_omission","WHO_v3_MDS","BCOR/L1",19,8
+"structural_omission","WHO_v3_MDS","CCUS-like",25,7
+"structural_omission","WHO_v3_MDS","DDX41",5,1
+"structural_omission","WHO_v3_MDS","del(5q)",6,3
+"structural_omission","WHO_v3_MDS","EZH2-ASXL1",30,19
+"structural_omission","WHO_v3_MDS","IDH-STAG2",55,34
+"structural_omission","WHO_v3_MDS","mNOS",138,28
+"structural_omission","WHO_v3_MDS","No-event",139,38
+"structural_omission","WHO_v3_MDS","SF3B1",152,46
+"structural_omission","WHO_v3_MDS","SRSF2",33,13
+"structural_omission","WHO_v3_MDS","TP53-complex",91,55
+"structural_omission","WHO_v3_MDS","ZRSR2",10,4
+"structural_omission","source_MDS_blasts_lt20","-7/SETBP1",39,8
+"structural_omission","source_MDS_blasts_lt20","AML-like",5,1
+"structural_omission","source_MDS_blasts_lt20","BCOR/L1",19,8
+"structural_omission","source_MDS_blasts_lt20","CCUS-like",25,7
+"structural_omission","source_MDS_blasts_lt20","DDX41",5,1
+"structural_omission","source_MDS_blasts_lt20","del(5q)",6,3
+"structural_omission","source_MDS_blasts_lt20","EZH2-ASXL1",30,19
+"structural_omission","source_MDS_blasts_lt20","IDH-STAG2",55,34
+"structural_omission","source_MDS_blasts_lt20","mNOS",138,28
+"structural_omission","source_MDS_blasts_lt20","No-event",139,38
+"structural_omission","source_MDS_blasts_lt20","SF3B1",152,46
+"structural_omission","source_MDS_blasts_lt20","SRSF2",33,13
+"structural_omission","source_MDS_blasts_lt20","TP53-complex",91,55
+"structural_omission","source_MDS_blasts_lt20","ZRSR2",10,4
+"structural_U2AF1","all_Kewan","-7/SETBP1",43,11
+"structural_U2AF1","all_Kewan","AML-like",13,6
+"structural_U2AF1","all_Kewan","BCOR/L1",27,13
+"structural_U2AF1","all_Kewan","CCUS-like",33,11
+"structural_U2AF1","all_Kewan","DDX41",8,2
+"structural_U2AF1","all_Kewan","del(5q)",15,10
+"structural_U2AF1","all_Kewan","EZH2-ASXL1",35,22
+"structural_U2AF1","all_Kewan","IDH-STAG2",64,40
+"structural_U2AF1","all_Kewan","mNOS",185,59
+"structural_U2AF1","all_Kewan","No-event",200,66
+"structural_U2AF1","all_Kewan","SF3B1",160,52
+"structural_U2AF1","all_Kewan","SRSF2",42,21
+"structural_U2AF1","all_Kewan","TP53-complex",121,75
+"structural_U2AF1","all_Kewan","U2AF1 (combined)",41,16
+"structural_U2AF1","all_Kewan","ZRSR2",10,4
+"structural_U2AF1","frozen_MDS","-7/SETBP1",22,5
+"structural_U2AF1","frozen_MDS","BCOR/L1",16,5
+"structural_U2AF1","frozen_MDS","CCUS-like",17,6
+"structural_U2AF1","frozen_MDS","DDX41",4,1
+"structural_U2AF1","frozen_MDS","del(5q)",4,2
+"structural_U2AF1","frozen_MDS","EZH2-ASXL1",24,16
+"structural_U2AF1","frozen_MDS","IDH-STAG2",34,20
+"structural_U2AF1","frozen_MDS","mNOS",92,14
+"structural_U2AF1","frozen_MDS","No-event",85,19
+"structural_U2AF1","frozen_MDS","SF3B1",107,30
+"structural_U2AF1","frozen_MDS","SRSF2",21,10
+"structural_U2AF1","frozen_MDS","TP53-complex",63,36
+"structural_U2AF1","frozen_MDS","U2AF1 (combined)",25,12
+"structural_U2AF1","frozen_MDS","ZRSR2",8,3
+"structural_U2AF1","WHO_v3_MDS","-7/SETBP1",39,8
+"structural_U2AF1","WHO_v3_MDS","BCOR/L1",19,8
+"structural_U2AF1","WHO_v3_MDS","CCUS-like",25,7
+"structural_U2AF1","WHO_v3_MDS","DDX41",5,1
+"structural_U2AF1","WHO_v3_MDS","del(5q)",6,3
+"structural_U2AF1","WHO_v3_MDS","EZH2-ASXL1",30,19
+"structural_U2AF1","WHO_v3_MDS","IDH-STAG2",55,34
+"structural_U2AF1","WHO_v3_MDS","mNOS",138,28
+"structural_U2AF1","WHO_v3_MDS","No-event",139,38
+"structural_U2AF1","WHO_v3_MDS","SF3B1",152,46
+"structural_U2AF1","WHO_v3_MDS","SRSF2",33,13
+"structural_U2AF1","WHO_v3_MDS","TP53-complex",91,55
+"structural_U2AF1","WHO_v3_MDS","U2AF1 (combined)",40,16
+"structural_U2AF1","WHO_v3_MDS","ZRSR2",10,4
+"structural_U2AF1","source_MDS_blasts_lt20","-7/SETBP1",39,8
+"structural_U2AF1","source_MDS_blasts_lt20","AML-like",5,1
+"structural_U2AF1","source_MDS_blasts_lt20","BCOR/L1",19,8
+"structural_U2AF1","source_MDS_blasts_lt20","CCUS-like",25,7
+"structural_U2AF1","source_MDS_blasts_lt20","DDX41",5,1
+"structural_U2AF1","source_MDS_blasts_lt20","del(5q)",6,3
+"structural_U2AF1","source_MDS_blasts_lt20","EZH2-ASXL1",30,19
+"structural_U2AF1","source_MDS_blasts_lt20","IDH-STAG2",55,34
+"structural_U2AF1","source_MDS_blasts_lt20","mNOS",138,28
+"structural_U2AF1","source_MDS_blasts_lt20","No-event",139,38
+"structural_U2AF1","source_MDS_blasts_lt20","SF3B1",152,46
+"structural_U2AF1","source_MDS_blasts_lt20","SRSF2",33,13
+"structural_U2AF1","source_MDS_blasts_lt20","TP53-complex",91,55
+"structural_U2AF1","source_MDS_blasts_lt20","U2AF1 (combined)",40,16
+"structural_U2AF1","source_MDS_blasts_lt20","ZRSR2",10,4
+"structural_U2AF1_chr7","all_Kewan","AML-like",13,6
+"structural_U2AF1_chr7","all_Kewan","BCOR/L1",27,13
+"structural_U2AF1_chr7","all_Kewan","CCUS-like",33,11
+"structural_U2AF1_chr7","all_Kewan","chromosome-7 loss/SETBP1 (proxy)",91,35
+"structural_U2AF1_chr7","all_Kewan","DDX41",8,2
+"structural_U2AF1_chr7","all_Kewan","del(5q)",15,10
+"structural_U2AF1_chr7","all_Kewan","EZH2-ASXL1",35,22
+"structural_U2AF1_chr7","all_Kewan","IDH-STAG2",64,40
+"structural_U2AF1_chr7","all_Kewan","mNOS",185,59
+"structural_U2AF1_chr7","all_Kewan","No-event",200,66
+"structural_U2AF1_chr7","all_Kewan","SF3B1",160,52
+"structural_U2AF1_chr7","all_Kewan","SRSF2",42,21
+"structural_U2AF1_chr7","all_Kewan","TP53-complex",121,75
+"structural_U2AF1_chr7","all_Kewan","U2AF1 (combined)",41,16
+"structural_U2AF1_chr7","all_Kewan","ZRSR2",10,4
+"structural_U2AF1_chr7","frozen_MDS","BCOR/L1",16,5
+"structural_U2AF1_chr7","frozen_MDS","CCUS-like",17,6
+"structural_U2AF1_chr7","frozen_MDS","chromosome-7 loss/SETBP1 (proxy)",40,12
+"structural_U2AF1_chr7","frozen_MDS","DDX41",4,1
+"structural_U2AF1_chr7","frozen_MDS","del(5q)",4,2
+"structural_U2AF1_chr7","frozen_MDS","EZH2-ASXL1",24,16
+"structural_U2AF1_chr7","frozen_MDS","IDH-STAG2",34,20
+"structural_U2AF1_chr7","frozen_MDS","mNOS",92,14
+"structural_U2AF1_chr7","frozen_MDS","No-event",85,19
+"structural_U2AF1_chr7","frozen_MDS","SF3B1",107,30
+"structural_U2AF1_chr7","frozen_MDS","SRSF2",21,10
+"structural_U2AF1_chr7","frozen_MDS","TP53-complex",63,36
+"structural_U2AF1_chr7","frozen_MDS","U2AF1 (combined)",25,12
+"structural_U2AF1_chr7","frozen_MDS","ZRSR2",8,3
+"structural_U2AF1_chr7","WHO_v3_MDS","BCOR/L1",19,8
+"structural_U2AF1_chr7","WHO_v3_MDS","CCUS-like",25,7
+"structural_U2AF1_chr7","WHO_v3_MDS","chromosome-7 loss/SETBP1 (proxy)",76,27
+"structural_U2AF1_chr7","WHO_v3_MDS","DDX41",5,1
+"structural_U2AF1_chr7","WHO_v3_MDS","del(5q)",6,3
+"structural_U2AF1_chr7","WHO_v3_MDS","EZH2-ASXL1",30,19
+"structural_U2AF1_chr7","WHO_v3_MDS","IDH-STAG2",55,34
+"structural_U2AF1_chr7","WHO_v3_MDS","mNOS",138,28
+"structural_U2AF1_chr7","WHO_v3_MDS","No-event",139,38
+"structural_U2AF1_chr7","WHO_v3_MDS","SF3B1",152,46
+"structural_U2AF1_chr7","WHO_v3_MDS","SRSF2",33,13
+"structural_U2AF1_chr7","WHO_v3_MDS","TP53-complex",91,55
+"structural_U2AF1_chr7","WHO_v3_MDS","U2AF1 (combined)",40,16
+"structural_U2AF1_chr7","WHO_v3_MDS","ZRSR2",10,4
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","AML-like",5,1
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","BCOR/L1",19,8
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","CCUS-like",25,7
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","chromosome-7 loss/SETBP1 (proxy)",76,27
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","DDX41",5,1
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","del(5q)",6,3
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","EZH2-ASXL1",30,19
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","IDH-STAG2",55,34
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","mNOS",138,28
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","No-event",139,38
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","SF3B1",152,46
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","SRSF2",33,13
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","TP53-complex",91,55
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","U2AF1 (combined)",40,16
+"structural_U2AF1_chr7","source_MDS_blasts_lt20","ZRSR2",10,4
+"gene_level_proxies","all_Kewan","AML-like",13,6
+"gene_level_proxies","all_Kewan","BCOR/L1",27,13
+"gene_level_proxies","all_Kewan","CCUS-like",56,17
+"gene_level_proxies","all_Kewan","chromosome-7 loss/SETBP1 (proxy)",91,35
+"gene_level_proxies","all_Kewan","DDX41",8,2
+"gene_level_proxies","all_Kewan","del(5q)",15,10
+"gene_level_proxies","all_Kewan","EZH2-ASXL1",35,22
+"gene_level_proxies","all_Kewan","IDH(any)-STAG2 (proxy)",89,49
+"gene_level_proxies","all_Kewan","mNOS",223,71
+"gene_level_proxies","all_Kewan","No-event",200,66
+"gene_level_proxies","all_Kewan","SF3B1",224,75
+"gene_level_proxies","all_Kewan","SRSF2",42,21
+"gene_level_proxies","all_Kewan","TET2-SRSF2 (co-mutation proxy)",98,36
+"gene_level_proxies","all_Kewan","TP53-complex",121,75
+"gene_level_proxies","all_Kewan","U2AF1 (combined)",50,21
+"gene_level_proxies","all_Kewan","ZRSR2",44,13
+"gene_level_proxies","frozen_MDS","BCOR/L1",16,5
+"gene_level_proxies","frozen_MDS","CCUS-like",25,7
+"gene_level_proxies","frozen_MDS","chromosome-7 loss/SETBP1 (proxy)",40,12
+"gene_level_proxies","frozen_MDS","DDX41",4,1
+"gene_level_proxies","frozen_MDS","del(5q)",4,2
+"gene_level_proxies","frozen_MDS","EZH2-ASXL1",24,16
+"gene_level_proxies","frozen_MDS","IDH(any)-STAG2 (proxy)",41,22
+"gene_level_proxies","frozen_MDS","mNOS",105,17
+"gene_level_proxies","frozen_MDS","No-event",85,19
+"gene_level_proxies","frozen_MDS","SF3B1",154,44
+"gene_level_proxies","frozen_MDS","SRSF2",21,10
+"gene_level_proxies","frozen_MDS","TET2-SRSF2 (co-mutation proxy)",50,18
+"gene_level_proxies","frozen_MDS","TP53-complex",63,36
+"gene_level_proxies","frozen_MDS","U2AF1 (combined)",30,15
+"gene_level_proxies","frozen_MDS","ZRSR2",18,5
+"gene_level_proxies","WHO_v3_MDS","BCOR/L1",19,8
+"gene_level_proxies","WHO_v3_MDS","CCUS-like",46,12
+"gene_level_proxies","WHO_v3_MDS","chromosome-7 loss/SETBP1 (proxy)",76,27
+"gene_level_proxies","WHO_v3_MDS","DDX41",5,1
+"gene_level_proxies","WHO_v3_MDS","del(5q)",6,3
+"gene_level_proxies","WHO_v3_MDS","EZH2-ASXL1",30,19
+"gene_level_proxies","WHO_v3_MDS","IDH(any)-STAG2 (proxy)",74,41
+"gene_level_proxies","WHO_v3_MDS","mNOS",172,36
+"gene_level_proxies","WHO_v3_MDS","No-event",139,38
+"gene_level_proxies","WHO_v3_MDS","SF3B1",214,68
+"gene_level_proxies","WHO_v3_MDS","SRSF2",33,13
+"gene_level_proxies","WHO_v3_MDS","TET2-SRSF2 (co-mutation proxy)",85,27
+"gene_level_proxies","WHO_v3_MDS","TP53-complex",91,55
+"gene_level_proxies","WHO_v3_MDS","U2AF1 (combined)",49,21
+"gene_level_proxies","WHO_v3_MDS","ZRSR2",44,13
+"gene_level_proxies","source_MDS_blasts_lt20","AML-like",5,1
+"gene_level_proxies","source_MDS_blasts_lt20","BCOR/L1",19,8
+"gene_level_proxies","source_MDS_blasts_lt20","CCUS-like",46,12
+"gene_level_proxies","source_MDS_blasts_lt20","chromosome-7 loss/SETBP1 (proxy)",76,27
+"gene_level_proxies","source_MDS_blasts_lt20","DDX41",5,1
+"gene_level_proxies","source_MDS_blasts_lt20","del(5q)",6,3
+"gene_level_proxies","source_MDS_blasts_lt20","EZH2-ASXL1",30,19
+"gene_level_proxies","source_MDS_blasts_lt20","IDH(any)-STAG2 (proxy)",74,41
+"gene_level_proxies","source_MDS_blasts_lt20","mNOS",172,36
+"gene_level_proxies","source_MDS_blasts_lt20","No-event",139,38
+"gene_level_proxies","source_MDS_blasts_lt20","SF3B1",214,68
+"gene_level_proxies","source_MDS_blasts_lt20","SRSF2",33,13
+"gene_level_proxies","source_MDS_blasts_lt20","TET2-SRSF2 (co-mutation proxy)",85,27
+"gene_level_proxies","source_MDS_blasts_lt20","TP53-complex",91,55
+"gene_level_proxies","source_MDS_blasts_lt20","U2AF1 (combined)",49,21
+"gene_level_proxies","source_MDS_blasts_lt20","ZRSR2",44,13

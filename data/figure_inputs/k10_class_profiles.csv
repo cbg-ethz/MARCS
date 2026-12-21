@@ -1,0 +1,691 @@
+group,feature,class,value,type
+Genes,ASXL1,TP53-complex,2.85714285714286,pct
+Genes,ASXL1,SRSF2-dominant,60.1307189542484,pct
+Genes,ASXL1,secondary-type AML,11.8987341772152,pct
+Genes,ASXL1,RAS/−7-enriched,11.0119047619048,pct
+Genes,ASXL1,ASXL1-dysplastic,75.9009009009009,pct
+Genes,ASXL1,NPM1-mutant AML,0.970873786407767,pct
+Genes,ASXL1,oligomutated,10.6637649619151,pct
+Genes,ASXL1,fusion-enriched AML,1.91815856777494,pct
+Genes,ASXL1,TET2-dominant,15.1260504201681,pct
+Genes,ASXL1,SF3B1-dominant,10.4605776736924,pct
+Genes,BCOR,TP53-complex,0.892857142857143,pct
+Genes,BCOR,SRSF2-dominant,10.8932461873638,pct
+Genes,BCOR,secondary-type AML,10.8860759493671,pct
+Genes,BCOR,RAS/−7-enriched,3.27380952380952,pct
+Genes,BCOR,ASXL1-dysplastic,14.4144144144144,pct
+Genes,BCOR,NPM1-mutant AML,0.706090026478376,pct
+Genes,BCOR,oligomutated,5.44069640914037,pct
+Genes,BCOR,fusion-enriched AML,0,pct
+Genes,BCOR,TET2-dominant,0.840336134453782,pct
+Genes,BCOR,SF3B1-dominant,0.936768149882904,pct
+Genes,CBL,TP53-complex,2.14285714285714,pct
+Genes,CBL,SRSF2-dominant,6.5359477124183,pct
+Genes,CBL,secondary-type AML,1.0126582278481,pct
+Genes,CBL,RAS/−7-enriched,4.46428571428571,pct
+Genes,CBL,ASXL1-dysplastic,9.23423423423423,pct
+Genes,CBL,NPM1-mutant AML,2.64783759929391,pct
+Genes,CBL,oligomutated,1.4145810663765,pct
+Genes,CBL,fusion-enriched AML,2.55754475703325,pct
+Genes,CBL,TET2-dominant,8.82352941176471,pct
+Genes,CBL,SF3B1-dominant,1.95160031225605,pct
+Genes,CUX1,TP53-complex,1.25,pct
+Genes,CUX1,SRSF2-dominant,4.57516339869281,pct
+Genes,CUX1,secondary-type AML,2.15189873417722,pct
+Genes,CUX1,RAS/−7-enriched,0,pct
+Genes,CUX1,ASXL1-dysplastic,4.72972972972973,pct
+Genes,CUX1,NPM1-mutant AML,0.176522506619594,pct
+Genes,CUX1,oligomutated,1.19695321001088,pct
+Genes,CUX1,fusion-enriched AML,0.255754475703325,pct
+Genes,CUX1,TET2-dominant,5.88235294117647,pct
+Genes,CUX1,SF3B1-dominant,2.4199843871975,pct
+Genes,DNMT3A,TP53-complex,11.6071428571429,pct
+Genes,DNMT3A,SRSF2-dominant,5.88235294117647,pct
+Genes,DNMT3A,secondary-type AML,29.873417721519,pct
+Genes,DNMT3A,RAS/−7-enriched,6.54761904761905,pct
+Genes,DNMT3A,ASXL1-dysplastic,14.1891891891892,pct
+Genes,DNMT3A,NPM1-mutant AML,51.2797881729921,pct
+Genes,DNMT3A,oligomutated,17.6278563656148,pct
+Genes,DNMT3A,fusion-enriched AML,2.68542199488491,pct
+Genes,DNMT3A,TET2-dominant,6.51260504201681,pct
+Genes,DNMT3A,SF3B1-dominant,16.1592505854801,pct
+Genes,ETV6,TP53-complex,0.714285714285714,pct
+Genes,ETV6,SRSF2-dominant,7.40740740740741,pct
+Genes,ETV6,secondary-type AML,1.64556962025316,pct
+Genes,ETV6,RAS/−7-enriched,5.35714285714286,pct
+Genes,ETV6,ASXL1-dysplastic,4.95495495495496,pct
+Genes,ETV6,NPM1-mutant AML,0.529567519858782,pct
+Genes,ETV6,oligomutated,1.74102285092492,pct
+Genes,ETV6,fusion-enriched AML,0.51150895140665,pct
+Genes,ETV6,TET2-dominant,0,pct
+Genes,ETV6,SF3B1-dominant,0.546448087431694,pct
+Genes,EZH2,TP53-complex,3.92857142857143,pct
+Genes,EZH2,SRSF2-dominant,1.74291938997821,pct
+Genes,EZH2,secondary-type AML,8.86075949367089,pct
+Genes,EZH2,RAS/−7-enriched,3.86904761904762,pct
+Genes,EZH2,ASXL1-dysplastic,31.3063063063063,pct
+Genes,EZH2,NPM1-mutant AML,0.970873786407767,pct
+Genes,EZH2,oligomutated,1.5233949945593,pct
+Genes,EZH2,fusion-enriched AML,2.30179028132992,pct
+Genes,EZH2,TET2-dominant,0.630252100840336,pct
+Genes,EZH2,SF3B1-dominant,1.56128024980484,pct
+Genes,GATA2,TP53-complex,0.892857142857143,pct
+Genes,GATA2,SRSF2-dominant,2.39651416122004,pct
+Genes,GATA2,secondary-type AML,2.65822784810127,pct
+Genes,GATA2,RAS/−7-enriched,7.14285714285714,pct
+Genes,GATA2,ASXL1-dysplastic,4.27927927927928,pct
+Genes,GATA2,NPM1-mutant AML,2.47131509267432,pct
+Genes,GATA2,oligomutated,0.108813928182807,pct
+Genes,GATA2,fusion-enriched AML,5.88235294117647,pct
+Genes,GATA2,TET2-dominant,0,pct
+Genes,GATA2,SF3B1-dominant,0.39032006245121,pct
+Genes,GNAS,TP53-complex,0,pct
+Genes,GNAS,SRSF2-dominant,2.39651416122004,pct
+Genes,GNAS,secondary-type AML,0.379746835443038,pct
+Genes,GNAS,RAS/−7-enriched,0,pct
+Genes,GNAS,ASXL1-dysplastic,0,pct
+Genes,GNAS,NPM1-mutant AML,0,pct
+Genes,GNAS,oligomutated,0.979325353645267,pct
+Genes,GNAS,fusion-enriched AML,0,pct
+Genes,GNAS,TET2-dominant,1.68067226890756,pct
+Genes,GNAS,SF3B1-dominant,0.78064012490242,pct
+Genes,IDH1,TP53-complex,1.60714285714286,pct
+Genes,IDH1,SRSF2-dominant,3.92156862745098,pct
+Genes,IDH1,secondary-type AML,12.6582278481013,pct
+Genes,IDH1,RAS/−7-enriched,0,pct
+Genes,IDH1,ASXL1-dysplastic,2.47747747747748,pct
+Genes,IDH1,NPM1-mutant AML,11.297440423654,pct
+Genes,IDH1,oligomutated,5.8759521218716,pct
+Genes,IDH1,fusion-enriched AML,0.383631713554987,pct
+Genes,IDH1,TET2-dominant,1.26050420168067,pct
+Genes,IDH1,SF3B1-dominant,0.546448087431694,pct
+Genes,JAK2,TP53-complex,2.85714285714286,pct
+Genes,JAK2,SRSF2-dominant,4.35729847494553,pct
+Genes,JAK2,secondary-type AML,1.64556962025316,pct
+Genes,JAK2,RAS/−7-enriched,2.67857142857143,pct
+Genes,JAK2,ASXL1-dysplastic,2.25225225225225,pct
+Genes,JAK2,NPM1-mutant AML,0.264783759929391,pct
+Genes,JAK2,oligomutated,0.544069640914037,pct
+Genes,JAK2,fusion-enriched AML,0.767263427109974,pct
+Genes,JAK2,TET2-dominant,2.52100840336134,pct
+Genes,JAK2,SF3B1-dominant,7.41608118657299,pct
+Genes,KIT,TP53-complex,1.42857142857143,pct
+Genes,KIT,SRSF2-dominant,1.52505446623094,pct
+Genes,KIT,secondary-type AML,2.27848101265823,pct
+Genes,KIT,RAS/−7-enriched,0.297619047619048,pct
+Genes,KIT,ASXL1-dysplastic,0.450450450450451,pct
+Genes,KIT,NPM1-mutant AML,1.41218005295675,pct
+Genes,KIT,oligomutated,0.761697497279652,pct
+Genes,KIT,fusion-enriched AML,13.5549872122762,pct
+Genes,KIT,TET2-dominant,0.630252100840336,pct
+Genes,KIT,SF3B1-dominant,0.78064012490242,pct
+Genes,KRAS,TP53-complex,1.25,pct
+Genes,KRAS,SRSF2-dominant,6.31808278867102,pct
+Genes,KRAS,secondary-type AML,4.55696202531646,pct
+Genes,KRAS,RAS/−7-enriched,16.6666666666667,pct
+Genes,KRAS,ASXL1-dysplastic,5.18018018018018,pct
+Genes,KRAS,NPM1-mutant AML,3.88349514563107,pct
+Genes,KRAS,oligomutated,2.06746463547334,pct
+Genes,KRAS,fusion-enriched AML,4.34782608695652,pct
+Genes,KRAS,TET2-dominant,8.19327731092437,pct
+Genes,KRAS,SF3B1-dominant,0.078064012490242,pct
+Genes,MPL,TP53-complex,0.178571428571429,pct
+Genes,MPL,SRSF2-dominant,1.08932461873638,pct
+Genes,MPL,secondary-type AML,0.632911392405063,pct
+Genes,MPL,RAS/−7-enriched,0.297619047619048,pct
+Genes,MPL,ASXL1-dysplastic,3.6036036036036,pct
+Genes,MPL,NPM1-mutant AML,0,pct
+Genes,MPL,oligomutated,0.979325353645267,pct
+Genes,MPL,fusion-enriched AML,0.383631713554987,pct
+Genes,MPL,TET2-dominant,1.47058823529412,pct
+Genes,MPL,SF3B1-dominant,2.10772833723653,pct
+Genes,NF1,TP53-complex,4.28571428571429,pct
+Genes,NF1,SRSF2-dominant,5.66448801742919,pct
+Genes,NF1,secondary-type AML,1.64556962025316,pct
+Genes,NF1,RAS/−7-enriched,7.14285714285714,pct
+Genes,NF1,ASXL1-dysplastic,4.72972972972973,pct
+Genes,NF1,NPM1-mutant AML,2.29479258605472,pct
+Genes,NF1,oligomutated,1.30576713819369,pct
+Genes,NF1,fusion-enriched AML,2.81329923273657,pct
+Genes,NF1,TET2-dominant,2.73109243697479,pct
+Genes,NF1,SF3B1-dominant,1.4832162373146,pct
+Genes,NPM1,TP53-complex,1.25,pct
+Genes,NPM1,SRSF2-dominant,0.217864923747277,pct
+Genes,NPM1,secondary-type AML,3.41772151898734,pct
+Genes,NPM1,RAS/−7-enriched,0.297619047619048,pct
+Genes,NPM1,ASXL1-dysplastic,0.225225225225225,pct
+Genes,NPM1,NPM1-mutant AML,96.6460723742277,pct
+Genes,NPM1,oligomutated,1.5233949945593,pct
+Genes,NPM1,fusion-enriched AML,0,pct
+Genes,NPM1,TET2-dominant,0.210084033613445,pct
+Genes,NPM1,SF3B1-dominant,0,pct
+Genes,PHF6,TP53-complex,0.892857142857143,pct
+Genes,PHF6,SRSF2-dominant,0.871459694989107,pct
+Genes,PHF6,secondary-type AML,7.72151898734177,pct
+Genes,PHF6,RAS/−7-enriched,1.78571428571429,pct
+Genes,PHF6,ASXL1-dysplastic,14.1891891891892,pct
+Genes,PHF6,NPM1-mutant AML,1.23565754633716,pct
+Genes,PHF6,oligomutated,1.63220892274211,pct
+Genes,PHF6,fusion-enriched AML,0.895140664961637,pct
+Genes,PHF6,TET2-dominant,6.09243697478992,pct
+Genes,PHF6,SF3B1-dominant,0.39032006245121,pct
+Genes,PTPN11,TP53-complex,3.57142857142857,pct
+Genes,PTPN11,SRSF2-dominant,2.8322440087146,pct
+Genes,PTPN11,secondary-type AML,3.79746835443038,pct
+Genes,PTPN11,RAS/−7-enriched,15.7738095238095,pct
+Genes,PTPN11,ASXL1-dysplastic,4.95495495495496,pct
+Genes,PTPN11,NPM1-mutant AML,15.0926743159753,pct
+Genes,PTPN11,oligomutated,0.652883569096844,pct
+Genes,PTPN11,fusion-enriched AML,2.30179028132992,pct
+Genes,PTPN11,TET2-dominant,0.210084033613445,pct
+Genes,PTPN11,SF3B1-dominant,0.078064012490242,pct
+Genes,RAD21,TP53-complex,0.357142857142857,pct
+Genes,RAD21,SRSF2-dominant,0.871459694989107,pct
+Genes,RAD21,secondary-type AML,2.27848101265823,pct
+Genes,RAD21,RAS/−7-enriched,1.19047619047619,pct
+Genes,RAD21,ASXL1-dysplastic,0.900900900900901,pct
+Genes,RAD21,NPM1-mutant AML,7.41394527802295,pct
+Genes,RAD21,oligomutated,0.43525571273123,pct
+Genes,RAD21,fusion-enriched AML,3.70843989769821,pct
+Genes,RAD21,TET2-dominant,0.840336134453782,pct
+Genes,RAD21,SF3B1-dominant,0.546448087431694,pct
+Genes,RUNX1,TP53-complex,5.53571428571429,pct
+Genes,RUNX1,SRSF2-dominant,50.9803921568627,pct
+Genes,RUNX1,secondary-type AML,41.0126582278481,pct
+Genes,RUNX1,RAS/−7-enriched,15.4761904761905,pct
+Genes,RUNX1,ASXL1-dysplastic,36.7117117117117,pct
+Genes,RUNX1,NPM1-mutant AML,1.05913503971756,pct
+Genes,RUNX1,oligomutated,6.09357997823722,pct
+Genes,RUNX1,fusion-enriched AML,0.51150895140665,pct
+Genes,RUNX1,TET2-dominant,1.05042016806723,pct
+Genes,RUNX1,SF3B1-dominant,2.34192037470726,pct
+Genes,SF3B1,TP53-complex,2.85714285714286,pct
+Genes,SF3B1,SRSF2-dominant,1.74291938997821,pct
+Genes,SF3B1,secondary-type AML,3.54430379746835,pct
+Genes,SF3B1,RAS/−7-enriched,15.7738095238095,pct
+Genes,SF3B1,ASXL1-dysplastic,7.20720720720721,pct
+Genes,SF3B1,NPM1-mutant AML,1.05913503971756,pct
+Genes,SF3B1,oligomutated,5.76713819368879,pct
+Genes,SF3B1,fusion-enriched AML,0.767263427109974,pct
+Genes,SF3B1,TET2-dominant,0.840336134453782,pct
+Genes,SF3B1,SF3B1-dominant,56.2841530054645,pct
+Genes,SRSF2,TP53-complex,2.85714285714286,pct
+Genes,SRSF2,SRSF2-dominant,94.7712418300654,pct
+Genes,SRSF2,secondary-type AML,25.5696202531646,pct
+Genes,SRSF2,RAS/−7-enriched,0,pct
+Genes,SRSF2,ASXL1-dysplastic,0,pct
+Genes,SRSF2,NPM1-mutant AML,6.09002647837599,pct
+Genes,SRSF2,oligomutated,4.24374319912949,pct
+Genes,SRSF2,fusion-enriched AML,0.127877237851662,pct
+Genes,SRSF2,TET2-dominant,37.8151260504202,pct
+Genes,SRSF2,SF3B1-dominant,2.9664324746292,pct
+Genes,STAG2,TP53-complex,0.535714285714286,pct
+Genes,STAG2,SRSF2-dominant,40.0871459694989,pct
+Genes,STAG2,secondary-type AML,11.2658227848101,pct
+Genes,STAG2,RAS/−7-enriched,0.892857142857143,pct
+Genes,STAG2,ASXL1-dysplastic,25.9009009009009,pct
+Genes,STAG2,NPM1-mutant AML,2.64783759929391,pct
+Genes,STAG2,oligomutated,2.82916213275299,pct
+Genes,STAG2,fusion-enriched AML,0.255754475703325,pct
+Genes,STAG2,TET2-dominant,0,pct
+Genes,STAG2,SF3B1-dominant,1.24902419984387,pct
+Genes,TET2,TP53-complex,6.60714285714286,pct
+Genes,TET2,SRSF2-dominant,42.483660130719,pct
+Genes,TET2,secondary-type AML,25.4430379746836,pct
+Genes,TET2,RAS/−7-enriched,0.892857142857143,pct
+Genes,TET2,ASXL1-dysplastic,32.8828828828829,pct
+Genes,TET2,NPM1-mutant AML,19.0644307149162,pct
+Genes,TET2,oligomutated,0.108813928182807,pct
+Genes,TET2,fusion-enriched AML,6.39386189258312,pct
+Genes,TET2,TET2-dominant,95.1680672268908,pct
+Genes,TET2,SF3B1-dominant,22.9508196721311,pct
+Genes,TP53,TP53-complex,81.6071428571429,pct
+Genes,TP53,SRSF2-dominant,1.52505446623094,pct
+Genes,TP53,secondary-type AML,1.39240506329114,pct
+Genes,TP53,RAS/−7-enriched,3.27380952380952,pct
+Genes,TP53,ASXL1-dysplastic,3.15315315315315,pct
+Genes,TP53,NPM1-mutant AML,0.617828773168579,pct
+Genes,TP53,oligomutated,6.63764961915125,pct
+Genes,TP53,fusion-enriched AML,1.15089514066496,pct
+Genes,TP53,TET2-dominant,1.26050420168067,pct
+Genes,TP53,SF3B1-dominant,2.10772833723653,pct
+Genes,U2AF1,TP53-complex,1.96428571428571,pct
+Genes,U2AF1,SRSF2-dominant,0,pct
+Genes,U2AF1,secondary-type AML,11.3924050632911,pct
+Genes,U2AF1,RAS/−7-enriched,3.86904761904762,pct
+Genes,U2AF1,ASXL1-dysplastic,44.1441441441441,pct
+Genes,U2AF1,NPM1-mutant AML,0,pct
+Genes,U2AF1,oligomutated,9.03155603917301,pct
+Genes,U2AF1,fusion-enriched AML,0.767263427109974,pct
+Genes,U2AF1,TET2-dominant,2.94117647058824,pct
+Genes,U2AF1,SF3B1-dominant,1.79547228727557,pct
+Genes,WT1,TP53-complex,0.357142857142857,pct
+Genes,WT1,SRSF2-dominant,0,pct
+Genes,WT1,secondary-type AML,3.41772151898734,pct
+Genes,WT1,RAS/−7-enriched,4.46428571428571,pct
+Genes,WT1,ASXL1-dysplastic,1.8018018018018,pct
+Genes,WT1,NPM1-mutant AML,6.17828773168579,pct
+Genes,WT1,oligomutated,1.74102285092492,pct
+Genes,WT1,fusion-enriched AML,12.4040920716113,pct
+Genes,WT1,TET2-dominant,1.05042016806723,pct
+Genes,WT1,SF3B1-dominant,0.546448087431694,pct
+Genes,ZRSR2,TP53-complex,0.892857142857143,pct
+Genes,ZRSR2,SRSF2-dominant,0.435729847494553,pct
+Genes,ZRSR2,secondary-type AML,2.78481012658228,pct
+Genes,ZRSR2,RAS/−7-enriched,0,pct
+Genes,ZRSR2,ASXL1-dysplastic,13.7387387387387,pct
+Genes,ZRSR2,NPM1-mutant AML,0.264783759929391,pct
+Genes,ZRSR2,oligomutated,0.326441784548422,pct
+Genes,ZRSR2,fusion-enriched AML,0,pct
+Genes,ZRSR2,TET2-dominant,22.4789915966387,pct
+Genes,ZRSR2,SF3B1-dominant,2.18579234972678,pct
+Genes,IDH2,TP53-complex,2.14285714285714,pct
+Genes,IDH2,SRSF2-dominant,24.6187363834423,pct
+Genes,IDH2,secondary-type AML,20.6329113924051,pct
+Genes,IDH2,RAS/−7-enriched,0,pct
+Genes,IDH2,ASXL1-dysplastic,3.6036036036036,pct
+Genes,IDH2,NPM1-mutant AML,17.7405119152692,pct
+Genes,IDH2,oligomutated,5.76713819368879,pct
+Genes,IDH2,fusion-enriched AML,1.15089514066496,pct
+Genes,IDH2,TET2-dominant,0,pct
+Genes,IDH2,SF3B1-dominant,1.32708821233411,pct
+Genes,NRAS,TP53-complex,3.03571428571429,pct
+Genes,NRAS,SRSF2-dominant,13.2897603485839,pct
+Genes,NRAS,secondary-type AML,16.0759493670886,pct
+Genes,NRAS,RAS/−7-enriched,30.952380952381,pct
+Genes,NRAS,ASXL1-dysplastic,9.45945945945946,pct
+Genes,NRAS,NPM1-mutant AML,16.2400706090027,pct
+Genes,NRAS,oligomutated,0,pct
+Genes,NRAS,fusion-enriched AML,20.2046035805627,pct
+Genes,NRAS,TET2-dominant,5.04201680672269,pct
+Genes,NRAS,SF3B1-dominant,0.234192037470726,pct
+Genes,CEBPA,TP53-complex,0.357142857142857,pct
+Genes,CEBPA,SRSF2-dominant,8.06100217864924,pct
+Genes,CEBPA,secondary-type AML,6.20253164556962,pct
+Genes,CEBPA,RAS/−7-enriched,1.19047619047619,pct
+Genes,CEBPA,ASXL1-dysplastic,4.05405405405405,pct
+Genes,CEBPA,NPM1-mutant AML,6.88437775816417,pct
+Genes,CEBPA,oligomutated,0.43525571273123,pct
+Genes,CEBPA,fusion-enriched AML,18.7979539641944,pct
+Genes,CEBPA,TET2-dominant,0,pct
+Genes,CEBPA,SF3B1-dominant,0.936768149882904,pct
+Genes,FLT3,TP53-complex,3.21428571428571,pct
+Genes,FLT3,SRSF2-dominant,1.30718954248366,pct
+Genes,FLT3,secondary-type AML,30.126582278481,pct
+Genes,FLT3,RAS/−7-enriched,4.16666666666667,pct
+Genes,FLT3,ASXL1-dysplastic,0.675675675675676,pct
+Genes,FLT3,NPM1-mutant AML,59.9293909973522,pct
+Genes,FLT3,oligomutated,0.217627856365615,pct
+Genes,FLT3,fusion-enriched AML,29.6675191815857,pct
+Genes,FLT3,TET2-dominant,0.420168067226891,pct
+Genes,FLT3,SF3B1-dominant,0.156128024980484,pct
+Cytogenetics,+8,TP53-complex,20,pct
+Cytogenetics,+8,SRSF2-dominant,11.7647058823529,pct
+Cytogenetics,+8,secondary-type AML,16.2025316455696,pct
+Cytogenetics,+8,RAS/−7-enriched,4.16666666666667,pct
+Cytogenetics,+8,ASXL1-dysplastic,15.0900900900901,pct
+Cytogenetics,+8,NPM1-mutant AML,1.94174757281553,pct
+Cytogenetics,+8,oligomutated,5.00544069640914,pct
+Cytogenetics,+8,fusion-enriched AML,12.9156010230179,pct
+Cytogenetics,+8,TET2-dominant,2.3109243697479,pct
+Cytogenetics,+8,SF3B1-dominant,3.27868852459016,pct
+Cytogenetics,Complex karyotype,TP53-complex,96.6071428571429,pct
+Cytogenetics,Complex karyotype,SRSF2-dominant,3.05010893246187,pct
+Cytogenetics,Complex karyotype,secondary-type AML,4.93670886075949,pct
+Cytogenetics,Complex karyotype,RAS/−7-enriched,13.6904761904762,pct
+Cytogenetics,Complex karyotype,ASXL1-dysplastic,8.10810810810811,pct
+Cytogenetics,Complex karyotype,NPM1-mutant AML,0,pct
+Cytogenetics,Complex karyotype,oligomutated,9.35799782372144,pct
+Cytogenetics,Complex karyotype,fusion-enriched AML,2.68542199488491,pct
+Cytogenetics,Complex karyotype,TET2-dominant,1.26050420168067,pct
+Cytogenetics,Complex karyotype,SF3B1-dominant,3.04449648711944,pct
+Cytogenetics,−17/del(17p),TP53-complex,29.2857142857143,pct
+Cytogenetics,−17/del(17p),SRSF2-dominant,1.08932461873638,pct
+Cytogenetics,−17/del(17p),secondary-type AML,0,pct
+Cytogenetics,−17/del(17p),RAS/−7-enriched,1.19047619047619,pct
+Cytogenetics,−17/del(17p),ASXL1-dysplastic,0,pct
+Cytogenetics,−17/del(17p),NPM1-mutant AML,0.088261253309797,pct
+Cytogenetics,−17/del(17p),oligomutated,0.217627856365615,pct
+Cytogenetics,−17/del(17p),fusion-enriched AML,0.255754475703325,pct
+Cytogenetics,−17/del(17p),TET2-dominant,0,pct
+Cytogenetics,−17/del(17p),SF3B1-dominant,0.156128024980484,pct
+Cytogenetics,−5/del(5q),TP53-complex,63.9285714285714,pct
+Cytogenetics,−5/del(5q),SRSF2-dominant,0.217864923747277,pct
+Cytogenetics,−5/del(5q),secondary-type AML,0.759493670886076,pct
+Cytogenetics,−5/del(5q),RAS/−7-enriched,12.797619047619,pct
+Cytogenetics,−5/del(5q),ASXL1-dysplastic,1.12612612612613,pct
+Cytogenetics,−5/del(5q),NPM1-mutant AML,0,pct
+Cytogenetics,−5/del(5q),oligomutated,2.9379760609358,pct
+Cytogenetics,−5/del(5q),fusion-enriched AML,0,pct
+Cytogenetics,−5/del(5q),TET2-dominant,0.840336134453782,pct
+Cytogenetics,−5/del(5q),SF3B1-dominant,2.18579234972678,pct
+Cytogenetics,−7/del(7q),TP53-complex,41.25,pct
+Cytogenetics,−7/del(7q),SRSF2-dominant,3.92156862745098,pct
+Cytogenetics,−7/del(7q),secondary-type AML,8.22784810126582,pct
+Cytogenetics,−7/del(7q),RAS/−7-enriched,30.6547619047619,pct
+Cytogenetics,−7/del(7q),ASXL1-dysplastic,4.05405405405405,pct
+Cytogenetics,−7/del(7q),NPM1-mutant AML,0,pct
+Cytogenetics,−7/del(7q),oligomutated,5.98476605005441,pct
+Cytogenetics,−7/del(7q),fusion-enriched AML,3.45268542199488,pct
+Cytogenetics,−7/del(7q),TET2-dominant,2.94117647058824,pct
+Cytogenetics,−7/del(7q),SF3B1-dominant,1.40515222482436,pct
+Cytogenetics,inv(16),TP53-complex,0,pct
+Cytogenetics,inv(16),SRSF2-dominant,0,pct
+Cytogenetics,inv(16),secondary-type AML,0.126582278481013,pct
+Cytogenetics,inv(16),RAS/−7-enriched,0.297619047619048,pct
+Cytogenetics,inv(16),ASXL1-dysplastic,0,pct
+Cytogenetics,inv(16),NPM1-mutant AML,0,pct
+Cytogenetics,inv(16),oligomutated,0.43525571273123,pct
+Cytogenetics,inv(16),fusion-enriched AML,21.3554987212276,pct
+Cytogenetics,inv(16),TET2-dominant,0,pct
+Cytogenetics,inv(16),SF3B1-dominant,0.078064012490242,pct
+Cytogenetics,inv(3)/t(3;3),TP53-complex,0.178571428571429,pct
+Cytogenetics,inv(3)/t(3;3),SRSF2-dominant,0.65359477124183,pct
+Cytogenetics,inv(3)/t(3;3),secondary-type AML,0,pct
+Cytogenetics,inv(3)/t(3;3),RAS/−7-enriched,12.202380952381,pct
+Cytogenetics,inv(3)/t(3;3),ASXL1-dysplastic,0.225225225225225,pct
+Cytogenetics,inv(3)/t(3;3),NPM1-mutant AML,0.088261253309797,pct
+Cytogenetics,inv(3)/t(3;3),oligomutated,0,pct
+Cytogenetics,inv(3)/t(3;3),fusion-enriched AML,0,pct
+Cytogenetics,inv(3)/t(3;3),TET2-dominant,0,pct
+Cytogenetics,inv(3)/t(3;3),SF3B1-dominant,0.078064012490242,pct
+Cytogenetics,t(6;9),TP53-complex,0,pct
+Cytogenetics,t(6;9),SRSF2-dominant,0,pct
+Cytogenetics,t(6;9),secondary-type AML,0,pct
+Cytogenetics,t(6;9),RAS/−7-enriched,1.19047619047619,pct
+Cytogenetics,t(6;9),ASXL1-dysplastic,0,pct
+Cytogenetics,t(6;9),NPM1-mutant AML,0.529567519858782,pct
+Cytogenetics,t(6;9),oligomutated,0,pct
+Cytogenetics,t(6;9),fusion-enriched AML,2.94117647058824,pct
+Cytogenetics,t(6;9),TET2-dominant,0,pct
+Cytogenetics,t(6;9),SF3B1-dominant,0,pct
+Cytogenetics,t(8;21),TP53-complex,0.178571428571429,pct
+Cytogenetics,t(8;21),SRSF2-dominant,0.217864923747277,pct
+Cytogenetics,t(8;21),secondary-type AML,0.126582278481013,pct
+Cytogenetics,t(8;21),RAS/−7-enriched,0,pct
+Cytogenetics,t(8;21),ASXL1-dysplastic,0,pct
+Cytogenetics,t(8;21),NPM1-mutant AML,0.176522506619594,pct
+Cytogenetics,t(8;21),oligomutated,0,pct
+Cytogenetics,t(8;21),fusion-enriched AML,20.2046035805627,pct
+Cytogenetics,t(8;21),TET2-dominant,0,pct
+Cytogenetics,t(8;21),SF3B1-dominant,0,pct
+Cytogenetics,t(9;11),TP53-complex,0.178571428571429,pct
+Cytogenetics,t(9;11),SRSF2-dominant,0,pct
+Cytogenetics,t(9;11),secondary-type AML,0,pct
+Cytogenetics,t(9;11),RAS/−7-enriched,0.595238095238095,pct
+Cytogenetics,t(9;11),ASXL1-dysplastic,0,pct
+Cytogenetics,t(9;11),NPM1-mutant AML,0.088261253309797,pct
+Cytogenetics,t(9;11),oligomutated,0,pct
+Cytogenetics,t(9;11),fusion-enriched AML,5.88235294117647,pct
+Cytogenetics,t(9;11),TET2-dominant,0,pct
+Cytogenetics,t(9;11),SF3B1-dominant,0,pct
+Cytogenetics,t(9;22),TP53-complex,0,pct
+Cytogenetics,t(9;22),SRSF2-dominant,0,pct
+Cytogenetics,t(9;22),secondary-type AML,0.632911392405063,pct
+Cytogenetics,t(9;22),RAS/−7-enriched,1.19047619047619,pct
+Cytogenetics,t(9;22),ASXL1-dysplastic,0,pct
+Cytogenetics,t(9;22),NPM1-mutant AML,0,pct
+Cytogenetics,t(9;22),oligomutated,0,pct
+Cytogenetics,t(9;22),fusion-enriched AML,0,pct
+Cytogenetics,t(9;22),TET2-dominant,0.210084033613445,pct
+Cytogenetics,t(9;22),SF3B1-dominant,0,pct
+Cytogenetics,t(v;11q23),TP53-complex,3.39285714285714,pct
+Cytogenetics,t(v;11q23),SRSF2-dominant,0.65359477124183,pct
+Cytogenetics,t(v;11q23),secondary-type AML,0.886075949367089,pct
+Cytogenetics,t(v;11q23),RAS/−7-enriched,18.75,pct
+Cytogenetics,t(v;11q23),ASXL1-dysplastic,0,pct
+Cytogenetics,t(v;11q23),NPM1-mutant AML,0.088261253309797,pct
+Cytogenetics,t(v;11q23),oligomutated,0.217627856365615,pct
+Cytogenetics,t(v;11q23),fusion-enriched AML,2.0460358056266,pct
+Cytogenetics,t(v;11q23),TET2-dominant,0,pct
+Cytogenetics,t(v;11q23),SF3B1-dominant,0,pct
+Clinical,"Age, years (median)",TP53-complex,65,med
+Clinical,"Age, years (median)",SRSF2-dominant,70,med
+Clinical,"Age, years (median)",secondary-type AML,60,med
+Clinical,"Age, years (median)",RAS/−7-enriched,52,med
+Clinical,"Age, years (median)",ASXL1-dysplastic,72,med
+Clinical,"Age, years (median)",NPM1-mutant AML,55,med
+Clinical,"Age, years (median)",oligomutated,64.5119780971937,med
+Clinical,"Age, years (median)",fusion-enriched AML,45.347022587269,med
+Clinical,"Age, years (median)",TET2-dominant,75,med
+Clinical,"Age, years (median)",SF3B1-dominant,72,med
+Clinical,"Male, %",TP53-complex,61.9642857142857,pct
+Clinical,"Male, %",SRSF2-dominant,73.4204793028323,pct
+Clinical,"Male, %",secondary-type AML,62.7848101265823,pct
+Clinical,"Male, %",RAS/−7-enriched,53.5714285714286,pct
+Clinical,"Male, %",ASXL1-dysplastic,69.8198198198198,pct
+Clinical,"Male, %",NPM1-mutant AML,43.7775816416593,pct
+Clinical,"Male, %",oligomutated,61.9151251360174,pct
+Clinical,"Male, %",fusion-enriched AML,56.1381074168798,pct
+Clinical,"Male, %",TET2-dominant,68.2773109243698,pct
+Clinical,"Male, %",SF3B1-dominant,55.4254488680718,pct
+Clinical,"Hemoglobin, g/dL (median)",TP53-complex,8.7499977,med
+Clinical,"Hemoglobin, g/dL (median)",SRSF2-dominant,9.7999954,med
+Clinical,"Hemoglobin, g/dL (median)",secondary-type AML,9.1,med
+Clinical,"Hemoglobin, g/dL (median)",RAS/−7-enriched,8.8,med
+Clinical,"Hemoglobin, g/dL (median)",ASXL1-dysplastic,9.1,med
+Clinical,"Hemoglobin, g/dL (median)",NPM1-mutant AML,9,med
+Clinical,"Hemoglobin, g/dL (median)",oligomutated,9.8,med
+Clinical,"Hemoglobin, g/dL (median)",fusion-enriched AML,9.1,med
+Clinical,"Hemoglobin, g/dL (median)",TET2-dominant,11.33,med
+Clinical,"Hemoglobin, g/dL (median)",SF3B1-dominant,9.8,med
+Clinical,"Platelets, ×10⁹/L (median)",TP53-complex,57,med
+Clinical,"Platelets, ×10⁹/L (median)",SRSF2-dominant,80,med
+Clinical,"Platelets, ×10⁹/L (median)",secondary-type AML,59,med
+Clinical,"Platelets, ×10⁹/L (median)",RAS/−7-enriched,79.5,med
+Clinical,"Platelets, ×10⁹/L (median)",ASXL1-dysplastic,101.5,med
+Clinical,"Platelets, ×10⁹/L (median)",NPM1-mutant AML,62,med
+Clinical,"Platelets, ×10⁹/L (median)",oligomutated,71,med
+Clinical,"Platelets, ×10⁹/L (median)",fusion-enriched AML,40,med
+Clinical,"Platelets, ×10⁹/L (median)",TET2-dominant,106.5,med
+Clinical,"Platelets, ×10⁹/L (median)",SF3B1-dominant,249,med
+Clinical,"WBC, ×10⁹/L (median)",TP53-complex,3.35,med
+Clinical,"WBC, ×10⁹/L (median)",SRSF2-dominant,4.7,med
+Clinical,"WBC, ×10⁹/L (median)",secondary-type AML,9.9,med
+Clinical,"WBC, ×10⁹/L (median)",RAS/−7-enriched,15.6,med
+Clinical,"WBC, ×10⁹/L (median)",ASXL1-dysplastic,4.255,med
+Clinical,"WBC, ×10⁹/L (median)",NPM1-mutant AML,33.01,med
+Clinical,"WBC, ×10⁹/L (median)",oligomutated,2.7,med
+Clinical,"WBC, ×10⁹/L (median)",fusion-enriched AML,22.55,med
+Clinical,"WBC, ×10⁹/L (median)",TET2-dominant,4.1,med
+Clinical,"WBC, ×10⁹/L (median)",SF3B1-dominant,5.6,med
+Clinical,"Marrow blasts, % (median)",TP53-complex,16.2,med
+Clinical,"Marrow blasts, % (median)",SRSF2-dominant,10,med
+Clinical,"Marrow blasts, % (median)",secondary-type AML,62.449997,med
+Clinical,"Marrow blasts, % (median)",RAS/−7-enriched,58.7450018928678,med
+Clinical,"Marrow blasts, % (median)",ASXL1-dysplastic,5,med
+Clinical,"Marrow blasts, % (median)",NPM1-mutant AML,76,med
+Clinical,"Marrow blasts, % (median)",oligomutated,10,med
+Clinical,"Marrow blasts, % (median)",fusion-enriched AML,75,med
+Clinical,"Marrow blasts, % (median)",TET2-dominant,4,med
+Clinical,"Marrow blasts, % (median)",SF3B1-dominant,2,med
+Diagnosis,MDS/other,TP53-complex,27.3214285714286,pct
+Diagnosis,MDS/other,SRSF2-dominant,33.7690631808279,pct
+Diagnosis,MDS/other,secondary-type AML,0,pct
+Diagnosis,MDS/other,RAS/−7-enriched,2.67857142857143,pct
+Diagnosis,MDS/other,ASXL1-dysplastic,56.981981981982,pct
+Diagnosis,MDS/other,NPM1-mutant AML,0.970873786407767,pct
+Diagnosis,MDS/other,oligomutated,40.69640914037,pct
+Diagnosis,MDS/other,fusion-enriched AML,0.255754475703325,pct
+Diagnosis,MDS/other,TET2-dominant,48.3193277310924,pct
+Diagnosis,MDS/other,SF3B1-dominant,82.2794691647151,pct
+Diagnosis,CMML,TP53-complex,1.42857142857143,pct
+Diagnosis,CMML,SRSF2-dominant,6.75381263616558,pct
+Diagnosis,CMML,secondary-type AML,0.126582278481013,pct
+Diagnosis,CMML,RAS/−7-enriched,1.19047619047619,pct
+Diagnosis,CMML,ASXL1-dysplastic,7.65765765765766,pct
+Diagnosis,CMML,NPM1-mutant AML,0.264783759929391,pct
+Diagnosis,CMML,oligomutated,1.19695321001088,pct
+Diagnosis,CMML,fusion-enriched AML,0,pct
+Diagnosis,CMML,TET2-dominant,17.6470588235294,pct
+Diagnosis,CMML,SF3B1-dominant,4.05932864949258,pct
+Diagnosis,MDS/AML (10–19% blasts),TP53-complex,20.8928571428571,pct
+Diagnosis,MDS/AML (10–19% blasts),SRSF2-dominant,27.2331154684096,pct
+Diagnosis,MDS/AML (10–19% blasts),secondary-type AML,0.506329113924051,pct
+Diagnosis,MDS/AML (10–19% blasts),RAS/−7-enriched,8.33333333333333,pct
+Diagnosis,MDS/AML (10–19% blasts),ASXL1-dysplastic,23.4234234234234,pct
+Diagnosis,MDS/AML (10–19% blasts),NPM1-mutant AML,0.264783759929391,pct
+Diagnosis,MDS/AML (10–19% blasts),oligomutated,19.1512513601741,pct
+Diagnosis,MDS/AML (10–19% blasts),fusion-enriched AML,0.51150895140665,pct
+Diagnosis,MDS/AML (10–19% blasts),TET2-dominant,14.7058823529412,pct
+Diagnosis,MDS/AML (10–19% blasts),SF3B1-dominant,1.4832162373146,pct
+Diagnosis,AML,TP53-complex,50.3571428571429,pct
+Diagnosis,AML,SRSF2-dominant,32.244008714597,pct
+Diagnosis,AML,secondary-type AML,99.367088607595,pct
+Diagnosis,AML,RAS/−7-enriched,87.7976190476191,pct
+Diagnosis,AML,ASXL1-dysplastic,11.9369369369369,pct
+Diagnosis,AML,NPM1-mutant AML,98.4995586937335,pct
+Diagnosis,AML,oligomutated,38.9553862894451,pct
+Diagnosis,AML,fusion-enriched AML,99.23273657289,pct
+Diagnosis,AML,TET2-dominant,19.327731092437,pct
+Diagnosis,AML,SF3B1-dominant,12.1779859484778,pct
+Cohort,Tazi et al.,TP53-complex,49.2857142857143,pct
+Cohort,Tazi et al.,SRSF2-dominant,26.1437908496732,pct
+Cohort,Tazi et al.,secondary-type AML,90.5063291139241,pct
+Cohort,Tazi et al.,RAS/−7-enriched,79.7619047619048,pct
+Cohort,Tazi et al.,ASXL1-dysplastic,6.98198198198198,pct
+Cohort,Tazi et al.,NPM1-mutant AML,98.4112974404237,pct
+Cohort,Tazi et al.,oligomutated,27.6387377584331,pct
+Cohort,Tazi et al.,fusion-enriched AML,94.8849104859335,pct
+Cohort,Tazi et al.,TET2-dominant,1.26050420168067,pct
+Cohort,Tazi et al.,SF3B1-dominant,1.17096018735363,pct
+Cohort,IWG-PM,TP53-complex,39.4642857142857,pct
+Cohort,IWG-PM,SRSF2-dominant,47.9302832244009,pct
+Cohort,IWG-PM,secondary-type AML,0.379746835443038,pct
+Cohort,IWG-PM,RAS/−7-enriched,5.35714285714286,pct
+Cohort,IWG-PM,ASXL1-dysplastic,69.3693693693694,pct
+Cohort,IWG-PM,NPM1-mutant AML,1.14739629302736,pct
+Cohort,IWG-PM,oligomutated,44.9401523394995,pct
+Cohort,IWG-PM,fusion-enriched AML,0.127877237851662,pct
+Cohort,IWG-PM,TET2-dominant,62.6050420168067,pct
+Cohort,IWG-PM,SF3B1-dominant,61.3583138173302,pct
+Cohort,Kewan et al.,TP53-complex,11.25,pct
+Cohort,Kewan et al.,SRSF2-dominant,25.9259259259259,pct
+Cohort,Kewan et al.,secondary-type AML,9.11392405063291,pct
+Cohort,Kewan et al.,RAS/−7-enriched,14.8809523809524,pct
+Cohort,Kewan et al.,ASXL1-dysplastic,23.6486486486487,pct
+Cohort,Kewan et al.,NPM1-mutant AML,0.441306266548985,pct
+Cohort,Kewan et al.,oligomutated,27.4211099020675,pct
+Cohort,Kewan et al.,fusion-enriched AML,4.98721227621483,pct
+Cohort,Kewan et al.,TET2-dominant,36.1344537815126,pct
+Cohort,Kewan et al.,SF3B1-dominant,37.4707259953162,pct
+IPSS-M (of scored),Very-Low,TP53-complex,0.352112676056338,pct
+IPSS-M (of scored),Very-Low,SRSF2-dominant,0.600600600600601,pct
+IPSS-M (of scored),Very-Low,secondary-type AML,0,pct
+IPSS-M (of scored),Very-Low,RAS/−7-enriched,0,pct
+IPSS-M (of scored),Very-Low,ASXL1-dysplastic,0.246305418719212,pct
+IPSS-M (of scored),Very-Low,NPM1-mutant AML,0,pct
+IPSS-M (of scored),Very-Low,oligomutated,3.98773006134969,pct
+IPSS-M (of scored),Very-Low,fusion-enriched AML,0,pct
+IPSS-M (of scored),Very-Low,TET2-dominant,15.7667386609071,pct
+IPSS-M (of scored),Very-Low,SF3B1-dominant,31.1904761904762,pct
+IPSS-M (of scored),Low,TP53-complex,3.52112676056338,pct
+IPSS-M (of scored),Low,SRSF2-dominant,9.30930930930931,pct
+IPSS-M (of scored),Low,secondary-type AML,0,pct
+IPSS-M (of scored),Low,RAS/−7-enriched,0,pct
+IPSS-M (of scored),Low,ASXL1-dysplastic,6.65024630541872,pct
+IPSS-M (of scored),Low,NPM1-mutant AML,5.55555555555556,pct
+IPSS-M (of scored),Low,oligomutated,30.9815950920245,pct
+IPSS-M (of scored),Low,fusion-enriched AML,2.5,pct
+IPSS-M (of scored),Low,TET2-dominant,45.5723542116631,pct
+IPSS-M (of scored),Low,SF3B1-dominant,50.8730158730159,pct
+IPSS-M (of scored),Moderate-Low,TP53-complex,1.05633802816901,pct
+IPSS-M (of scored),Moderate-Low,SRSF2-dominant,7.80780780780781,pct
+IPSS-M (of scored),Moderate-Low,secondary-type AML,1.35135135135135,pct
+IPSS-M (of scored),Moderate-Low,RAS/−7-enriched,1.47058823529412,pct
+IPSS-M (of scored),Moderate-Low,ASXL1-dysplastic,11.3300492610837,pct
+IPSS-M (of scored),Moderate-Low,NPM1-mutant AML,0,pct
+IPSS-M (of scored),Moderate-Low,oligomutated,13.0368098159509,pct
+IPSS-M (of scored),Moderate-Low,fusion-enriched AML,0,pct
+IPSS-M (of scored),Moderate-Low,TET2-dominant,17.4946004319654,pct
+IPSS-M (of scored),Moderate-Low,SF3B1-dominant,10.2380952380952,pct
+IPSS-M (of scored),Moderate-High,TP53-complex,4.5774647887324,pct
+IPSS-M (of scored),Moderate-High,SRSF2-dominant,11.1111111111111,pct
+IPSS-M (of scored),Moderate-High,secondary-type AML,1.35135135135135,pct
+IPSS-M (of scored),Moderate-High,RAS/−7-enriched,7.35294117647059,pct
+IPSS-M (of scored),Moderate-High,ASXL1-dysplastic,17.9802955665025,pct
+IPSS-M (of scored),Moderate-High,NPM1-mutant AML,0,pct
+IPSS-M (of scored),Moderate-High,oligomutated,16.7177914110429,pct
+IPSS-M (of scored),Moderate-High,fusion-enriched AML,10,pct
+IPSS-M (of scored),Moderate-High,TET2-dominant,9.93520518358531,pct
+IPSS-M (of scored),Moderate-High,SF3B1-dominant,4.68253968253968,pct
+IPSS-M (of scored),High,TP53-complex,18.3098591549296,pct
+IPSS-M (of scored),High,SRSF2-dominant,33.033033033033,pct
+IPSS-M (of scored),High,secondary-type AML,12.1621621621622,pct
+IPSS-M (of scored),High,RAS/−7-enriched,36.7647058823529,pct
+IPSS-M (of scored),High,ASXL1-dysplastic,36.6995073891626,pct
+IPSS-M (of scored),High,NPM1-mutant AML,16.6666666666667,pct
+IPSS-M (of scored),High,oligomutated,22.239263803681,pct
+IPSS-M (of scored),High,fusion-enriched AML,52.5,pct
+IPSS-M (of scored),High,TET2-dominant,9.93520518358531,pct
+IPSS-M (of scored),High,SF3B1-dominant,2.53968253968254,pct
+IPSS-M (of scored),Very-High,TP53-complex,72.1830985915493,pct
+IPSS-M (of scored),Very-High,SRSF2-dominant,38.1381381381381,pct
+IPSS-M (of scored),Very-High,secondary-type AML,85.1351351351351,pct
+IPSS-M (of scored),Very-High,RAS/−7-enriched,54.4117647058824,pct
+IPSS-M (of scored),Very-High,ASXL1-dysplastic,27.0935960591133,pct
+IPSS-M (of scored),Very-High,NPM1-mutant AML,77.7777777777778,pct
+IPSS-M (of scored),Very-High,oligomutated,13.0368098159509,pct
+IPSS-M (of scored),Very-High,fusion-enriched AML,35,pct
+IPSS-M (of scored),Very-High,TET2-dominant,1.29589632829374,pct
+IPSS-M (of scored),Very-High,SF3B1-dominant,0.476190476190476,pct
+ELN2027 (of scored AML),favorable,TP53-complex,0.4739336492891,pct
+ELN2027 (of scored AML),favorable,SRSF2-dominant,2.85714285714286,pct
+ELN2027 (of scored AML),favorable,secondary-type AML,3.17725752508361,pct
+ELN2027 (of scored AML),favorable,RAS/−7-enriched,0.416666666666667,pct
+ELN2027 (of scored AML),favorable,ASXL1-dysplastic,0,pct
+ELN2027 (of scored AML),favorable,NPM1-mutant AML,38.7755102040816,pct
+ELN2027 (of scored AML),favorable,oligomutated,1.8957345971564,pct
+ELN2027 (of scored AML),favorable,fusion-enriched AML,44.4444444444444,pct
+ELN2027 (of scored AML),favorable,TET2-dominant,0,pct
+ELN2027 (of scored AML),favorable,SF3B1-dominant,100,pct
+ELN2027 (of scored AML),intermediate,TP53-complex,0,pct
+ELN2027 (of scored AML),intermediate,SRSF2-dominant,0,pct
+ELN2027 (of scored AML),intermediate,secondary-type AML,23.7458193979933,pct
+ELN2027 (of scored AML),intermediate,RAS/−7-enriched,13.75,pct
+ELN2027 (of scored AML),intermediate,ASXL1-dysplastic,0,pct
+ELN2027 (of scored AML),intermediate,NPM1-mutant AML,60.3498542274053,pct
+ELN2027 (of scored AML),intermediate,oligomutated,66.3507109004739,pct
+ELN2027 (of scored AML),intermediate,fusion-enriched AML,44.4444444444444,pct
+ELN2027 (of scored AML),intermediate,TET2-dominant,0,pct
+ELN2027 (of scored AML),intermediate,SF3B1-dominant,0,pct
+ELN2027 (of scored AML),adverse,TP53-complex,99.5260663507109,pct
+ELN2027 (of scored AML),adverse,SRSF2-dominant,97.1428571428572,pct
+ELN2027 (of scored AML),adverse,secondary-type AML,73.0769230769231,pct
+ELN2027 (of scored AML),adverse,RAS/−7-enriched,85.8333333333333,pct
+ELN2027 (of scored AML),adverse,ASXL1-dysplastic,100,pct
+ELN2027 (of scored AML),adverse,NPM1-mutant AML,0.87463556851312,pct
+ELN2027 (of scored AML),adverse,oligomutated,31.7535545023697,pct
+ELN2027 (of scored AML),adverse,fusion-enriched AML,11.1111111111111,pct
+ELN2027 (of scored AML),adverse,TET2-dominant,100,pct
+ELN2027 (of scored AML),adverse,SF3B1-dominant,0,pct
+n,"Patients, n",TP53-complex,560,n
+n,"Patients, n",SRSF2-dominant,459,n
+n,"Patients, n",secondary-type AML,790,n
+n,"Patients, n",RAS/−7-enriched,336,n
+n,"Patients, n",ASXL1-dysplastic,444,n
+n,"Patients, n",NPM1-mutant AML,1133,n
+n,"Patients, n",oligomutated,919,n
+n,"Patients, n",fusion-enriched AML,782,n
+n,"Patients, n",TET2-dominant,476,n
+n,"Patients, n",SF3B1-dominant,1281,n
+IPSS-M (of scored),"Scored, n",TP53-complex,284,n
+IPSS-M (of scored),"Scored, n",SRSF2-dominant,333,n
+IPSS-M (of scored),"Scored, n",secondary-type AML,74,n
+IPSS-M (of scored),"Scored, n",RAS/−7-enriched,68,n
+IPSS-M (of scored),"Scored, n",ASXL1-dysplastic,406,n
+IPSS-M (of scored),"Scored, n",NPM1-mutant AML,18,n
+IPSS-M (of scored),"Scored, n",oligomutated,652,n
+IPSS-M (of scored),"Scored, n",fusion-enriched AML,40,n
+IPSS-M (of scored),"Scored, n",TET2-dominant,463,n
+IPSS-M (of scored),"Scored, n",SF3B1-dominant,1260,n
+ELN2027 (of scored AML),"Scored AML, n",TP53-complex,211,n
+ELN2027 (of scored AML),"Scored AML, n",SRSF2-dominant,70,n
+ELN2027 (of scored AML),"Scored AML, n",secondary-type AML,598,n
+ELN2027 (of scored AML),"Scored AML, n",RAS/−7-enriched,240,n
+ELN2027 (of scored AML),"Scored AML, n",ASXL1-dysplastic,14,n
+ELN2027 (of scored AML),"Scored AML, n",NPM1-mutant AML,1029,n
+ELN2027 (of scored AML),"Scored AML, n",oligomutated,211,n
+ELN2027 (of scored AML),"Scored AML, n",fusion-enriched AML,720,n
+ELN2027 (of scored AML),"Scored AML, n",TET2-dominant,2,n
+ELN2027 (of scored AML),"Scored AML, n",SF3B1-dominant,1,n

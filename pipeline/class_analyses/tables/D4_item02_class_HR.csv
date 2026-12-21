@@ -1,0 +1,73 @@
+set,endpoint,label,term,HR,lo,hi,p
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,TP53-complex,0.5772393944402311,0.38299790234133274,0.8699925416217235,0.0087
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,RUNX1/BCOR high-blast,0.89700416895230894,0.6180896531379598,1.3017795639077443,0.57
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.0310391679455964,0.49524922158745444,2.1464784183416,0.93
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,U2AF1/ASXL1 dysplastic,1.0408165916021264,0.7441610631105461,1.4557321406015866,0.82
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,low-blast myelodysplastic/CMML-like,1.0010831844314292,0.6597198211138952,1.5190805400681677,1
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray sHR),,SF3B1-dominant low-blast MDS,0.55164937297313,0.3371524643700674,0.9026095397826341,0.018
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,TP53-complex,0.6856976862776862,0.4727134282484313,0.9946434538759742,0.04678228112976606
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,RUNX1/BCOR high-blast,0.7757245025673085,0.5378761136314537,1.1187492596029447,0.17403902603474108
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.0777037566592256,0.5131745481798422,2.263256023193064,0.8432993892183662
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.8694540550043345,0.6194024843349576,1.2204509553673037,0.41878865837053386
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.8529237814446963,0.5530118295470399,1.3154853803937296,0.47176422305178106
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific csHR),,SF3B1-dominant low-blast MDS,0.49275848926223353,0.3107421804321924,0.7813903101351986,0.0026244434393262713
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,TP53-complex,1.1430562177211914,0.8550753080539516,1.528026250512003,0.36662991880590245
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,RUNX1/BCOR high-blast,0.7743606800930751,0.5762376429160494,1.0406027274437692,0.08988635360751968
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.2608140392121494,0.6565285891671055,2.421299038159393,0.48636735533692366
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.796146228990143,0.6094497245522944,1.0400346286165845,0.09451315161045094
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.7527102975273557,0.5748618540502413,0.9855807756452798,0.03886884683697128
+"primary: 2,200 (classes >=10)",death without AML (cause-specific csHR),,SF3B1-dominant low-blast MDS,1.1277510560376949,0.9050042565759586,1.4053220580486734,0.2842235046233281
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,TP53-complex,0.549564976500538,0.3637518181146072,0.8302959555266854,0.0045
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,RUNX1/BCOR high-blast,0.8430180415666785,0.5756056652722253,1.2346636964923048,0.38
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,0.8971647558010638,0.41276319797376465,1.9500396425912527,0.78
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,U2AF1/ASXL1 dysplastic,1.0244306662508096,0.7286938275828153,1.4401908596320694,0.89
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,low-blast myelodysplastic/CMML-like,0.9840163495432233,0.648745419125799,1.492554933911,0.94
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray sHR),,SF3B1-dominant low-blast MDS,0.4992961710735638,0.3022233528058574,0.824875589970921,0.0067
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,TP53-complex,0.7076807189738377,0.4848502891300054,1.0329209061749007,0.07311957541273217
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,RUNX1/BCOR high-blast,0.8359839284868961,0.5735020697926932,1.218599139391088,0.3514773782932776
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,0.9627446730627083,0.4370637234129802,2.120691459526183,0.9249267273321711
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.833786654344082,0.5917900070144552,1.174741338518946,0.29869367783748496
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.8417594312161054,0.5467073275018333,1.2960480030128831,0.4340384997845755
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific csHR),,SF3B1-dominant low-blast MDS,0.4128029769405469,0.2582894571590733,0.6597493356688935,2.1695302266784054e-4
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,TP53-complex,1.1563979982852677,0.847876397037279,1.5771831072440834,0.35875544905038753
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,RUNX1/BCOR high-blast,0.8807748520705166,0.6438051531926879,1.2049675840473706,0.4272335203301462
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.2891256665660429,0.6458107699106156,2.5732692324554365,0.4714471656619506
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.8122801669833108,0.6140882286559559,1.0744369276032633,0.14515252337572623
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.7705900203076252,0.5821693585874375,1.0199935304711176,0.06851755520379774
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific csHR),,SF3B1-dominant low-blast MDS,1.159461140780469,0.9225665934588837,1.4571849300761184,0.20450995147005174
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,TP53-complex,0.5590678059461065,0.3668339754237357,0.852038885668521,0.0068
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,RUNX1/BCOR high-blast,0.8671356621721777,0.5914146085220189,1.2713995321993918,0.47
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,0.8850205871939038,0.4014178396702326,1.9512372454609808,0.76
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,U2AF1/ASXL1 dysplastic,0.9882434596497702,0.7022994148250677,1.3906107778600525,0.95
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,low-blast myelodysplastic/CMML-like,0.9668282610328917,0.6381834022101831,1.4647151321933423,0.87
+sensitivity: censored at HSCT,AML transformation (Fine-Gray sHR),,SF3B1-dominant low-blast MDS,0.4612772217697419,0.2809526261481268,0.7573400478251067,0.0022
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,TP53-complex,0.7076807189738377,0.4848502891300054,1.0329209061749007,0.07311957541273217
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,RUNX1/BCOR high-blast,0.8359839284868961,0.5735020697926932,1.218599139391088,0.3514773782932776
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,0.9627446730627083,0.4370637234129802,2.120691459526183,0.9249267273321711
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.833786654344082,0.5917900070144552,1.174741338518946,0.29869367783748496
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.8417594312161054,0.5467073275018333,1.2960480030128831,0.4340384997845755
+sensitivity: censored at HSCT,AML transformation (cause-specific csHR),,SF3B1-dominant low-blast MDS,0.4128029769405469,0.2582894571590733,0.6597493356688935,2.1695302266784054e-4
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,TP53-complex,1.1563979982852677,0.847876397037279,1.5771831072440834,0.35875544905038753
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,RUNX1/BCOR high-blast,0.8807748520705166,0.6438051531926879,1.2049675840473706,0.4272335203301462
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.2891256665660429,0.6458107699106156,2.5732692324554365,0.4714471656619506
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.8122801669833108,0.6140882286559559,1.0744369276032633,0.14515252337572623
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.7705900203076252,0.5821693585874375,1.0199935304711176,0.06851755520379774
+sensitivity: censored at HSCT,death without AML (cause-specific csHR),,SF3B1-dominant low-blast MDS,1.159461140780469,0.9225665934588837,1.4571849300761184,0.20450995147005174
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,TP53-complex,0.6117738429681909,0.4024631236849104,0.929941683882282,0.021
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,RUNX1/BCOR high-blast,0.9981110526838007,0.6828244422246137,1.4589777575095335,0.99
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.0200648667097774,0.4948897730410353,2.102553717975815,0.96
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,U2AF1/ASXL1 dysplastic,1.122601057888212,0.7971530435636004,1.5809174227548262,0.51
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,low-blast myelodysplastic/CMML-like,0.9880282613288418,0.6540334194061457,1.492584042679152,0.95
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray sHR),,SF3B1-dominant low-blast MDS,0.5726234381821994,0.3426480479589756,0.9569516123286409,0.033
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,TP53-complex,0.7155250971102548,0.49083020945049227,1.043082016422382,0.08174840313359005
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,RUNX1/BCOR high-blast,0.8498407763308862,0.5857227321457126,1.2330567100732082,0.3915623498574672
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.0881057132275238,0.5167929175683436,2.2910028425492173,0.8240988806082028
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.8948367719832908,0.63290911085188,1.265162461345689,0.5294482482235111
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.8255313014040924,0.5315461909444088,1.282112337945826,0.3933344697141748
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific csHR),,SF3B1-dominant low-blast MDS,0.4931383177491678,0.30359163458395133,0.80102800186094,0.00428559242552561
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,TP53-complex,1.0304476848496555,0.7615981769187916,1.3942029581896387,0.8458289481496598
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,RUNX1/BCOR high-blast,0.7180518061473918,0.529282792019635,0.9741453984251282,0.033313569967616356
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,spliceosome<e2><80><93>chromatin myelodysplasia-related,1.119763597495028,0.5811050844245005,2.157734543859278,0.7353651920711121
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,U2AF1/ASXL1 dysplastic,0.7009459188581317,0.5306428145288881,0.9259056519969574,0.012347812398780347
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,low-blast myelodysplastic/CMML-like,0.7506341388287319,0.567619361826637,0.9926574889234346,0.044256996191472366
+sensitivity: + treatment group (complete cases),death without AML (cause-specific csHR),,SF3B1-dominant low-blast MDS,1.098344042984583,0.8693970953160143,1.3875818578864971,0.431573775062104

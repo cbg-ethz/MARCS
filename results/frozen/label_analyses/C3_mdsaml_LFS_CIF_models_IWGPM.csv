@@ -1,0 +1,4 @@
+model,n,events,chisq,df,p
+"LFS: class + age | strata(subtype), IWG-PM",360,267,8.080670703689975,7,0.3255342541171413
+"OS: class + age | strata(subtype), IWG-PM",360,250,10.115754595241697,7,0.18210811942899388
+"Fine-Gray AML transformation: class + age + subtype (IWG-PM, classes n>=10)",358,133,1.6466201917457965,5,0.895554885419281

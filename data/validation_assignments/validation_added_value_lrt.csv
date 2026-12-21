@@ -1,0 +1,3 @@
+"endpoint","cohort","comparison","n","n_fit0","n_fit1","chisq","df","p","delta_aic","delta_cindex"
+"OS","AML+MDS_only","add_cluster_over_clinical_plus_risk",1035,1035,1035,131.093307336431,8,1.67870534051527e-24,115.093307336431,0.0480806270397517
+"OS","AML+MDS_only","add_risk_over_clinical_plus_cluster",1035,1035,1035,54.1666796858772,8,6.40822711531108e-09,40.1666796858772,0.0160277673746723

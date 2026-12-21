@@ -1,0 +1,108 @@
+==== 0. Who carries SRSF2 and where they go ====
+                                                       cls     N   pct
+                                                    <char> <int> <num>
+1:                                          SRSF2-dominant   446  46.6
+2:                                 TET2-dominant low-blast   222  23.2
+3: spliceosome\342\200\223chromatin myelodysplasia-related   120  12.5
+4:                                         NPM1-mutant AML    70   7.3
+5:                            SF3B1-dominant low-blast MDS    41   4.3
+6:                                    oligomutated MDS/AML    39   4.1
+7:                                            TP53-complex    19   2.0
+8:                                     fusion-enriched AML     1   0.1
+
+Genotype rule SRSF2 + (IDH1/2 or STAG2) vs class membership (SRSF2-mutated):
+    class
+rule   0   1
+   0 368 177
+   1 144 269
+
+==== 1. Co-occurrence with SRSF2 (all patients, Fisher OR) ====
+SRSF2-IDH2   OR 3.88 (3.20-4.70) p=1.1e-40
+SRSF2-IDH1   OR 2.25 (1.72-2.92) p=4.6e-09
+SRSF2-STAG2  OR 5.62 (4.58-6.88) p=6.4e-58
+SRSF2-ASXL1  OR 3.46 (2.96-4.04) p=7.7e-52
+SRSF2-RUNX1  OR 5.24 (4.46-6.14) p=5.6e-86
+SRSF2-TET2   OR 3.59 (3.11-4.15) p=4.2e-67
+
+STAG2 / IDH2 prevalence in SRSF2-mutated, by stage (MDS-CMML vs AML) and class:
+   inClass   AML     n STAG2  IDH2  IDH1 ASXL1 RUNX1
+     <int> <int> <int> <num> <num> <num> <num> <num>
+1:       0     0   305   3.3   3.0   8.2  19.7  13.1
+2:       0     1   207   4.8  31.4  13.0  11.6  33.8
+3:       1     0   248  48.0  26.2   4.8  71.4  49.2
+4:       1     1   198  29.8  30.3  10.1  26.3  51.5
+
+==== 2. Stage invariance of the co-mutation profile (lower R2 / AUC closer to 0.5 = more stage-invariant) ====
+                             group     n n_AML R2_stage p_perm cvAUC_stage
+                            <char> <int> <int>    <num>  <num>       <num>
+1: MARCS class (SRSF2-mut members)   446   198    0.032  0.001       0.784
+2:        SRSF2-mut, other classes   512   207    0.086  0.001       0.941
+3:                   All SRSF2-mut   958   405    0.035  0.001       0.844
+4:       Rule SRSF2+(IDH or STAG2)   413   213    0.057  0.001       0.864
+5:                    SRSF2+IDH1/2   282   171    0.046  0.001       0.852
+6:                     SRSF2+STAG2   198    69    0.049  0.001       0.852
+   r_profile
+       <num>
+1:     0.772
+2:     0.130
+3:     0.616
+4:     0.587
+5:     0.653
+6:     0.872
+Size/stage-matched random SRSF2-mut subsets: cvAUC median 0.831 (IQR 0.816-0.845); class 0.784
+
+==== 3. OS hazard of AML vs MDS/CMML within group (age, sex, strata cohort) ====
+                             group     n HR_AML_vs_MDS    lo    hi       p
+                            <char> <int>         <num> <num> <num>   <num>
+1: MARCS class (SRSF2-mut members)   446          2.13  1.06  4.30 3.4e-02
+2:        SRSF2-mut, other classes   512          7.47  3.12 17.90 6.4e-06
+3:                   All SRSF2-mut   958          3.88  2.26  6.68 9.5e-07
+4:       Rule SRSF2+(IDH or STAG2)   413          1.79  0.68  4.73 2.4e-01
+5:                    SRSF2+IDH1/2   282          2.77  0.86  8.94 8.8e-02
+6:                     SRSF2+STAG2   198          3.78  0.46 30.86 2.2e-01
+Interaction stage x class among SRSF2-mut:
+          coef exp(coef) se(coef)      z Pr(>|z|)
+aml      1.558     4.748    0.292  5.328    0.000
+inS      0.799     2.223    0.121  6.584    0.000
+age      0.041     1.042    0.005  8.690    0.000
+sex      0.122     1.130    0.093  1.310    0.190
+aml:inS -0.543     0.581    0.164 -3.304    0.001
+
+==== 4. Nested Cox models among SRSF2-mutated (strata cohort) ====
+                       model    df  logLik    AIC     C
+                      <char> <int>   <num>  <num> <num>
+1:            M1_genes_stage    34 -3058.6 6185.2 0.660
+2: M2_genes_stage_x_IDH_STAG    37 -3053.8 6181.6 0.664
+3:       M3_genes_stage_rule    36 -3055.3 6182.5 0.662
+4:      M4_genes_stage_class    35 -3055.9 6181.8 0.663
+5:    M5_genes_stage_class_x    36 -3054.9 6181.9 0.665
+6:       M0_class_stage_only     4 -3105.2 6218.5 0.622
+LRT M1_genes_stage -> M4_genes_stage_class: chi2=5.36 df=1 p=0.021
+LRT M1_genes_stage -> M3_genes_stage_rule: chi2=6.67 df=2 p=0.036
+LRT M1_genes_stage -> M2_genes_stage_x_IDH_STAG: chi2=9.58 df=3 p=0.022
+Class HR in M4:
+ exp(coef) exp(-coef)  lower .95  upper .95 
+      1.31       0.76       1.04       1.64 
+                       model    cvC
+                      <char>  <num>
+1:            M1_genes_stage 0.6291
+2: M2_genes_stage_x_IDH_STAG 0.6346
+3:       M3_genes_stage_rule 0.6334
+4:      M4_genes_stage_class 0.6332
+5:    M5_genes_stage_class_x 0.6352
+6:       M0_class_stage_only 0.6138
+
+==== 5. MD Anderson external cohort ====
+MDA SRSF2-mutated: n=189, in class 95, AML 71
+     AML
+class  0  1
+    0 68 26
+    1 50 45
+Stage HR AML vs MDS within class          n= 95 HR 1.04 (0.63-1.70)
+Stage HR AML vs MDS within other classes  n= 94 HR 1.37 (0.77-2.43)
+Stage HR AML vs MDS within all SRSF2      n=189 HR 1.21 (0.83-1.75)
+Stage HR AML vs MDS within rule           n= 69 HR 1.04 (0.57-1.92)
+MDA: + class over genes+stage chi2=0.01 p=0.92, class HR 0.97 (0.57-1.67); + rule chi2=0.19 p=0.67
+Note: external age is binary, so transported C uses development coefficients with age dropped:
+  external C genes+stage      : 0.606
+  external C genes+stage+class: 0.599

@@ -1,0 +1,9 @@
+pandas
+matplotlib
+python-docx
+lxml
+Pillow
+pypdf
+pypdfium2
+pdfplumber
+reportlab

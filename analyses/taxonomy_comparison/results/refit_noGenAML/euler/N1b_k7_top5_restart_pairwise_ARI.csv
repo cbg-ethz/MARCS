@@ -1,0 +1,11 @@
+"k","restart_a","restart_b","ARI"
+7,"restart_056.rds","restart_043.rds",0.953491741900526
+7,"restart_056.rds","restart_091.rds",0.933498549443051
+7,"restart_056.rds","restart_052.rds",0.924760994164298
+7,"restart_056.rds","restart_010.rds",0.938211505610009
+7,"restart_043.rds","restart_091.rds",0.937747606017039
+7,"restart_043.rds","restart_052.rds",0.916303198022817
+7,"restart_043.rds","restart_010.rds",0.950399203407943
+7,"restart_091.rds","restart_052.rds",0.953822799533615
+7,"restart_091.rds","restart_010.rds",0.925311162135824
+7,"restart_052.rds","restart_010.rds",0.908339636996006

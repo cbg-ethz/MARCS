@@ -1,0 +1,27 @@
+classification,diagnosis,n
+ICC_matrix,MDS-LB,33
+ICC_matrix,MDS/AML NOS,20
+ICC_matrix,MDS/AML MR-Cyto,9
+ICC_matrix,MDS/AML MR-Gen,5
+ICC_matrix,MDS-IB2,1
+ICC_raw,AML NOS,51
+ICC_raw,AML MR-Cyto,8
+ICC_raw,AML MR-Gen,5
+ICC_raw,MDS/AML MR-Cyto,2
+ICC_raw,AML t(9;11),1
+ICC_raw,MDS-LB,1
+WHO_2016_matrix,MDS-EB2,67
+WHO_2016_matrix,MDS-EB1,1
+WHO_2016_raw,MDS-EB2,67
+WHO_2016_raw,MDS-EB1,1
+WHO_2022_matrix,AML NOS,51
+WHO_2022_matrix,AML MRC,13
+WHO_2022_matrix,AML t(9;11),1
+WHO_2022_matrix,AML t(v;11),1
+WHO_2022_matrix,MDS NOS,1
+WHO_2022_matrix,MDS-LB,1
+WHO_2022_raw,AML NOS,51
+WHO_2022_raw,AML MRC,13
+WHO_2022_raw,AML t(v;11),2
+WHO_2022_raw,MDS-IB2,1
+WHO_2022_raw,MDS-LB,1

@@ -1,0 +1,10 @@
+C07 WHO2022_MDS pooled_stratified age linear n=3015 deaths=1321 C_MARCS=0.6943 C_IPSSM=0.7534 delta=-0.0591 add=0.0008 B=500
+C08 previous_IPSSM_flag pooled_stratified age linear n=2902 deaths=1292 C_MARCS=0.6944 C_IPSSM=0.7561 delta=-0.0618 add=0.0009 B=497
+C15 WHO2022_MDS pooled_stratified age_sex linear n=3015 deaths=1321 C_MARCS=0.6951 C_IPSSM=0.7532 delta=-0.0581 add=0.0011 B=499
+C16 previous_IPSSM_flag pooled_stratified age_sex linear n=2902 deaths=1292 C_MARCS=0.6968 C_IPSSM=0.7571 delta=-0.0602 add=0.0012 B=498
+C23 WHO2022_MDS pooled_stratified age_sex_blasts linear n=3015 deaths=1321 C_MARCS=0.7038 C_IPSSM=0.7556 delta=-0.0518 add=0.0008 B=498
+C24 previous_IPSSM_flag pooled_stratified age_sex_blasts linear n=2902 deaths=1292 C_MARCS=0.7040 C_IPSSM=0.7589 delta=-0.0549 add=0.0009 B=499
+C28 WHO2022_MDS pooled_stratified age spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.6940 C_IPSSM=0.7534 delta=-0.0594 add=0.0011 B=499
+C32 WHO2022_MDS pooled_stratified age_sex spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.6950 C_IPSSM=0.7542 delta=-0.0592 add=0.0012 B=500
+C36 WHO2022_MDS pooled_stratified age_sex_blasts spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.7037 C_IPSSM=0.7556 delta=-0.0519 add=0.0008 B=499
+DONE

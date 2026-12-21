@@ -1,0 +1,9 @@
+"reason","ELN2024","ELN2027LI","Freq"
+"unchanged","ELN2024_favorable","ELN2027LI_favorable",57
+"IDH1 without NPM1/IDH2 (favourable only with ivosidenib)","ELN2024_favorable","ELN2027LI_intermediate",9
+"NPM1/IDH2 with PTPN11 (now intermediate)","ELN2024_favorable","ELN2027LI_intermediate",7
+"no NPM1/IDH2 mutation (other subgroups now intermediate)","ELN2024_favorable","ELN2027LI_intermediate",84
+"unchanged","ELN2024_intermediate","ELN2027LI_intermediate",109
+"complex karyotype or MECOM (now adverse)","ELN2024_favorable","ELN2027LI_adverse",10
+"complex karyotype or MECOM (now adverse)","ELN2024_intermediate","ELN2027LI_adverse",3
+"unchanged","ELN2024_adverse","ELN2027LI_adverse",45

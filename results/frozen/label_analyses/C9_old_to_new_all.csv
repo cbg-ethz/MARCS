@@ -1,0 +1,65 @@
+"item","old","new","n","source_script","note"
+"TP53-complex: WHO MDS-LB/IB1/IB2 members","233","67",613,"C2_crosswalks.R","remaining after MDS-biTP53 is assigned"
+"TP53-complex: WHO MDS-biTP53 members","0 (category absent)","203",613,"C2_crosswalks.R","IWG-PM allelic state; elsewhere proxy TP53 + CK or -17/17p"
+"TP53-complex: any WHO MDS label (excl. MDS/MPN)","277","270",613,"C2_crosswalks.R",""
+"TP53-complex: WHO AML-MR","287","257",613,"C2_crosswalks.R",""
+"TP53-complex: WHO MDS-5q","44","0",613,"C2_crosswalks.R",""
+"TP53-complex: WHO AML-KMT2A (t(v;11)/t(9;11) feature)","21","21",613,"C2_crosswalks.R","all in complex karyotype; 0 under the 11q23-in-CK sensitivity"
+"TP53-complex: WHO not assessable","0","48",613,"C2_crosswalks.R","Kewan BM>=20% (translocations unmeasured) or source AML with BM<20%"
+"WHO MDS-biTP53, all patients","0 (category absent)","231",7180,"C2_crosswalks.R","inside TP53-complex 203, outside 28 (U2AF1/ASXL1 dysplastic 3, oligomutated MDS/AML 22, low-blast myelodysplastic/CMML-like 1, SF3B1-dominant low-blast MDS 2); IWG-PM 182 (allelic), Kewan 49 (proxy)"
+"TP53-complex: WHO MDS (any) with TP53 not multi-hit (MDS-LB/IB1/IB2/5q among TP53-mutated)","224","18",613,"C2_crosswalks.R","TP53-mutated class members still in a blast-tier WHO MDS label = IWG-PM mono-hit"
+"ICC TP53-defined (AML-TP53 + MDS/AML-TP53 + MDS-TP53), all","412 (248/122/42)","468 (208/103/157)",7180,"C2_crosswalks.R","provisional (incl. 36 Kewan not assessable) 504"
+"ICC TP53-defined outside TP53-complex","65 of 412","71 of 468",468,"C2_crosswalks.R","destinations: RUNX1/BCOR high-blast 4, spliceosome–chromatin myelodysplasia-related 15, U2AF1/ASXL1 dysplastic 3, oligomutated MDS/AML 41, rearrangement-defined AML 4, low-blast myelodysplastic/CMML-like 2, SF3B1-dominant low-blast MDS 2"
+"ICC TP53 outside vs inside: OS HR adj. age + cohort","0.71 (0.53-0.95), P = 0.022, n = 412","0.82 (0.63-1.08), P = 0.16, n = 468",468,"C2_crosswalks.R","provisional: 0.86 (0.66-1.12), P = 0.27, n = 504"
+"ICC TP53 outside vs inside: OS HR adj. age + cohort + treatment","0.83 (0.61-1.14), P = 0.26, n = 340","0.82 (0.62-1.07), P = 0.15, n = 406",406,"C2_crosswalks.R","Kewan dropped (no treatment)"
+"ICC TP53 median OS outside vs inside (y)","0.79 (0.58-0.97) vs 0.46 (0.36-0.53)","0.82 (0.67-1.01) vs 0.56 (0.48-0.67); log-rank P = 0.077",468,"C2_crosswalks.R",""
+"WHO AML-MR: total and number of classes with >=1 member","1450; 9 classes","1021; 9 classes (>=10 members: 6)",7180,"C2_crosswalks.R","by class: TP53-complex 257, RUNX1/BCOR 154, Spliceosome-chromatin 467, U2AF1/ASXL1 12, NPM1-mutant AML 5, Oligomutated 85, Rearrangement-defined AML 35, CMML-like 4, SF3B1-dominant 2"
+"WHO AML-MR qualifying route","not reported","MR cytogenetics 441; single MR gene only 353; >=2 MR genes 199; history only 28",1021,"C2_crosswalks.R",""
+"ICC AML-MR (gene + cytogenetic): total; classes","1395; 9 classes","938; 9 classes",7180,"C2_crosswalks.R",""
+"WHO MDS-5q: inside / outside TP53-complex","44 / 18","0 / 11",7180,"C2_crosswalks.R","new MDS-5q classes: RUNX1/BCOR high-blast 1, oligomutated MDS/AML 7, SF3B1-dominant low-blast MDS 3"
+"ICC MDS-del(5q): inside / outside TP53-complex","93 / 43","0 / 11",7180,"C2_crosswalks.R",""
+"Old ICC MDS-5q in TP53-complex (93) -> new ICC","93 MDS-5q","MDS-TP53 78, MDS-EB 4, MDS-NOS 6, Not assessable 5",93,"C2_crosswalks.R",""
+"NPM1-mutant class: ICC AML-NPM1 / MDS or MDS/AML / CMML","1079 / 11 / 3","1084 / 1 / 2 (not assessable 8)",1145,"C2_crosswalks.R","ICC requires >=10% blasts for AML-NPM1"
+"NPM1-mutant class: WHO AML-NPM1","1092","1094",1145,"C2_crosswalks.R","WHO: no blast threshold for NPM1"
+"NPM1-mutated with BM <20%: n; ICC AML-NPM1 / MDS or MDS/AML / CMML / NA","66","66; 44 / 11 / 3 / 8",66,"C2_crosswalks.R",""
+"NPM1-mutated without WHO AML-NPM1 label","7","4",1147,"C2_crosswalks.R","W1 defining genetic abnormality: inv(3)/t(3;3) 1; W1 defining genetic abnormality: t(6;9) 1; W1 defining genetic abnormality: t(8;21) 2"
+"Rearrangement-defined AML: ICC rearranged / AML-NOS / AML-CEBPA","395 / 276 / 105","469 / 175 / 105 (not assessable 71, of which Kewan 66)",870,"C2_crosswalks.R","ICC 'other KMT2A rearrangements' now included"
+"Rearrangement-defined AML: WHO genetically defined (translocation entities)","473","473",870,"C2_crosswalks.R",""
+"Rearrangement-defined AML, Kewan members: new WHO labels","68 (AML-MRC/NOS etc.)","MDS-IB2 1, MDS-IB1 1, Not assessable 66",68,"C2_crosswalks.R",""
+"TP53-complex under 11q23-in-CK sensitivity: WHO MDS-LB/IB1/IB2 / biTP53 / AML-MR","","69 / 206 / 270",613,"C2_crosswalks.R",""
+"ICC TP53 total under 11q23-in-CK sensitivity","","480 (inside 409)",7180,"C2_crosswalks.R",""
+"Kewan: WHO 2022 AML labels (n; with BM <20%)","658; 416","13 assessable AML (all AML-NPM1; 6 with BM <20%); 235 not assessable with BM >=20% (127 source MDS-EB2)",1357,"C2_crosswalks.R",""
+"Kewan: WHO MDS-IB1 / ICC MDS-EB (5-9% tier)","0 / 0","217 / 218",1357,"C2_crosswalks.R",""
+"IWG-PM: WHO AML labels with BM <20%","38","39",2281,"C2_crosswalks.R","all remaining are WHO genetically defined AML (NPM1 13, KMT2A, MECOM, DEK::NUP214) which carry no blast threshold"
+"SF3B1-dominant low-blast MDS: ICC AML-labelled members","145","2 (+11 not assessable)",1193,"C2_crosswalks.R",""
+"low-blast myelodysplastic/CMML-like: ICC AML-labelled members","109","8 (+7 not assessable)",520,"C2_crosswalks.R",""
+"IWG-PM TP53-complex: median old 'PFS' -> median LFS (y); 5-y CIF of AML","2.26 (n=235, 72 events)","LFS 0.79 (0.67-0.95), 183 events; 5-y CIF AML 35.0% (28.9-42.4)",235,"C4_lfs_cif.R",NA
+"IWG-PM RUNX1/BCOR: median old 'PFS' -> median LFS (y); 5-y CIF of AML","2.93 (n=187, 55 events)","LFS 1.29 (1.10-1.52), 130 events; 5-y CIF AML 36.0% (28.9-44.8)",187,"C4_lfs_cif.R",NA
+"IWG-PM Spliceosome-chromatin: median old 'PFS' -> median LFS (y); 5-y CIF of AML","1.95 (n=24, 8 events)","LFS 0.87 (0.56-1.65), 20 events; 5-y CIF AML 38.4% (22.3-66.1)",24,"C4_lfs_cif.R",NA
+"IWG-PM U2AF1/ASXL1: median old 'PFS' -> median LFS (y); 5-y CIF of AML","4.30 (n=238, 61 events)","LFS 1.59 (1.40-1.88), 152 events; 5-y CIF AML 36.9% (29.8-45.8)",238,"C4_lfs_cif.R",NA
+"IWG-PM NPM1-mutant AML: median old 'PFS' -> median LFS (y); 5-y CIF of AML","NR (n=10, 3 events)","LFS 0.82 (0.50-NA), 7 events; 5-y CIF AML 33.3% (13.2-84.2)",10,"C4_lfs_cif.R",NA
+"IWG-PM Oligomutated: median old 'PFS' -> median LFS (y); 5-y CIF of AML","NR (n=540, 101 events)","LFS 2.51 (2.10-2.98), 282 events; 5-y CIF AML 23.2% (19.4-27.8)",540,"C4_lfs_cif.R",NA
+"IWG-PM Rearrangement-defined AML: median old 'PFS' -> median LFS (y); 5-y CIF of AML","NR (n=3, 1 events)","LFS 0.47 (0.06-NA), 3 events; 5-y CIF AML 33.3% (6.7-100.0)",3,"C4_lfs_cif.R",NA
+"IWG-PM CMML-like: median old 'PFS' -> median LFS (y); 5-y CIF of AML","NR (n=317, 31 events)","LFS 4.97 (4.01-6.70), 126 events; 5-y CIF AML 12.0% (8.2-17.5)",317,"C4_lfs_cif.R",NA
+"IWG-PM SF3B1-dominant: median old 'PFS' -> median LFS (y); 5-y CIF of AML","NR (n=727, 28 events)","LFS 5.52 (4.79-6.25), 270 events; 5-y CIF AML 4.5% (3.0-6.7)",727,"C4_lfs_cif.R",NA
+"IWG-PM PFS/LFS events","360 'PFS' events (death censored)","LFS 1,173 events (360 AML + 813 deaths without AML)",2281,"C4_lfs_cif.R",NA
+"Class differences in IWG-PM (9 classes)","PFS log-rank chisq 315, P = 2.1e-63","LFS log-rank chisq 465, P = 2.3e-95; CIF of AML Gray chisq 193, P = 0.0e+00; Fine-Gray class P = 8.9e-40",2281,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-High + High (all IWG-PM in stratum): class effect","PFS P = 0.028 (n = 757)","LFS P = 3.4e-07 (n = 757, 576 events); CIF of AML Gray P = 0.72 (244 AML)",757,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-High + High (ICC MDS/AML (new labels) in stratum): class effect","PFS P = 0.47 (n = 281)","LFS P = 0.036 (n = 279, 216 events); CIF of AML Gray P = 0.73 (110 AML)",279,"C4_lfs_cif.R",NA
+"Within IPSS-M Low + Very-Low (all IWG-PM in stratum): class effect","PFS P = 0.00014 (n = 993)","LFS P = 0.39 (n = 993, 306 events); CIF of AML Gray P = 0.00011 (42 AML)",993,"C4_lfs_cif.R",NA
+"Within IPSS-M Low + Very-Low (ICC MDS/AML (new labels) in stratum): class effect","PFS P = NA (n = 12)","LFS P = NA (n = 12, 5 events); CIF of AML Gray P = NA (4 AML)",12,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-Low (all IWG-PM in stratum): class effect","PFS P = 0.0063 (n = 287)","LFS P = 0.48 (n = 287, 57 events); CIF of AML Gray P = 0.0059 (3 AML)",287,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-Low (ICC MDS/AML (new labels) in stratum): class effect","PFS P = NA (n = 0)","LFS P = NA (n = 0, 0 events); CIF of AML Gray P = NA (0 AML)",0,"C4_lfs_cif.R",NA
+"Within IPSS-M Low (all IWG-PM in stratum): class effect","PFS P = 0.028 (n = 693)","LFS P = 0.28 (n = 693, 246 events); CIF of AML Gray P = 0.018 (37 AML)",693,"C4_lfs_cif.R",NA
+"Within IPSS-M Low (ICC MDS/AML (new labels) in stratum): class effect","PFS P = NA (n = 12)","LFS P = NA (n = 12, 5 events); CIF of AML Gray P = NA (4 AML)",12,"C4_lfs_cif.R",NA
+"Within IPSS-M Moderate-Low (all IWG-PM in stratum): class effect","PFS P = 0.021 (n = 231)","LFS P = 0.39 (n = 231, 97 events); CIF of AML Gray P = 0.025 (23 AML)",231,"C4_lfs_cif.R",NA
+"Within IPSS-M Moderate-Low (ICC MDS/AML (new labels) in stratum): class effect","PFS P = NA (n = 11)","LFS P = NA (n = 11, 7 events); CIF of AML Gray P = NA (4 AML)",11,"C4_lfs_cif.R",NA
+"Within IPSS-M Moderate-High (all IWG-PM in stratum): class effect","PFS P = 0.18 (n = 234)","LFS P = 0.36 (n = 234, 148 events); CIF of AML Gray P = 0.29 (37 AML)",234,"C4_lfs_cif.R",NA
+"Within IPSS-M Moderate-High (ICC MDS/AML (new labels) in stratum): class effect","PFS P = NA (n = 25)","LFS P = NA (n = 26, 20 events); CIF of AML Gray P = NA (6 AML)",26,"C4_lfs_cif.R",NA
+"Within IPSS-M High (all IWG-PM in stratum): class effect","PFS P = 0.85 (n = 329)","LFS P = 0.83 (n = 329, 231 events); CIF of AML Gray P = 0.81 (85 AML)",329,"C4_lfs_cif.R",NA
+"Within IPSS-M High (ICC MDS/AML (new labels) in stratum): class effect","PFS P = 0.84 (n = 63)","LFS P = 0.89 (n = 62, 43 events); CIF of AML Gray P = 0.82 (18 AML)",62,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-High (all IWG-PM in stratum): class effect","PFS P = 0.48 (n = 414)","LFS P = 0.015 (n = 414, 334 events); CIF of AML Gray P = 0.78 (153 AML)",414,"C4_lfs_cif.R",NA
+"Within IPSS-M Very-High (ICC MDS/AML (new labels) in stratum): class effect","PFS P = 0.88 (n = 189)","LFS P = 0.098 (n = 189, 148 events); CIF of AML Gray P = 0.87 (82 AML)",189,"C4_lfs_cif.R",NA
+"IWG-PM Intensive: class effect","PFS P = 0.53 (n = 263)","LFS P = 0.054 (n = 263, 145 events, 6 classes); CIF of AML Gray P = 0.71 (73 AML)",263,"C4_lfs_cif.R",NA
+"IWG-PM Non-Intensive: class effect","PFS P = 1.3e-05 (n = 367)","LFS P = 1.6e-12 (n = 367, 275 events, 6 classes); CIF of AML Gray P = 0.007 (132 AML)",367,"C4_lfs_cif.R",NA
+"IWG-PM Untreated: class effect","PFS P = 6.2e-57 (n = 1498)","LFS P = 4.8e-66 (n = 1498, 651 events, 6 classes); CIF of AML Gray P = 0.0e+00 (133 AML)",1498,"C4_lfs_cif.R",NA

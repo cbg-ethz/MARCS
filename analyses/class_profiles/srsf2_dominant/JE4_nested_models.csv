@@ -1,0 +1,7 @@
+model,df,logLik,AIC,C,cvC
+M0_class_stage_only,4,-3105.2,6218.5,0.622,0.6138
+M1_genes_stage,34,-3058.6,6185.2,0.66,0.6291
+M2_genes_stage_x_IDH_STAG,37,-3053.8,6181.6,0.664,0.6346
+M3_genes_stage_rule,36,-3055.3,6182.5,0.662,0.6334
+M4_genes_stage_class,35,-3055.9,6181.8,0.663,0.6332
+M5_genes_stage_class_x,36,-3054.9,6181.9,0.665,0.6352

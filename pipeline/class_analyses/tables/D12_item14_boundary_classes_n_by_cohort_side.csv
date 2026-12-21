@@ -1,0 +1,16 @@
+class,cohort,side,n,median_drivers
+TP53-complex,Tazi,AML-side (>=20%),276,1
+TP53-complex,Kewan,AML-side (>=20%),22,1
+TP53-complex,Tazi,MDS-side (<20%),28,1
+TP53-complex,Bernard,MDS-side (<20%),235,1
+TP53-complex,Kewan,MDS-side (<20%),52,1
+RUNX1/BCOR,Tazi,AML-side (>=20%),168,4
+RUNX1/BCOR,Kewan,AML-side (>=20%),24,4
+RUNX1/BCOR,Tazi,MDS-side (<20%),22,3.5
+RUNX1/BCOR,Bernard,MDS-side (<20%),187,4
+RUNX1/BCOR,Kewan,MDS-side (<20%),74,4
+Oligomutated,Tazi,AML-side (>=20%),229,1
+Oligomutated,Kewan,AML-side (>=20%),44,0
+Oligomutated,Tazi,MDS-side (<20%),43,2
+Oligomutated,Bernard,MDS-side (<20%),540,1
+Oligomutated,Kewan,MDS-side (<20%),232,1

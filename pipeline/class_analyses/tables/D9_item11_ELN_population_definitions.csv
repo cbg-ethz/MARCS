@@ -1,0 +1,3 @@
+set,rule,n,Tazi,Kewan,Bernard
+"3,311 (eln2022_fig4)",eln_eligible (Tazi PD ID or source WHO 2016 AML) & not ELN2024-scored,3311,3190,121,0
+"3,217 (eln2022_s6)","3,311 & is_AML_flag",3217,3096,121,0

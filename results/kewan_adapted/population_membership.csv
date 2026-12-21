@@ -1,0 +1,1358 @@
+"ID","source_WHO2016","WHO_v3","old_AML_flag","frozen_MDS","WHO_v3_MDS","source_MDS_blasts_lt20"
+"CCF_1694","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1816","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1939","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1817","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1996","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1994","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1895","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1908","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1995","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1791","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2005","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1742","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2024","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2011","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1797","AML RUNX1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1944","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2072","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1857","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1829","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1923","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2083","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1697","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1779","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2055","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1892","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2101","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1099","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1922","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2052","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1997","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1924","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1867","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1140","AML NPM1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1905","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1900","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1676","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2042","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1789","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1095","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1724","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1849","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2038","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1105","AML NPM1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1864","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1925","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1909","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1814","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1986","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1194","AML NPM1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1790","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2022","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1928","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1959","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1723","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1798","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1128","AML RUNX1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_2002","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2068","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1733","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1954","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2087","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1741","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1916","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1755","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1843","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1209","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1982","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2039","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2036","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2081","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1800","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1918","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1847","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1142","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1688","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1811","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1945","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1745","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2020","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1810","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1889","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1957","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1875","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1255","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1815","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2019","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1732","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1881","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1950","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2015","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1743","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1973","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2062","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1891","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1776","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1840","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2075","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1807","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1871","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1953","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1837","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1869","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2060","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1773","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1846","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1763","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1223","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2037","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2096","AML NPM1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1747","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1838","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1851","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1931","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2090","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1769","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1998","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2040","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1345","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1684","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1961","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1970","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1121","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1349","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1825","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1835","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1744","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1935","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2085","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1004","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1874","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1917","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1993","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1752","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1206","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1717","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1833","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1955","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1960","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1979","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1992","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1731","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1792","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1890","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1264","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1719","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2012","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1680","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1721","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2041","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2043","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2086","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1738","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1821","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1777","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1991","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2031","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1681","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1715","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1730","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1888","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1943","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2091","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1746","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1751","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1865","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1778","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1934","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2030","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1823","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2021","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1297","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1809","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1839","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2008","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1712","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1824","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1987","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2013","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1832","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1856","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1884","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1933","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1974","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2004","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1949","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2035","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2084","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1130","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1178","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1834","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1853","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1897","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1952","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1965","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1978","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1956","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2078","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1118","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1822","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1899","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1904","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1983","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2045","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2092","AML NPM1","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_1852","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1951","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1967","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2014","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1880","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1885","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1898","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2058","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2082","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1887","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1254","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1272","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1332","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1784","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1844","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1999","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1725","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1921","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1092","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1111","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1201","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1309","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1311","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1344","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1708","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1718","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1734","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2016","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1775","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1848","AML RUNX1","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1134","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1691","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1709","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1729","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1786","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1850","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1876","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2054","MDS-EB2","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1893","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2746","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2922","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2177","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1942","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2723","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2768","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1019","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1219","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1679","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2114","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2481","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2499","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2533","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2564","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1896","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2197","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_791","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1231","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1318","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2174","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2371","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2394","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2591","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2742","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2749","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2601","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2926","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_807","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_968","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1257","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2237","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2409","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2443","MDS-EB2","AML with NPM1 mutation",TRUE,FALSE,FALSE,TRUE
+"CCF_2472","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2490","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2716","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2785","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2130","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2294","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2348","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2590","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_975","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1191","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1193","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1295","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1699","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1868","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2190","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2271","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2496","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2539","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2583","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2638","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2643","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2735","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2160","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2168","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2516","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2543","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2562","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2641","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2750","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_768","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_940","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_987","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1120","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1163","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1321","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1342","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1958","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2163","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2308","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2399","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2426","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2507","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2525","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2712","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2756","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2770","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1866","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2297","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2342","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2364","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2717","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2760","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1132","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1346","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1932","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2232","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2324","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2339","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2372","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2612","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2625","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2715","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2755","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2215","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2223","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2260","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2279","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2309","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2402","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2414","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2505","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2510","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2524","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_796","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_856","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_866","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1097","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1157","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1181","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1216","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1328","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1710","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2120","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2140","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2164","MDS-EB2","AML with NPM1 mutation",TRUE,FALSE,FALSE,TRUE
+"CCF_2257","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2354","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2393","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2403","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2486","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2498","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2511","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2584","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2599","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2611","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2613","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2777","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2276","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2355","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2487","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2854","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2858","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_56","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_754","MDS-EB2","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1115","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1196","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1265","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1331","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1341","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1347","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2199","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2404","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2430","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2452","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2469","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2520","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2757","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2763","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2769","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1985","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2196","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2219","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2304","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2431","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2485","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2526","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2535","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2575","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2580","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2773","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2813","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2912","MDS-EB2","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_919","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_931","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1091","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1117","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1131","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1276","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1277","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1288","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1339","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_1687","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2059","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2148","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2149","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2153","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2170","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2267","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2322","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2330","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2369","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_2390","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2447","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2475","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2489","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2541","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2595","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2645","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2726","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2775","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2914","MDS-EB1","MDS with increased blasts-2",FALSE,TRUE,TRUE,TRUE
+"CCF_2118","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2212","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2269","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2466","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2784","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2790","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_963","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2117","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2127","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2176","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2203","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2225","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2331","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2352","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2442","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2711","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2729","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2767","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2792","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2955","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2263","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2307","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2338","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2424","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2553","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2606","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2714","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2811","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2855","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2859","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2921","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_863","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_958","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_988","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1076","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1106","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1182","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1184","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1222","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1246","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1327","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2119","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2150","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2152","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2213","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2251","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2256","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2262","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2285","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2298","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2368","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2392","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2436","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2483","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2514","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2534","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2724","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2737","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2739","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2761","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2765","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2783","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2788","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2841","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2892","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2188","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2192","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2229","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2286","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2306","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2315","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2317","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2360","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2422","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2455","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2462","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2503","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2560","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2772","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_739","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_759","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_790","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_930","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_980","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_986","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1075","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1188","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1291","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1319","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2144","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2217","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2243","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2252","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2373","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2395","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2423","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2473","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2519","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2581","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2623","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2731","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2736","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2853","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2868","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2890","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2928","MDS-EB1","AML with NPM1 mutation",TRUE,FALSE,FALSE,TRUE
+"CCF_2156","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2209","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2210","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2231","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2236","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2242","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2318","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2363","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2416","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2596","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2597","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2646","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2754","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2762","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2875","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2919","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_751","MDS-EB1","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_789","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_805","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_813","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_857","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_862","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_956","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1017","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1096","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1104","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1177","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1232","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1335","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2135","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2193","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2218","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2261","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2337","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2362","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2382","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2463","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2546","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2547","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2728","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2733","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2740","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2743","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2758","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2791","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2918","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2943","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2189","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2201","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2216","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2305","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2347","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2377","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2401","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2666","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2745","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2759","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2764","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2810","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2929","MDS-EB1","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_129","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_747","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_771","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_774","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_775","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_917","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_923","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1077","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1176","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1210","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1234","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1241","HR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1252","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1267","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1307","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_1324","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2109","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2123","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2138","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2147","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2179","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2187","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2207","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2233","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2238","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2245","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2248","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2250","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2254","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2265","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2268","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2282","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2288","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2336","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2341","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2345","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2374","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2411","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2412","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2415","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2451","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2454","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2518","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2523","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2551","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2586","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2671","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2721","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2730","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2732","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2748","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2771","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2778","LR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2802","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2827","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2849","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2887","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2895","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2944","HR-MDS","MDS with increased blasts-1",TRUE,FALSE,TRUE,TRUE
+"CCF_2122","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2129","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2134","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2141","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2143","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2151","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2162","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2186","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2200","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2205","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2214","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2222","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2272","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2283","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2287","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2319","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2327","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2332","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2350","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2425","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2438","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2464","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2494","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2568","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2571","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2604","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2616","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2752","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2787","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2865","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2883","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2917","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2956","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_331","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_750","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_755","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_778","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_781","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_814","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_835","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_918","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1072","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1119","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1212","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1312","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1313","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1320","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1337","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_1351","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2110","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2133","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2171","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2195","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2220","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2226","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2310","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2321","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2380","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2385","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2429","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2432","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2439","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2445","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2500","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2502","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2513","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2536","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2555","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2558","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2565","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2603","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2640","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2670","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2751","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2845","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2846","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2905","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2942","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2949","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1927","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2107","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2137","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2139","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2206","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2230","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2246","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2290","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2349","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2376","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2400","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2417","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2419","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2420","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2421","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2444","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2471","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2488","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2517","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2550","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2647","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2665","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2753","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2774","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2782","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2856","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2862","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2879","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_780","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_782","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_802","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_803","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_826","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_828","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_831","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_844","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_854","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_924","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_932","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_933","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_955","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_959","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_970","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_993","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1014","HR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1083","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1125","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1143","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1153","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1168","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1179","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1190","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1239","HR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1245","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1251","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1263","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_1271","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1279","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1285","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1317","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_1333","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1348","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_1693","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_2106","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2126","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2128","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2132","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2154","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2157","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2158","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2166","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2175","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2178","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2183","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2270","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2289","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2299","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2312","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2320","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2323","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2356","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2361","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2375","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2388","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2396","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2433","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",TRUE,FALSE,TRUE,TRUE
+"CCF_2437","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2453","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2465","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2468","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2476","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2515","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2552","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2559","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2614","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2651","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2722","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2796","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2798","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2889","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2925","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2952","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2957","LR-MDS","MDS with low blasts",TRUE,FALSE,TRUE,TRUE
+"CCF_2979","LR-MDS","MDS with low blasts and SF3B1 mutation",TRUE,FALSE,TRUE,TRUE
+"CCF_2113","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2124","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2208","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2280","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2384","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2406","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2407","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2449","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2512","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2548","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2566","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2578","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2607","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2618","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2621","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2633","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2776","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2833","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2857","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2860","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2861","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2920","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2930","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2946","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2977","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2982","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_137","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_310","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_749","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_777","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_788","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_797","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_806","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_824","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_842","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_849","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_851","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_852","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_864","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_922","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_925","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_928","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_929","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_946","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_948","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_953","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_960","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_964","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_971","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_972","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_976","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_979","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_982","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_983","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_991","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1003","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1005","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1011","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1012","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1016","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1018","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1070","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1078","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1093","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1107","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1108","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1110","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1122","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1127","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1129","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1133","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1141","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1148","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1149","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1158","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1173","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1174","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1197","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1205","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1221","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1242","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1247","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1266","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1275","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1289","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1294","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1323","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2108","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2111","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2115","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2131","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2136","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2161","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2172","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2180","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2198","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2224","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2235","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2249","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2255","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2259","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2273","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2281","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2300","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2313","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2316","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2329","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2344","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2346","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2351","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2358","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2366","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2378","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2381","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2387","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2397","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2408","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2434","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2435","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2459","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2460","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2461","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2467","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2474","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2479","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2480","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2484","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2527","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2531","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2537","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2569","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2570","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2579","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2626","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2627","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2630","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2634","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2636","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2637","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2668","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2669","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2713","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2747","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2795","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2807","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2838","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2851","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2873","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2877","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2882","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2935","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2941","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2950","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2972","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2976","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2105","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2125","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2194","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2202","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2221","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2291","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2301","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2326","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2353","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2367","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2386","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2398","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2405","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2448","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2521","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2572","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2576","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2587","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2600","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2605","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2610","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2644","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2718","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2744","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2779","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2781","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2804","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2812","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2819","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2835","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2844","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2847","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2852","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2870","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2880","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2888","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2932","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2951","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2980","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2984","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_175","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_192","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_743","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_765","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_767","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_770","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_784","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_787","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_792","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_810","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_836","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_837","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_838","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_841","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_850","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_855","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_860","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_861","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_902","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_916","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_935","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_937","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_945","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_947","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_949","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_950","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_954","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_957","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_962","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_977","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_998","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_999","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1000","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1001","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1010","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1079","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1098","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1100","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1101","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1103","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1109","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1114","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1124","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1126","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1138","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1139","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1147","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1150","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1152","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1155","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1156","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1159","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1160","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1162","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1164","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1165","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1170","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1171","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1180","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1187","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1189","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1198","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1199","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1200","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1202","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1204","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1207","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1211","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1215","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1218","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1220","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1224","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1225","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1228","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1230","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1235","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1238","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1240","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1243","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1248","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1250","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1253","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1258","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1259","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1262","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1269","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1278","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1280","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1282","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1283","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1284","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1290","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1292","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1293","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1298","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1299","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1305","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1306","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1308","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1314","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1315","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1322","LR-MDS","MDS with biallelic TP53 inactivation, presumptive (complex-karyotype surrogate)",FALSE,TRUE,TRUE,TRUE
+"CCF_1330","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1334","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1336","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1352","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2116","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2155","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2184","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2191","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2204","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2240","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2244","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2311","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2314","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2325","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2340","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2359","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2365","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2379","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2391","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2446","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2470","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2477","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2482","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2497","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2504","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2528","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2542","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2549","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2585","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2593","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2598","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2602","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2617","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2619","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2629","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2631","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2635","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2639","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2642","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2649","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2667","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2727","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2734","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2806","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2809","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2817","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2820","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2825","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2830","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2831","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2832","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2836","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2842","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2902","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2907","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2909","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2915","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2923","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2927","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2971","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2974","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2978","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2983","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2985","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2112","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2142","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2146","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2165","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2167","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2169","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2181","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2182","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2227","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2239","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2241","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2253","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2266","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2277","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2284","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2293","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2328","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2343","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2370","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2508","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2567","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2594","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2622","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2648","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2738","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2797","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2808","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2815","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2843","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2866","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2891","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2894","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2934","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2948","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_65","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_182","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_776","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_779","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_809","HR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_832","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_915","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_934","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_952","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_984","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_985","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_992","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_994","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1002","HR-MDS","MDS with low blasts and isolated 5q deletion",FALSE,TRUE,TRUE,TRUE
+"CCF_1006","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1007","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1015","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1090","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1094","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1102","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1112","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1113","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1116","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1123","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1136","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1144","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1151","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1154","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1166","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1169","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1185","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1186","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1208","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1213","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1214","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1217","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1227","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1229","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1233","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1236","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1249","LR-MDS","AML with NPM1 mutation",TRUE,FALSE,FALSE,TRUE
+"CCF_1256","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1260","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1261","LR-MDS","AML with NPM1 mutation",TRUE,FALSE,FALSE,TRUE
+"CCF_1270","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1273","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1274","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1281","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1287","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1296","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1300","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_1301","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1302","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1303","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1325","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1326","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1329","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1340","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1350","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_1756","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1760","AML MRC","Not assessable",TRUE,FALSE,FALSE,FALSE
+"CCF_1808","AML MRC","AML with NPM1 mutation",TRUE,FALSE,FALSE,FALSE
+"CCF_2121","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2159","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2173","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2211","HR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2234","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2258","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2264","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2275","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2292","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2295","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2296","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2303","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2413","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2450","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2456","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2458","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2492","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2509","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2529","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2540","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2544","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2557","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2563","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2573","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2588","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2589","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2592","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2615","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2620","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2624","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2628","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2652","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2719","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2725","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2741","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2780","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2793","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2800","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2814","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2816","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2818","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2821","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2824","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2834","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2848","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2863","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2899","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2903","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2913","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2936","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2939","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2947","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2973","LR-MDS","MDS with low blasts",FALSE,TRUE,TRUE,TRUE
+"CCF_2975","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE
+"CCF_2981","LR-MDS","MDS with low blasts and SF3B1 mutation",FALSE,TRUE,TRUE,TRUE

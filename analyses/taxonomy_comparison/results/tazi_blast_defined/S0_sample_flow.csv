@@ -1,0 +1,10 @@
+"step","n"
+"Tazi, ELN2022-scored",3096
+"excluded: AML-NPM1",1019
+"excluded: AML-RUNX1::RUNX1T1",159
+"excluded: AML-CBFB::MYH11",171
+"excluded: AML-KMT2A",117
+"excluded: AML-MECOM",42
+"excluded: AML-DEK::NUP214",32
+"retained (blast-defined AML)",1556
+"of which AML-MR",844

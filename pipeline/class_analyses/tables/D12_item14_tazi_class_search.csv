@@ -1,0 +1,7 @@
+file,n_columns,matching_columns
+MARCS_master_patient_table_7180.csv,302,ClusterNum; MARCS_class; TreatmentGroup; in_Tazi_NCRIUK_AML
+Tazi_NCRIUK_AML.csv,10,
+binarized_corrected_data.csv,72,
+undivided_binary_only_matrix_8k_filtered_DiagCorrected.csv,58,
+raw_values.csv,59,
+patients_3scores.csv,70,

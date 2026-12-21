@@ -1,0 +1,6 @@
+variable,results_text,table1,recomputed_median,recomputed_q1,recomputed_q3,n,verdict
+Age (y),66,64,64,52,74,7180,Table 1 correct; text wrong
+BM blasts (%),14,20,20,3,70,7180,Table 1 correct; text wrong
+Hb (g/dL),9.4,9.5,9.5,8.1999969,11,7180,Table 1 correct; text wrong
+Platelets (x10^9/L),84,83,83,40,160,7180,Table 1 correct; text wrong
+WBC (x10^9/L),5.4,6,6,3,20.125,7180,Table 1 correct; text wrong

@@ -1,0 +1,9 @@
+00_setup.R: master n=7180; TG 3460/732/1515/1473; ELN2022 S6 n=3217, Fig4/Table1 n=3311; IPSS-M 2201/2902 ok; pooled n=7140
+B0_labels_B.R: ICC_27 and WHO_27 reproduce the 27 Oct S5/S4 crosstabs exactly (all cells).
+C0v3_setup_labels.R [labels v3]: WHO22 not assessable 366; ICC22 not assessable 573; LFS events 1173; AML transformations 360
+00_style.R: SETUP = <MARCS_ROOT>/pipeline/class_analyses/C0v3_setup_labels.R; REF_TABLES = <MARCS_ROOT>/pipeline/class_analyses/tables
+class display names from <MARCS_ROOT>/pipeline/class_analyses/tables/class_names_v3.csv
+saved main/Figure4 (16.0 x 19.5 cm, 600 dpi)
+numbers: <MARCS_ROOT>/figures/main/Figure4_numbers.csv (268 rows)
+saved supplementary/FigureS12 (16.0 x 25.4 cm, 600 dpi)
+numbers: <MARCS_ROOT>/figures/supplementary/FigureS12_numbers.csv (525 rows)

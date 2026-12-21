@@ -1,0 +1,368 @@
+classification,category,ClusterPlot,n
+WHO_2016,AML CEBPAbi,RUNX1/BCOR high-blast,1
+WHO_2016,AML CEBPAbi,spliceosome–chromatin myelodysplasia-related,1
+WHO_2016,AML CEBPAbi,rearrangement-defined AML,102
+WHO_2016,AML MRC,TP53-complex,253
+WHO_2016,AML MRC,RUNX1/BCOR high-blast,4
+WHO_2016,AML MRC,spliceosome–chromatin myelodysplasia-related,110
+WHO_2016,AML MRC,U2AF1/ASXL1 dysplastic,3
+WHO_2016,AML MRC,NPM1-mutant AML,1
+WHO_2016,AML MRC,oligomutated MDS/AML,28
+WHO_2016,AML MRC,rearrangement-defined AML,26
+WHO_2016,AML MRC,SF3B1-dominant low-blast MDS,1
+WHO_2016,AML NOS,TP53-complex,42
+WHO_2016,AML NOS,RUNX1/BCOR high-blast,105
+WHO_2016,AML NOS,spliceosome–chromatin myelodysplasia-related,389
+WHO_2016,AML NOS,U2AF1/ASXL1 dysplastic,16
+WHO_2016,AML NOS,NPM1-mutant AML,94
+WHO_2016,AML NOS,oligomutated MDS/AML,240
+WHO_2016,AML NOS,rearrangement-defined AML,276
+WHO_2016,AML NOS,low-blast myelodysplastic/CMML-like,12
+WHO_2016,AML NOS,SF3B1-dominant low-blast MDS,12
+WHO_2016,AML NPM1,TP53-complex,1
+WHO_2016,AML NPM1,RUNX1/BCOR high-blast,5
+WHO_2016,AML NPM1,spliceosome–chromatin myelodysplasia-related,13
+WHO_2016,AML NPM1,NPM1-mutant AML,1022
+WHO_2016,AML RUNX1,TP53-complex,25
+WHO_2016,AML RUNX1,RUNX1/BCOR high-blast,88
+WHO_2016,AML RUNX1,spliceosome–chromatin myelodysplasia-related,309
+WHO_2016,AML RUNX1,U2AF1/ASXL1 dysplastic,4
+WHO_2016,AML RUNX1,NPM1-mutant AML,10
+WHO_2016,AML RUNX1,oligomutated MDS/AML,12
+WHO_2016,AML RUNX1,rearrangement-defined AML,3
+WHO_2016,AML inv(16),oligomutated MDS/AML,5
+WHO_2016,AML inv(16),rearrangement-defined AML,169
+WHO_2016,AML inv(3),TP53-complex,3
+WHO_2016,AML inv(3),RUNX1/BCOR high-blast,2
+WHO_2016,AML inv(3),spliceosome–chromatin myelodysplasia-related,35
+WHO_2016,AML inv(3),NPM1-mutant AML,1
+WHO_2016,AML t(6;9),spliceosome–chromatin myelodysplasia-related,3
+WHO_2016,AML t(6;9),NPM1-mutant AML,1
+WHO_2016,AML t(6;9),rearrangement-defined AML,25
+WHO_2016,AML t(8;21),TP53-complex,1
+WHO_2016,AML t(8;21),RUNX1/BCOR high-blast,1
+WHO_2016,AML t(8;21),NPM1-mutant AML,2
+WHO_2016,AML t(8;21),rearrangement-defined AML,156
+WHO_2016,AML t(8;21),low-blast myelodysplastic/CMML-like,3
+WHO_2016,AML t(9;11),TP53-complex,1
+WHO_2016,AML t(9;11),NPM1-mutant AML,2
+WHO_2016,AML t(9;11),rearrangement-defined AML,45
+WHO_2016,CMML,TP53-complex,8
+WHO_2016,CMML,RUNX1/BCOR high-blast,19
+WHO_2016,CMML,spliceosome–chromatin myelodysplasia-related,9
+WHO_2016,CMML,U2AF1/ASXL1 dysplastic,27
+WHO_2016,CMML,NPM1-mutant AML,3
+WHO_2016,CMML,oligomutated MDS/AML,15
+WHO_2016,CMML,low-blast myelodysplastic/CMML-like,94
+WHO_2016,CMML,SF3B1-dominant low-blast MDS,53
+WHO_2016,HR-MDS,TP53-complex,4
+WHO_2016,HR-MDS,RUNX1/BCOR high-blast,6
+WHO_2016,HR-MDS,U2AF1/ASXL1 dysplastic,6
+WHO_2016,HR-MDS,oligomutated MDS/AML,19
+WHO_2016,HR-MDS,low-blast myelodysplastic/CMML-like,12
+WHO_2016,HR-MDS,SF3B1-dominant low-blast MDS,20
+WHO_2016,LR-MDS,TP53-complex,24
+WHO_2016,LR-MDS,RUNX1/BCOR high-blast,12
+WHO_2016,LR-MDS,spliceosome–chromatin myelodysplasia-related,1
+WHO_2016,LR-MDS,U2AF1/ASXL1 dysplastic,47
+WHO_2016,LR-MDS,oligomutated MDS/AML,126
+WHO_2016,LR-MDS,low-blast myelodysplastic/CMML-like,80
+WHO_2016,LR-MDS,SF3B1-dominant low-blast MDS,391
+WHO_2016,MDS-EB1,TP53-complex,74
+WHO_2016,MDS-EB1,RUNX1/BCOR high-blast,66
+WHO_2016,MDS-EB1,spliceosome–chromatin myelodysplasia-related,5
+WHO_2016,MDS-EB1,U2AF1/ASXL1 dysplastic,85
+WHO_2016,MDS-EB1,NPM1-mutant AML,1
+WHO_2016,MDS-EB1,oligomutated MDS/AML,151
+WHO_2016,MDS-EB1,rearrangement-defined AML,1
+WHO_2016,MDS-EB1,low-blast myelodysplastic/CMML-like,106
+WHO_2016,MDS-EB1,SF3B1-dominant low-blast MDS,103
+WHO_2016,MDS-EB2,TP53-complex,101
+WHO_2016,MDS-EB2,RUNX1/BCOR high-blast,110
+WHO_2016,MDS-EB2,spliceosome–chromatin myelodysplasia-related,37
+WHO_2016,MDS-EB2,U2AF1/ASXL1 dysplastic,67
+WHO_2016,MDS-EB2,NPM1-mutant AML,8
+WHO_2016,MDS-EB2,oligomutated MDS/AML,230
+WHO_2016,MDS-EB2,rearrangement-defined AML,67
+WHO_2016,MDS-EB2,low-blast myelodysplastic/CMML-like,60
+WHO_2016,MDS-EB2,SF3B1-dominant low-blast MDS,4
+WHO_2016,MDS-MLD,TP53-complex,43
+WHO_2016,MDS-MLD,RUNX1/BCOR high-blast,33
+WHO_2016,MDS-MLD,spliceosome–chromatin myelodysplasia-related,1
+WHO_2016,MDS-MLD,U2AF1/ASXL1 dysplastic,58
+WHO_2016,MDS-MLD,oligomutated MDS/AML,168
+WHO_2016,MDS-MLD,low-blast myelodysplastic/CMML-like,103
+WHO_2016,MDS-MLD,SF3B1-dominant low-blast MDS,124
+WHO_2016,MDS-RS-MLD,TP53-complex,16
+WHO_2016,MDS-RS-MLD,RUNX1/BCOR high-blast,2
+WHO_2016,MDS-RS-MLD,U2AF1/ASXL1 dysplastic,11
+WHO_2016,MDS-RS-MLD,oligomutated MDS/AML,8
+WHO_2016,MDS-RS-MLD,low-blast myelodysplastic/CMML-like,13
+WHO_2016,MDS-RS-MLD,SF3B1-dominant low-blast MDS,135
+WHO_2016,MDS-RS-SLD,TP53-complex,2
+WHO_2016,MDS-RS-SLD,RUNX1/BCOR high-blast,1
+WHO_2016,MDS-RS-SLD,U2AF1/ASXL1 dysplastic,5
+WHO_2016,MDS-RS-SLD,oligomutated MDS/AML,10
+WHO_2016,MDS-RS-SLD,low-blast myelodysplastic/CMML-like,4
+WHO_2016,MDS-RS-SLD,SF3B1-dominant low-blast MDS,195
+WHO_2016,MDS-RS-SLD/MLD,TP53-complex,1
+WHO_2016,MDS-RS-SLD/MLD,RUNX1/BCOR high-blast,1
+WHO_2016,MDS-RS-SLD/MLD,oligomutated MDS/AML,1
+WHO_2016,MDS-SLD,TP53-complex,3
+WHO_2016,MDS-SLD,RUNX1/BCOR high-blast,5
+WHO_2016,MDS-SLD,U2AF1/ASXL1 dysplastic,14
+WHO_2016,MDS-SLD,oligomutated MDS/AML,34
+WHO_2016,MDS-SLD,low-blast myelodysplastic/CMML-like,22
+WHO_2016,MDS-SLD,SF3B1-dominant low-blast MDS,69
+WHO_2016,MDS-SLD/MLD,TP53-complex,2
+WHO_2016,MDS-SLD/MLD,RUNX1/BCOR high-blast,3
+WHO_2016,MDS-SLD/MLD,U2AF1/ASXL1 dysplastic,3
+WHO_2016,MDS-SLD/MLD,oligomutated MDS/AML,14
+WHO_2016,MDS-SLD/MLD,low-blast myelodysplastic/CMML-like,4
+WHO_2016,MDS-SLD/MLD,SF3B1-dominant low-blast MDS,14
+WHO_2016,MDS-U,TP53-complex,6
+WHO_2016,MDS-U,RUNX1/BCOR high-blast,7
+WHO_2016,MDS-U,U2AF1/ASXL1 dysplastic,9
+WHO_2016,MDS-U,oligomutated MDS/AML,18
+WHO_2016,MDS-U,low-blast myelodysplastic/CMML-like,5
+WHO_2016,MDS-U,SF3B1-dominant low-blast MDS,16
+WHO_2016,MDS/MPN-RS-T,U2AF1/ASXL1 dysplastic,1
+WHO_2016,MDS/MPN-RS-T,oligomutated MDS/AML,1
+WHO_2016,MDS/MPN-RS-T,SF3B1-dominant low-blast MDS,32
+WHO_2016,MDS/MPN-U,TP53-complex,2
+WHO_2016,MDS/MPN-U,RUNX1/BCOR high-blast,2
+WHO_2016,MDS/MPN-U,U2AF1/ASXL1 dysplastic,7
+WHO_2016,MDS/MPN-U,oligomutated MDS/AML,8
+WHO_2016,MDS/MPN-U,low-blast myelodysplastic/CMML-like,2
+WHO_2016,MDS/MPN-U,SF3B1-dominant low-blast MDS,22
+WHO_2016,aCML,TP53-complex,1
+WHO_2016,aCML,RUNX1/BCOR high-blast,2
+WHO_2016,aCML,SF3B1-dominant low-blast MDS,1
+WHO_2016,other,SF3B1-dominant low-blast MDS,1
+WHO_2022,AML CEBPAbi,RUNX1/BCOR high-blast,3
+WHO_2022,AML CEBPAbi,spliceosome–chromatin myelodysplasia-related,2
+WHO_2022,AML CEBPAbi,rearrangement-defined AML,103
+WHO_2022,AML MRC,TP53-complex,287
+WHO_2022,AML MRC,RUNX1/BCOR high-blast,189
+WHO_2022,AML MRC,spliceosome–chromatin myelodysplasia-related,554
+WHO_2022,AML MRC,U2AF1/ASXL1 dysplastic,48
+WHO_2022,AML MRC,NPM1-mutant AML,2
+WHO_2022,AML MRC,oligomutated MDS/AML,146
+WHO_2022,AML MRC,rearrangement-defined AML,57
+WHO_2022,AML MRC,low-blast myelodysplastic/CMML-like,82
+WHO_2022,AML MRC,SF3B1-dominant low-blast MDS,85
+WHO_2022,AML NOS,TP53-complex,12
+WHO_2022,AML NOS,RUNX1/BCOR high-blast,14
+WHO_2022,AML NOS,spliceosome–chromatin myelodysplasia-related,250
+WHO_2022,AML NOS,U2AF1/ASXL1 dysplastic,1
+WHO_2022,AML NOS,NPM1-mutant AML,44
+WHO_2022,AML NOS,oligomutated MDS/AML,207
+WHO_2022,AML NOS,rearrangement-defined AML,233
+WHO_2022,AML NOS,low-blast myelodysplastic/CMML-like,24
+WHO_2022,AML NOS,SF3B1-dominant low-blast MDS,60
+WHO_2022,AML NPM1,TP53-complex,2
+WHO_2022,AML NPM1,RUNX1/BCOR high-blast,8
+WHO_2022,AML NPM1,spliceosome–chromatin myelodysplasia-related,18
+WHO_2022,AML NPM1,U2AF1/ASXL1 dysplastic,1
+WHO_2022,AML NPM1,NPM1-mutant AML,1092
+WHO_2022,AML NPM1,oligomutated MDS/AML,19
+WHO_2022,AML inv(16),oligomutated MDS/AML,5
+WHO_2022,AML inv(16),rearrangement-defined AML,169
+WHO_2022,AML inv(3),TP53-complex,3
+WHO_2022,AML inv(3),RUNX1/BCOR high-blast,3
+WHO_2022,AML inv(3),spliceosome–chromatin myelodysplasia-related,39
+WHO_2022,AML inv(3),NPM1-mutant AML,1
+WHO_2022,AML inv(3),SF3B1-dominant low-blast MDS,2
+WHO_2022,AML t(6;9),spliceosome–chromatin myelodysplasia-related,3
+WHO_2022,AML t(6;9),NPM1-mutant AML,1
+WHO_2022,AML t(6;9),oligomutated MDS/AML,1
+WHO_2022,AML t(6;9),rearrangement-defined AML,28
+WHO_2022,AML t(8;21),TP53-complex,1
+WHO_2022,AML t(8;21),RUNX1/BCOR high-blast,1
+WHO_2022,AML t(8;21),NPM1-mutant AML,2
+WHO_2022,AML t(8;21),rearrangement-defined AML,156
+WHO_2022,AML t(8;21),low-blast myelodysplastic/CMML-like,3
+WHO_2022,AML t(v;11),TP53-complex,21
+WHO_2022,AML t(v;11),RUNX1/BCOR high-blast,5
+WHO_2022,AML t(v;11),spliceosome–chromatin myelodysplasia-related,4
+WHO_2022,AML t(v;11),NPM1-mutant AML,3
+WHO_2022,AML t(v;11),oligomutated MDS/AML,2
+WHO_2022,AML t(v;11),rearrangement-defined AML,120
+WHO_2022,CMML,TP53-complex,7
+WHO_2022,CMML,RUNX1/BCOR high-blast,19
+WHO_2022,CMML,spliceosome–chromatin myelodysplasia-related,9
+WHO_2022,CMML,U2AF1/ASXL1 dysplastic,26
+WHO_2022,CMML,oligomutated MDS/AML,15
+WHO_2022,CMML,low-blast myelodysplastic/CMML-like,94
+WHO_2022,CMML,SF3B1-dominant low-blast MDS,53
+WHO_2022,MDS-5q,TP53-complex,44
+WHO_2022,MDS-5q,RUNX1/BCOR high-blast,1
+WHO_2022,MDS-5q,oligomutated MDS/AML,13
+WHO_2022,MDS-5q,SF3B1-dominant low-blast MDS,4
+WHO_2022,MDS-IB1,TP53-complex,69
+WHO_2022,MDS-IB1,RUNX1/BCOR high-blast,50
+WHO_2022,MDS-IB1,spliceosome–chromatin myelodysplasia-related,3
+WHO_2022,MDS-IB1,U2AF1/ASXL1 dysplastic,51
+WHO_2022,MDS-IB1,oligomutated MDS/AML,108
+WHO_2022,MDS-IB1,low-blast myelodysplastic/CMML-like,45
+WHO_2022,MDS-IB1,SF3B1-dominant low-blast MDS,37
+WHO_2022,MDS-IB2,TP53-complex,117
+WHO_2022,MDS-IB2,RUNX1/BCOR high-blast,112
+WHO_2022,MDS-IB2,spliceosome–chromatin myelodysplasia-related,26
+WHO_2022,MDS-IB2,U2AF1/ASXL1 dysplastic,72
+WHO_2022,MDS-IB2,oligomutated MDS/AML,189
+WHO_2022,MDS-IB2,rearrangement-defined AML,4
+WHO_2022,MDS-IB2,low-blast myelodysplastic/CMML-like,69
+WHO_2022,MDS-LB,TP53-complex,47
+WHO_2022,MDS-LB,RUNX1/BCOR high-blast,64
+WHO_2022,MDS-LB,spliceosome–chromatin myelodysplasia-related,2
+WHO_2022,MDS-LB,U2AF1/ASXL1 dysplastic,135
+WHO_2022,MDS-LB,oligomutated MDS/AML,327
+WHO_2022,MDS-LB,low-blast myelodysplastic/CMML-like,197
+WHO_2022,MDS-LB,SF3B1-dominant low-blast MDS,361
+WHO_2022,MDS-SF3B1,RUNX1/BCOR high-blast,2
+WHO_2022,MDS-SF3B1,spliceosome–chromatin myelodysplasia-related,3
+WHO_2022,MDS-SF3B1,U2AF1/ASXL1 dysplastic,21
+WHO_2022,MDS-SF3B1,oligomutated MDS/AML,47
+WHO_2022,MDS-SF3B1,low-blast myelodysplastic/CMML-like,4
+WHO_2022,MDS-SF3B1,SF3B1-dominant low-blast MDS,536
+WHO_2022,MDS/MPN-RS-T,U2AF1/ASXL1 dysplastic,1
+WHO_2022,MDS/MPN-RS-T,oligomutated MDS/AML,1
+WHO_2022,MDS/MPN-RS-T,SF3B1-dominant low-blast MDS,32
+WHO_2022,MDS/MPN-U,TP53-complex,2
+WHO_2022,MDS/MPN-U,RUNX1/BCOR high-blast,2
+WHO_2022,MDS/MPN-U,U2AF1/ASXL1 dysplastic,7
+WHO_2022,MDS/MPN-U,oligomutated MDS/AML,8
+WHO_2022,MDS/MPN-U,low-blast myelodysplastic/CMML-like,2
+WHO_2022,MDS/MPN-U,SF3B1-dominant low-blast MDS,22
+WHO_2022,aCML,TP53-complex,1
+WHO_2022,aCML,RUNX1/BCOR high-blast,2
+WHO_2022,aCML,SF3B1-dominant low-blast MDS,1
+ICC,AML CEBPAbi,RUNX1/BCOR high-blast,4
+ICC,AML CEBPAbi,spliceosome–chromatin myelodysplasia-related,2
+ICC,AML CEBPAbi,rearrangement-defined AML,105
+ICC,AML MR-Cyto,TP53-complex,75
+ICC,AML MR-Cyto,RUNX1/BCOR high-blast,1
+ICC,AML MR-Cyto,spliceosome–chromatin myelodysplasia-related,94
+ICC,AML MR-Cyto,oligomutated MDS/AML,48
+ICC,AML MR-Cyto,rearrangement-defined AML,55
+ICC,AML MR-Cyto,low-blast myelodysplastic/CMML-like,7
+ICC,AML MR-Cyto,SF3B1-dominant low-blast MDS,7
+ICC,AML MR-Gen,TP53-complex,30
+ICC,AML MR-Gen,RUNX1/BCOR high-blast,200
+ICC,AML MR-Gen,spliceosome–chromatin myelodysplasia-related,551
+ICC,AML MR-Gen,U2AF1/ASXL1 dysplastic,46
+ICC,AML MR-Gen,NPM1-mutant AML,2
+ICC,AML MR-Gen,oligomutated MDS/AML,104
+ICC,AML MR-Gen,rearrangement-defined AML,23
+ICC,AML MR-Gen,low-blast myelodysplastic/CMML-like,75
+ICC,AML MR-Gen,SF3B1-dominant low-blast MDS,77
+ICC,AML NOS,spliceosome–chromatin myelodysplasia-related,139
+ICC,AML NOS,NPM1-mutant AML,44
+ICC,AML NOS,oligomutated MDS/AML,187
+ICC,AML NOS,rearrangement-defined AML,276
+ICC,AML NOS,low-blast myelodysplastic/CMML-like,24
+ICC,AML NOS,SF3B1-dominant low-blast MDS,59
+ICC,AML NPM1,TP53-complex,1
+ICC,AML NPM1,RUNX1/BCOR high-blast,7
+ICC,AML NPM1,spliceosome–chromatin myelodysplasia-related,18
+ICC,AML NPM1,NPM1-mutant AML,1079
+ICC,AML NPM1,oligomutated MDS/AML,9
+ICC,AML TP53,TP53-complex,205
+ICC,AML TP53,RUNX1/BCOR high-blast,3
+ICC,AML TP53,spliceosome–chromatin myelodysplasia-related,16
+ICC,AML TP53,U2AF1/ASXL1 dysplastic,3
+ICC,AML TP53,oligomutated MDS/AML,14
+ICC,AML TP53,rearrangement-defined AML,5
+ICC,AML TP53,SF3B1-dominant low-blast MDS,2
+ICC,AML inv(16),oligomutated MDS/AML,4
+ICC,AML inv(16),rearrangement-defined AML,166
+ICC,AML inv(3),TP53-complex,3
+ICC,AML inv(3),RUNX1/BCOR high-blast,2
+ICC,AML inv(3),spliceosome–chromatin myelodysplasia-related,37
+ICC,AML inv(3),NPM1-mutant AML,1
+ICC,AML t(6;9),spliceosome–chromatin myelodysplasia-related,3
+ICC,AML t(6;9),NPM1-mutant AML,1
+ICC,AML t(6;9),rearrangement-defined AML,28
+ICC,AML t(8;21),TP53-complex,1
+ICC,AML t(8;21),NPM1-mutant AML,2
+ICC,AML t(8;21),rearrangement-defined AML,155
+ICC,AML t(8;21),low-blast myelodysplastic/CMML-like,3
+ICC,AML t(9;11),TP53-complex,1
+ICC,AML t(9;11),NPM1-mutant AML,2
+ICC,AML t(9;11),rearrangement-defined AML,46
+ICC,AML t(9;22),TP53-complex,1
+ICC,AML t(9;22),spliceosome–chromatin myelodysplasia-related,8
+ICC,CMML,TP53-complex,8
+ICC,CMML,RUNX1/BCOR high-blast,19
+ICC,CMML,spliceosome–chromatin myelodysplasia-related,9
+ICC,CMML,U2AF1/ASXL1 dysplastic,27
+ICC,CMML,NPM1-mutant AML,3
+ICC,CMML,oligomutated MDS/AML,15
+ICC,CMML,low-blast myelodysplastic/CMML-like,94
+ICC,CMML,SF3B1-dominant low-blast MDS,53
+ICC,MDS-5q,TP53-complex,93
+ICC,MDS-5q,RUNX1/BCOR high-blast,1
+ICC,MDS-5q,U2AF1/ASXL1 dysplastic,2
+ICC,MDS-5q,oligomutated MDS/AML,28
+ICC,MDS-5q,SF3B1-dominant low-blast MDS,12
+ICC,MDS-EB,TP53-complex,7
+ICC,MDS-EB,RUNX1/BCOR high-blast,53
+ICC,MDS-EB,spliceosome–chromatin myelodysplasia-related,4
+ICC,MDS-EB,U2AF1/ASXL1 dysplastic,50
+ICC,MDS-EB,NPM1-mutant AML,2
+ICC,MDS-EB,oligomutated MDS/AML,97
+ICC,MDS-EB,rearrangement-defined AML,3
+ICC,MDS-EB,low-blast myelodysplastic/CMML-like,45
+ICC,MDS-EB,SF3B1-dominant low-blast MDS,35
+ICC,MDS-LB,TP53-complex,21
+ICC,MDS-LB,RUNX1/BCOR high-blast,66
+ICC,MDS-LB,spliceosome–chromatin myelodysplasia-related,3
+ICC,MDS-LB,U2AF1/ASXL1 dysplastic,139
+ICC,MDS-LB,NPM1-mutant AML,6
+ICC,MDS-LB,oligomutated MDS/AML,336
+ICC,MDS-LB,rearrangement-defined AML,1
+ICC,MDS-LB,low-blast myelodysplastic/CMML-like,197
+ICC,MDS-LB,SF3B1-dominant low-blast MDS,427
+ICC,MDS-SF3B1,U2AF1/ASXL1 dysplastic,10
+ICC,MDS-SF3B1,oligomutated MDS/AML,15
+ICC,MDS-SF3B1,low-blast myelodysplastic/CMML-like,2
+ICC,MDS-SF3B1,SF3B1-dominant low-blast MDS,463
+ICC,MDS-TP53,TP53-complex,42
+ICC,MDS/AML MR-Cyto,TP53-complex,22
+ICC,MDS/AML MR-Cyto,RUNX1/BCOR high-blast,16
+ICC,MDS/AML MR-Cyto,spliceosome–chromatin myelodysplasia-related,9
+ICC,MDS/AML MR-Cyto,U2AF1/ASXL1 dysplastic,25
+ICC,MDS/AML MR-Cyto,oligomutated MDS/AML,47
+ICC,MDS/AML MR-Cyto,rearrangement-defined AML,2
+ICC,MDS/AML MR-Cyto,low-blast myelodysplastic/CMML-like,5
+ICC,MDS/AML MR-Cyto,SF3B1-dominant low-blast MDS,1
+ICC,MDS/AML MR-Gen,RUNX1/BCOR high-blast,97
+ICC,MDS/AML MR-Gen,spliceosome–chromatin myelodysplasia-related,17
+ICC,MDS/AML MR-Gen,U2AF1/ASXL1 dysplastic,53
+ICC,MDS/AML MR-Gen,oligomutated MDS/AML,80
+ICC,MDS/AML MR-Gen,low-blast myelodysplastic/CMML-like,50
+ICC,MDS/AML MR-Gen,SF3B1-dominant low-blast MDS,2
+ICC,MDS/AML NOS,RUNX1/BCOR high-blast,1
+ICC,MDS/AML NOS,spliceosome–chromatin myelodysplasia-related,2
+ICC,MDS/AML NOS,NPM1-mutant AML,3
+ICC,MDS/AML NOS,oligomutated MDS/AML,76
+ICC,MDS/AML NOS,rearrangement-defined AML,5
+ICC,MDS/AML NOS,low-blast myelodysplastic/CMML-like,15
+ICC,MDS/AML TP53,TP53-complex,100
+ICC,MDS/AML TP53,RUNX1/BCOR high-blast,1
+ICC,MDS/AML TP53,spliceosome–chromatin myelodysplasia-related,1
+ICC,MDS/AML TP53,oligomutated MDS/AML,19
+ICC,MDS/AML TP53,low-blast myelodysplastic/CMML-like,1
+ICC,MDS/MPN-RS-T,U2AF1/ASXL1 dysplastic,1
+ICC,MDS/MPN-RS-T,oligomutated MDS/AML,1
+ICC,MDS/MPN-RS-T,SF3B1-dominant low-blast MDS,32
+ICC,MDS/MPN-U,TP53-complex,2
+ICC,MDS/MPN-U,RUNX1/BCOR high-blast,2
+ICC,MDS/MPN-U,U2AF1/ASXL1 dysplastic,7
+ICC,MDS/MPN-U,oligomutated MDS/AML,8
+ICC,MDS/MPN-U,low-blast myelodysplastic/CMML-like,2
+ICC,MDS/MPN-U,SF3B1-dominant low-blast MDS,22
+ICC,aCML,TP53-complex,1
+ICC,aCML,RUNX1/BCOR high-blast,2
+ICC,aCML,SF3B1-dominant low-blast MDS,1

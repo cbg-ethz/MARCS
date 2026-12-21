@@ -1,0 +1,25 @@
+"E22","MARCS","E27","n"
+"Favorable","TP53-complex","Favorable",1
+"Favorable","SRSF2-dominant","Favorable",7
+"Favorable","secondary-type AML","Favorable",7
+"Favorable","NPM1-mutant AML","Favorable",401
+"Adverse","NPM1-mutant AML","Favorable",2
+"Favorable","oligomutated","Favorable",6
+"Favorable","fusion-enriched AML","Favorable",320
+"Favorable","TET2-dominant","Favorable",3
+"Intermediate","secondary-type AML","Intermediate",173
+"Adverse","secondary-type AML","Intermediate",5
+"Intermediate","NPM1-mutant AML","Intermediate",561
+"Adverse","NPM1-mutant AML","Intermediate",72
+"Intermediate","oligomutated","Intermediate",134
+"Intermediate","fusion-enriched AML","Intermediate",309
+"Intermediate","TET2-dominant","Intermediate",1
+"Intermediate","SF3B1-dominant","Intermediate",1
+"Adverse","TP53-complex","Adverse",236
+"Adverse","SRSF2-dominant","Adverse",127
+"Adverse","secondary-type AML","Adverse",493
+"Adverse","ASXL1-dysplastic","Adverse",10
+"Adverse","NPM1-mutant AML","Adverse",6
+"Adverse","oligomutated","Adverse",75
+"Adverse","fusion-enriched AML","Adverse",143
+"Adverse","TET2-dominant","Adverse",3

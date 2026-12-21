@@ -1,0 +1,97 @@
+## R1. Composition of the composite RAS-pathway variable, SRSF2-mutated members of the class
+  NRAS     12.8%  (n=58)
+  KRAS      6.8%  (n=31)
+  PTPN11    2.6%  (n=12)
+  CBL       5.7%  (n=26)
+  NF1       4.2%  (n=19)
+  RAS pathway (union of the five) 26.0% (n=118) of 453
+
+## R2. Overall survival of SRSF2-mutated CMML, by class
+              grp     n events
+           <char> <int>  <int>
+1:  TET2-dominant    52     19
+2: SRSF2-dominant    18     12
+3:          other     7      5
+Call: survfit(formula = Surv(t, e) ~ grp, data = cm)
+
+                    n events median 0.95LCL 0.95UCL
+grp=SRSF2-dominant 18     12   26.3   18.44      NA
+grp=TET2-dominant  52     19   50.0   35.80      NA
+grp=other           7      5   23.6    5.69      NA
+
+  log-rank P = 0.0108 
+  unadjusted HR (SRSF2-dominant vs TET2-dominant) 2.50 (1.21-5.19), P=0.014, events 31/70
+  age/sex-adjusted HR 3.06 (1.35-6.91), P=0.007
+
+## R3. IDH2 and TET2: co-occurrence
+ SRSF2-mutated members of the class n=453
+   
+      0   1
+  0 165 114
+  1 162  12
+   OR 0.108 (0.052-0.205), Fisher P = 8.53e-17
+ all SRSF2-mutated patients n=980
+   
+      0   1
+  0 360 178
+  1 420  22
+   OR 0.106 (0.063-0.170), Fisher P = 1.21e-30
+ class, Kewan n=95
+   
+     0  1
+  0 33 17
+  1 43  2
+   OR 0.092 (0.010-0.432), Fisher P = 0.000267
+ class, IWG-PM n=174
+   
+     0  1
+  0 68 44
+  1 57  5
+   OR 0.137 (0.040-0.377), Fisher P = 6.82e-06
+ class, Tazi n=184
+   
+     0  1
+  0 64 53
+  1 62  5
+   OR 0.098 (0.029-0.268), Fisher P = 2.53e-08
+
+## R4. Marrow blasts by IDH2 status, SRSF2-mutated members of the class
+    IDH2     n median    q1    q3
+   <int> <int>  <num> <num> <num>
+1:     0   327   14.0  7.00    40
+2:     1   126   16.5  7.25    50
+  Wilcoxon P = 0.162 
+
+## R5. Co-mutation survival restricted to the SRSF2-mutated members (compare with Table S24A, n=468)
+
+  all members 
+      gene     n carriers events    HR    lo    hi       p      q
+    <char> <int>    <int>  <num> <num> <num> <num>   <num>  <num>
+ 1:   ETV6   468       34    330 1.936 1.267 2.956 0.00224 0.0186
+ 2:   NRAS   468       61    330 1.598 1.170 2.183 0.00318 0.0186
+ 3:    RAS   468      125    330 1.421 1.111 1.816 0.00506 0.0186
+ 4:  STAG2   468      192    330 1.367 1.093 1.711 0.00620 0.0186
+ 5:   IDH2   468      131    330 0.773 0.606 0.988 0.03933 0.0944
+ 6:   KRAS   468       35    330 1.441 0.961 2.160 0.07704 0.1541
+ 7:  ASXL1   468      244    330 1.256 0.961 1.641 0.09544 0.1636
+ 8:   BCOR   468       61    330 1.257 0.916 1.724 0.15701 0.2355
+ 9: DNMT3A   468       46    330 0.768 0.516 1.144 0.19423 0.2590
+10:  RUNX1   468      236    330 1.100 0.886 1.367 0.38814 0.4658
+11:   IDH1   468       32    330 0.964 0.622 1.495 0.86983 0.9489
+12:   TET2   468      184    330 0.993 0.790 1.247 0.94890 0.9489
+
+  SRSF2-mutated members 
+      gene     n carriers events    HR    lo    hi        p      q
+    <char> <int>    <int>  <num> <num> <num> <num>    <num>  <num>
+ 1:    RAS   446      117    321 1.537 1.193  1.98 0.000876 0.0062
+ 2:   NRAS   446       58    321 1.690 1.231  2.32 0.001162 0.0062
+ 3:  STAG2   446      178    321 1.441 1.148  1.81 0.001660 0.0062
+ 4:   ETV6   446       33    321 1.947 1.274  2.97 0.002068 0.0062
+ 5:   KRAS   446       31    321 1.676 1.113  2.52 0.013369 0.0321
+ 6:   IDH2   446      125    321 0.795 0.620  1.02 0.068478 0.1331
+ 7:  ASXL1   446      229    321 1.279 0.973  1.68 0.077643 0.1331
+ 8:   BCOR   446       56    321 1.241 0.896  1.72 0.194655 0.2920
+ 9: DNMT3A   446       41    321 0.799 0.536  1.19 0.269760 0.3597
+10:  RUNX1   446      224    321 1.105 0.887  1.38 0.373006 0.4476
+11:   IDH1   446       32    321 0.935 0.603  1.45 0.765517 0.8351
+12:   TET2   446      171    321 0.999 0.792  1.26 0.991773 0.9918

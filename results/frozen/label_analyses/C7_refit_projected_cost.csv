@@ -1,0 +1,2 @@
+n_train,bernoulli_min_lower_bound,em_iteration_min,min_per_restart_lower,restarts_per_fit_asked,hours_one_LOCO_fit_5restarts,hours_LOCO_3_pairs_5restarts,hours_LOCO_3_pairs_1restart,hours_blastfree_5restarts_7180
+5823,43.1,0.973373329639435,332.1918789029122,5,27.682656575242685,83.04796972572805,16.609593945145612,34.13386127601622

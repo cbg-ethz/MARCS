@@ -1,0 +1,3 @@
+"analysis","B","n_ok","failure_rate","fallback_required","failures"
+"primary: treatment-policy (HSCT ignored), spline",500,500,0,FALSE,""
+"sensitivity: censored at HSCT, spline",500,499,0.002,FALSE,"b397:  | coxph warning: Loglik converged before variable  8 ; coefficient may be infinite. "

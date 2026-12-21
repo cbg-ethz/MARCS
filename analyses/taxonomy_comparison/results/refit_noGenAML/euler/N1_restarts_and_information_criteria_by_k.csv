@@ -1,0 +1,9 @@
+"k","restarts","best_restart","best_loglik","AIC_best","BIC_best"
+5,20,"restart_019.rds",-54728.6986848251,NA,NA
+6,20,"restart_006.rds",-54727.7715431255,NA,NA
+7,100,"restart_056.rds",-54418.9346794358,NA,NA
+8,20,"restart_002.rds",-54353.3449668515,NA,NA
+9,20,"restart_011.rds",-54237.7793434461,NA,NA
+10,20,"restart_014.rds",-54050.0653451634,NA,NA
+11,20,"restart_007.rds",-54079.5918134998,NA,NA
+12,20,"restart_012.rds",-53976.5662137746,NA,NA

@@ -1,0 +1,5 @@
+"check","n","passed"
+"unique original patient IDs",3233,TRUE
+"all 3233 taxonomy labels agree",3233,TRUE
+"2279 analysed patients have taxonomy labels",2279,TRUE
+"available AML transformation statuses agree",2279,TRUE

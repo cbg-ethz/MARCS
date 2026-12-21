@@ -1,0 +1,11 @@
+"Tazi_class","NPM1-mutant AML","SF3B1-dominant low-blast MDS","SRSF2-dominant","TET2-dominant low-blast","TP53-complex","U2AF1/ASXL1 dysplastic","fusion-enriched AML","oligomutated MDS/AML","spliceosome–chromatin myelodysplasia-related","total"
+"CEBPA biallelic",0,0,0,0,0,0,97,0,1,98
+"DNMT3A-IDH1/2",2,0,0,0,0,0,0,18,14,34
+"No events",0,0,0,0,0,0,36,55,0,91
+"TP53/complex",0,0,2,0,227,0,14,16,27,286
+"Trisomies",0,0,0,0,2,0,16,10,42,70
+"WT1",3,0,0,0,0,0,45,3,6,57
+"mNOS",19,1,0,1,2,0,80,36,106,245
+"s-AML1 (1 s-AML gene)",4,0,10,0,2,0,16,31,130,193
+"s-AML2 (>=2 s-AML genes)",13,0,109,3,0,10,6,39,296,476
+"t(v;11q23)/KMT2A",0,0,0,0,0,0,6,0,0,6

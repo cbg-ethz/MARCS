@@ -1,0 +1,57 @@
+                      
+                       ELN2027_favorable ELN2027_intermediate ELN2027_adverse
+  ELN2022_favorable                  745                    0               0
+  ELN2022_intermediate                 0                 1179               0
+  ELN2022_adverse                      2                   77            1093
+                                       ELN27_reason        ELN22cat
+1                       NPM1 with TP53 (footnote d) ELN2022_adverse
+2 NPM1 with FLT3-ITD and MR gene/RUNX1 (footnote j) ELN2022_adverse
+3                       NPM1 with TP53 (footnote d) ELN2022_adverse
+4         t(9;22)/BCR::ABL1 (intermediate with TKI) ELN2022_adverse
+              ELN27cat  n
+1    ELN2027_favorable  2
+2 ELN2027_intermediate 68
+3 ELN2027_intermediate  5
+4 ELN2027_intermediate  4
+E1   All ELN-scored intensively treated AML        n=3096 deaths=1851
+E2   Blast-defined AML                             n=1556 deaths=1072
+E3   AML, myelodysplasia-related                   n=844 deaths=670
+E4   Genetically defined AML                       n=1540 deaths=779
+E5   Age >=60 years                                n=838 deaths=638
+E9   ELN2022 adverse                               n=1172 deaths=894
+E9b  ELN2027 adverse                               n=1093 deaths=847
+   pop_id level               A       B diff_corrected_published
+1      E1    L2           MARCS ELN2022            -0.0000818272
+2      E1    L2 MARCS + ELN2022 ELN2022             0.0132219444
+3      E1    L4           MARCS ELN2022             0.0049781584
+4      E1    L4 MARCS + ELN2022 ELN2022             0.0155058782
+5      E2    L2           MARCS ELN2022             0.0357570132
+6      E2    L2 MARCS + ELN2022 ELN2022             0.0353251396
+7      E2    L4           MARCS ELN2022             0.0393689940
+8      E2    L4 MARCS + ELN2022 ELN2022             0.0386732043
+9      E3    L2           MARCS ELN2022             0.0707003787
+10     E3    L2 MARCS + ELN2022 ELN2022             0.0697156700
+11     E3    L4           MARCS ELN2022             0.0717123620
+12     E3    L4 MARCS + ELN2022 ELN2022             0.0710535961
+13     E5    L2           MARCS ELN2022             0.0269264352
+14     E5    L2 MARCS + ELN2022 ELN2022             0.0288078038
+15     E5    L4           MARCS ELN2022             0.0343933923
+16     E5    L4 MARCS + ELN2022 ELN2022             0.0340133101
+   diff_corrected_rerun     abs_diff
+1         -0.0000818272 4.065758e-20
+2          0.0132219444 4.336809e-17
+3          0.0049781584 5.551115e-17
+4          0.0155058782 3.122502e-17
+5          0.0357570132 2.775558e-17
+6          0.0353251396 6.938894e-18
+7          0.0393689940 2.775558e-17
+8          0.0386732043 2.775558e-17
+9          0.0707003787 4.163336e-17
+10         0.0697156700 4.163336e-17
+11         0.0717123620 0.000000e+00
+12         0.0710535961 2.775558e-17
+13         0.0269264352 2.081668e-17
+14         0.0288078038 3.816392e-17
+15         0.0343933923 6.938894e-18
+16         0.0340133101 3.469447e-17
+done

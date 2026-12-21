@@ -1,0 +1,460 @@
+figure,endpoint,subset,group_variable,strata,group,n,events,median_time_years,median_ci_lower_years,median_ci_upper_years
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=NPM1-mutant AML,NPM1-mutant AML,1145,645,2.75616438356164,2.18082191780822,3.84120465434634
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,475,332,1.45653661875428,1.30583333333333,1.68767123287671
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,1193,390,6.15583333333333,5.72328767123288,6.87671232876712
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=TP53-complex,TP53-complex,613,518,0.632876712,0.555783709787817,0.715068493150685
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,363,212,1.88219178082192,1.65205479452055,2.21583333333333
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,520,182,6.21,5.085,9.21833333333333
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=oligomutated MDS/AML,oligomutated MDS/AML,1088,532,3.37260273972603,2.87671232876712,4.06
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=rearrangement-defined AML,rearrangement-defined AML,870,435,4.931506849,3.66666666666667,7.205479452
+Fig3_KM_OS_PFS,OS,Overall Survival by MARCS class,ClusterPlot,ClusterPlot=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,913,670,1.26575342465753,1.14168377823409,1.40177960301164
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,187,55,2.92602739726027,2.24931506849315,NA
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,727,28,NA,NA,NA
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=TP53-complex,TP53-complex,235,72,2.25753424657534,1.63013698630137,NA
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,238,61,4.2986301369863,3.33150684931507,NA
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,317,31,NA,8.93972602739726,NA
+Fig3_KM_OS_PFS,PFS,Progression-Free Survival by MARCS class,ClusterPlot,ClusterPlot=oligomutated MDS/AML,oligomutated MDS/AML,540,101,NA,NA,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=NPM1-mutant AML,NPM1-mutant AML,159,105,1.82888432580424,1.26488706365503,2.51060917180014
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,222,173,1.18001368925394,1,1.47022587268994
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=Risk group,Risk group,1935,1390,1.232876712,1.136986301,1.31690622861054
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,86,37,6.09833333333333,4.80583333333333,10.4483333333333
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=TP53-complex,TP53-complex,323,296,0.479123887748118,0.41369863,0.553424658
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,48,27,2.72416666666667,1.419178082,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,81,22,NA,4.95916666666667,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,160,89,2.32717316906229,1.635616438,4.16666666666667
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=rearrangement-defined AML,rearrangement-defined AML,164,113,1.58795345653662,1.22655715263518,1.96851471594798
+Fig4_KM_risk_groups,OS,OS - ELN2022 adverse,Risk group + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,692,528,1.128767123,1.04109589,1.2703627652293
+Fig4_KM_risk_groups,OS,OS - ELN2022 favorable,Risk group + ClusterPlot,plot_group=NPM1-mutant AML,NPM1-mutant AML,382,182,8.38329911019849,4.493150685,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 favorable,Risk group + ClusterPlot,plot_group=Risk group,Risk group,729,296,11.16712329,8.6735112936345,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 favorable,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,17,7,NA,1.87816563997262,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 favorable,Risk group + ClusterPlot,plot_group=rearrangement-defined AML,rearrangement-defined AML,325,104,NA,11.16712329,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=NPM1-mutant AML,NPM1-mutant AML,601,355,1.96577686516085,1.45106091718001,2.734246575
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=Risk group,Risk group,1446,799,2.865753425,2.362765229295,3.602739726
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,61,16,6.28666666666667,5.7675,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,25,8,6.21,5.30583333333333,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,205,99,4.19416666666667,3.14031485284052,NA
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=rearrangement-defined AML,rearrangement-defined AML,376,213,2.94592744695414,2.13552361396304,4.23819301848049
+Fig4_KM_risk_groups,OS,OS - ELN2022 intermediate,Risk group + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,178,108,2.06707734428474,1.58630137,4.24093086926762
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,146,102,1.54520547945205,1.34520547945205,1.97260273972603
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=Risk group,Risk group,738,534,1.37260273972603,1.27123287671233,1.46575342465753
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,22,17,2.28493150684932,1.84657534246575,3.44931506849315
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=TP53-complex,TP53-complex,205,164,0.857534246575342,0.715068493150685,1.01917808219178
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,153,98,1.62465753424658,1.54246575342466,2.13424657534247
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,35,26,1.12876712328767,0.884931506849315,3.41917808219178
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,156,111,1.33150684931507,1.10684931506849,1.55890410958904
+Fig4_KM_risk_groups,OS,OS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,20,15,1.37534246575342,0.621917808219178,2.84931506849315
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,11,1,6.12054794520548,NA,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=Risk group,Risk group,992,42,NA,NA,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,565,11,NA,NA,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=TP53-complex,TP53-complex,12,0,NA,NA,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,13,2,NA,4.68219178082192,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,192,12,NA,8.93972602739726,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Low/Very-Low,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,199,16,NA,NA,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,146,46,2.47671232876712,1.91780821917808,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=Risk group,Risk group,738,235,2.62739726027397,2.25753424657534,3.96712328767123
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,22,5,NA,2.68493150684932,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=TP53-complex,TP53-complex,205,66,1.73424657534247,1.19452054794521,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,153,51,2.72876712328767,2.17534246575342,4.98630136986301
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,35,9,4.14246575342466,2.33424657534247,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,156,51,3.02191780821918,2.14794520547945,NA
+Fig4_KM_risk_groups,PFS,PFS - IPSS-M Very-High/High,Risk group + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,20,7,1.95342465753425,1.33424657534247,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=MDS/AML class,MDS/AML class,304,201,1.24833333333333,1,1.4757015742642
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,23,13,1.80833333333333,1.1013698630137,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,16,8,3.14166666666667,2.58583333333333,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=TP53-complex,TP53-complex,82,56,0.632876712328767,0.494166666666667,0.997260273972603
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,35,28,1.325,0.75890411,1.64657534246575
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,15,8,3.97833333333333,2.2625,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,81,50,1.41666666666667,1.03835616438356,2.5
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=rearrangement-defined AML,rearrangement-defined AML,11,8,0.764166666666667,0.468493150684932,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Cyto,MDS/AML class + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,41,30,0.969199178644764,0.505833333333333,2
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=MDS/AML class,MDS/AML class,610,294,3.62465753424658,2.98082191780822,4.38833333333333
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,127,85,1.68493150684932,1.45083333333333,2.2958904109589
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,129,44,7.24833333333333,5.7975,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,80,39,2.21583333333333,1.77083333333333,3.8525
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,124,39,8.8186173853525,5.085,NA
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,101,49,3.53833333333333,2.84931506849315,5.80833333333333
+Fig5_MDSAML_KM,OS,MDS/AML MR-Gen,MDS/AML class + ClusterPlot,plot_group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,44,34,0.952772073921971,0.747945205,1.33333333333333
+Fig5_MDSAML_KM,OS,MDS/AML TP53,MDS/AML class + ClusterPlot,plot_group=MDS/AML class,MDS/AML class,89,74,0.561643835616438,0.457534246575342,0.865753424657534
+Fig5_MDSAML_KM,OS,MDS/AML TP53,MDS/AML class + ClusterPlot,plot_group=TP53-complex,TP53-complex,72,61,0.550684931506849,0.326027397260274,0.857534246575342
+Fig5_MDSAML_KM,OS,MDS/AML TP53,MDS/AML class + ClusterPlot,plot_group=oligomutated MDS/AML,oligomutated MDS/AML,14,12,0.717808219178082,0.457534246575342,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,1132,635,2.802739726,2.26146475017112,3.88227241615332
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,220,172,1.356164384,1.0958904109589,1.73305954825462
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,43,21,5.72328767123288,5.18275154004107,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=TP53-complex,TP53-complex,341,315,0.536618754277892,0.470910335386721,0.657534247
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,48,30,3.39452054794521,1.920547945,6.66027397260274
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,16,8.8186173853525,2.98356164383562,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,381,211,3.038356164,2.39288158795346,4.4517453798768
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,800,396,5.34154688569473,3.964383562,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Intensive,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,803,595,1.28219178082192,1.14989733059548,1.454794521
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,35,1.48219178082192,1.34520547945205,2.88493150684931
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,38,19,4.34794520547945,3.07671232876712,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=TP53-complex,TP53-complex,84,67,1.00547945205479,0.868493150684931,1.2986301369863
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,54,44,1.68493150684932,1.46575342465753,2.50958904109589
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,28,3.46575342465753,2.13698630136986,6.7041095890411
+Fig6_Treatment_OS_PFS_byCluster,OS,Non-Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,99,62,2.31232876712329,1.47397260273973,3.53424657534247
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,103,64,1.38630136986301,1.2027397260274,2
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,599,202,5.96438356164384,5.33972602739726,7.17534246575342
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=TP53-complex,TP53-complex,99,77,0.608219178082192,0.457534246575342,0.857534246575342
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,144,76,1.68219178082192,1.55068493150685,2.26575342465753
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,239,73,6.91232876712329,5.35890410958904,NA
+Fig6_Treatment_OS_PFS_byCluster,OS,Untreated,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,290,119,4.20821917808219,2.87671232876712,5.46575342465753
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,30,9,NA,2.33972602739726,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,31,8,NA,6.54520547945206,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=TP53-complex,TP53-complex,37,10,NA,1.19452054794521,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,27,9,4.98630136986301,2.6958904109589,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,23,4,NA,NA,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,109,31,NA,NA,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,20,1.84109589041096,1.32602739726027,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,38,4,NA,NA,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=TP53-complex,TP53-complex,84,29,1.8958904109589,1.24657534246575,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,54,25,2.55068493150685,1.55616438356164,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,16,5.00547945205479,4.00547945205479,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Non-Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,99,35,3.46027397260274,2.34246575342466,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,103,24,2.92602739726027,2.23835616438356,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,599,13,NA,NA,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=TP53-complex,TP53-complex,99,31,4.36712328767123,0.676712328767123,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,144,26,4.46849315068493,4.12054794520548,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,239,9,NA,8.93972602739726,NA
+Fig6_Treatment_OS_PFS_byCluster,PFS,Untreated,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,290,27,NA,NA,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,16,5,NA,1.15068493150685,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,18,5,2.6958904109589,1.2958904109589,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,33,12,3.14246575342466,2.32054794520548,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,23,1.50684931506849,1.0986301369863,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=TP53-complex,TP53-complex,77,27,1.63013698630137,0.786301369863014,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,29,13,1.4,1.32602739726027,NA
+SuppS10_MDSAML_IPSSM_PFS_by_cluster,PFS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,42,18,1.03561643835616,0.558904109589041,NA
+SuppS15_OS_by_disease_type,OS,NPM1-mutant AML,type,type=AML,AML,1133,636,2.794520548,2.219178082,3.88227241615332
+SuppS15_OS_by_disease_type,OS,NPM1-mutant AML,type,type=MDS,MDS,12,9,1.00547945205479,0.871232876712329,NA
+SuppS15_OS_by_disease_type,OS,RUNX1/BCOR high-blast,type,type=AML,AML,206,170,1.115068493,0.881587953456537,1.41666666666667
+SuppS15_OS_by_disease_type,OS,RUNX1/BCOR high-blast,type,type=MDS,MDS,265,159,1.78630136986301,1.48219178082192,2.07397260273973
+SuppS15_OS_by_disease_type,OS,SF3B1-dominant low-blast MDS,type,type=AML,AML,13,8,2.936986301,1.86173853524983,NA
+SuppS15_OS_by_disease_type,OS,SF3B1-dominant low-blast MDS,type,type=MDS,MDS,1176,381,6.16986301369863,5.74794520547945,7.11232876712329
+SuppS15_OS_by_disease_type,OS,TP53-complex,type,type=AML,AML,326,306,0.479123887748118,0.407939767282683,0.550684931506849
+SuppS15_OS_by_disease_type,OS,TP53-complex,type,type=MDS,MDS,287,212,0.868493150684931,0.747945205479452,1.01917808219178
+SuppS15_OS_by_disease_type,OS,U2AF1/ASXL1 dysplastic,type,type=AML,AML,23,21,1.28405201916496,0.878850102669405,3.473972603
+SuppS15_OS_by_disease_type,OS,U2AF1/ASXL1 dysplastic,type,type=MDS,MDS,336,188,2.01095890410959,1.68493150684932,2.43013698630137
+SuppS15_OS_by_disease_type,OS,low-blast myelodysplastic/CMML-like,type,type=AML,AML,15,9,2.46680355920602,0.284931507,NA
+SuppS15_OS_by_disease_type,OS,low-blast myelodysplastic/CMML-like,type,type=MDS,MDS,495,165,6.65833333333333,5.34794520547945,9.55068493150685
+SuppS15_OS_by_disease_type,OS,oligomutated MDS/AML,type,type=AML,AML,285,167,2.657534247,2.002739726,3.64681724845996
+SuppS15_OS_by_disease_type,OS,oligomutated MDS/AML,type,type=MDS,MDS,786,352,3.80583333333333,3.23013698630137,4.38833333333333
+SuppS15_OS_by_disease_type,OS,rearrangement-defined AML,type,type=AML,AML,802,397,5.34154688569473,3.964383562,NA
+SuppS15_OS_by_disease_type,OS,rearrangement-defined AML,type,type=MDS,MDS,68,38,1.91666666666667,0.916666666666667,4.16666666666667
+SuppS15_OS_by_disease_type,OS,spliceosome–chromatin myelodysplasia-related,type,type=AML,AML,860,632,1.26575342465753,1.134246575,1.4154688569473
+SuppS15_OS_by_disease_type,OS,spliceosome–chromatin myelodysplasia-related,type,type=MDS,MDS,52,37,1.25,0.833333333333333,1.66666666666667
+SuppS16_OS_by_blast_quartiles,OS,NPM1-mutant AML,blast_quartile,blast_quartile=Q1,Q1,174,100,3.19780971937029,1.60438056125941,5.65366187542779
+SuppS16_OS_by_blast_quartiles,OS,NPM1-mutant AML,blast_quartile,blast_quartile=Q2,Q2,173,91,3.27446954140999,1.61533196440794,NA
+SuppS16_OS_by_blast_quartiles,OS,NPM1-mutant AML,blast_quartile,blast_quartile=Q3,Q3,173,100,2.87474332648871,1.637234770705,6.00136892539357
+SuppS16_OS_by_blast_quartiles,OS,NPM1-mutant AML,blast_quartile,blast_quartile=Q4,Q4,173,108,1.45106091718001,1.11978097193703,2.17659137577002
+SuppS16_OS_by_blast_quartiles,OS,RUNX1/BCOR high-blast,blast_quartile,blast_quartile=Q1,Q1,81,46,1.64657534246575,1.22465753424658,2.28493150684932
+SuppS16_OS_by_blast_quartiles,OS,RUNX1/BCOR high-blast,blast_quartile,blast_quartile=Q2,Q2,81,53,1.97260273972603,1.53698630136986,2.57260273972603
+SuppS16_OS_by_blast_quartiles,OS,RUNX1/BCOR high-blast,blast_quartile,blast_quartile=Q3,Q3,81,69,1.28219178082192,0.881587953456537,1.56878850102669
+SuppS16_OS_by_blast_quartiles,OS,RUNX1/BCOR high-blast,blast_quartile,blast_quartile=Q4,Q4,80,67,0.9089664613278581,0.470910335386721,1.51676933607118
+SuppS16_OS_by_blast_quartiles,OS,SF3B1-dominant low-blast MDS,blast_quartile,blast_quartile=Q1,Q1,183,62,6.04109589041096,5.24109589041096,7.28767123287671
+SuppS16_OS_by_blast_quartiles,OS,SF3B1-dominant low-blast MDS,blast_quartile,blast_quartile=Q2,Q2,183,71,5.67397260273973,4.56164383561644,9.41095890410959
+SuppS16_OS_by_blast_quartiles,OS,SF3B1-dominant low-blast MDS,blast_quartile,blast_quartile=Q3,Q3,183,57,6.25205479452055,5.37260273972603,7.43013698630137
+SuppS16_OS_by_blast_quartiles,OS,SF3B1-dominant low-blast MDS,blast_quartile,blast_quartile=Q4,Q4,182,79,4.05753424657534,3.44109589041096,4.72876712328767
+SuppS16_OS_by_blast_quartiles,OS,TP53-complex,blast_quartile,blast_quartile=Q1,Q1,102,72,1.26301369863014,0.868493150684931,1.6958904109589
+SuppS16_OS_by_blast_quartiles,OS,TP53-complex,blast_quartile,blast_quartile=Q2,Q2,102,84,0.843835616438356,0.714579055441478,0.997260273972603
+SuppS16_OS_by_blast_quartiles,OS,TP53-complex,blast_quartile,blast_quartile=Q3,Q3,101,92,0.42984257357974,0.306849315068493,0.613278576317591
+SuppS16_OS_by_blast_quartiles,OS,TP53-complex,blast_quartile,blast_quartile=Q4,Q4,101,100,0.366872005475702,0.298425735797399,0.511978097193703
+SuppS16_OS_by_blast_quartiles,OS,U2AF1/ASXL1 dysplastic,blast_quartile,blast_quartile=Q1,Q1,62,34,3.41095890410959,1.87123287671233,4.72328767123288
+SuppS16_OS_by_blast_quartiles,OS,U2AF1/ASXL1 dysplastic,blast_quartile,blast_quartile=Q2,Q2,62,39,1.76438356164384,1.55068493150685,2.98630136986301
+SuppS16_OS_by_blast_quartiles,OS,U2AF1/ASXL1 dysplastic,blast_quartile,blast_quartile=Q3,Q3,62,41,1.67671232876712,1.28405201916496,2.18356164383562
+SuppS16_OS_by_blast_quartiles,OS,U2AF1/ASXL1 dysplastic,blast_quartile,blast_quartile=Q4,Q4,61,35,1.64657534246575,1.4757015742642,3.01369863013699
+SuppS16_OS_by_blast_quartiles,OS,low-blast myelodysplastic/CMML-like,blast_quartile,blast_quartile=Q1,Q1,80,27,5.96712328767123,4.87397260273973,NA
+SuppS16_OS_by_blast_quartiles,OS,low-blast myelodysplastic/CMML-like,blast_quartile,blast_quartile=Q2,Q2,79,28,5.4986301369863,4.08219178082192,NA
+SuppS16_OS_by_blast_quartiles,OS,low-blast myelodysplastic/CMML-like,blast_quartile,blast_quartile=Q3,Q3,79,26,7.44383561643836,4.47123287671233,NA
+SuppS16_OS_by_blast_quartiles,OS,low-blast myelodysplastic/CMML-like,blast_quartile,blast_quartile=Q4,Q4,79,38,4.58356164383562,3.7041095890411,NA
+SuppS16_OS_by_blast_quartiles,OS,oligomutated MDS/AML,blast_quartile,blast_quartile=Q1,Q1,169,60,5.46575342465753,3.47945205479452,NA
+SuppS16_OS_by_blast_quartiles,OS,oligomutated MDS/AML,blast_quartile,blast_quartile=Q2,Q2,169,80,3.38356164383562,2.27671232876712,5.09041095890411
+SuppS16_OS_by_blast_quartiles,OS,oligomutated MDS/AML,blast_quartile,blast_quartile=Q3,Q3,169,102,2.21643835616438,1.67945205479452,3.37260273972603
+SuppS16_OS_by_blast_quartiles,OS,oligomutated MDS/AML,blast_quartile,blast_quartile=Q4,Q4,169,103,2.64657534246575,2.03969883641342,3.66872005475702
+SuppS16_OS_by_blast_quartiles,OS,rearrangement-defined AML,blast_quartile,blast_quartile=Q1,Q1,106,55,4.5968514715948,2.83093771389459,NA
+SuppS16_OS_by_blast_quartiles,OS,rearrangement-defined AML,blast_quartile,blast_quartile=Q2,Q2,106,52,5.67556468172485,2.40930869267625,NA
+SuppS16_OS_by_blast_quartiles,OS,rearrangement-defined AML,blast_quartile,blast_quartile=Q3,Q3,105,48,NA,3.50992470910335,NA
+SuppS16_OS_by_blast_quartiles,OS,rearrangement-defined AML,blast_quartile,blast_quartile=Q4,Q4,105,62,1.79876796714579,1.51129363449692,NA
+SuppS16_OS_by_blast_quartiles,OS,spliceosome–chromatin myelodysplasia-related,blast_quartile,blast_quartile=Q1,Q1,124,103,1.21286789869952,0.952772073921971,1.58795345653662
+SuppS16_OS_by_blast_quartiles,OS,spliceosome–chromatin myelodysplasia-related,blast_quartile,blast_quartile=Q2,Q2,123,98,1.2539356605065,0.837782340862423,1.70020533880904
+SuppS16_OS_by_blast_quartiles,OS,spliceosome–chromatin myelodysplasia-related,blast_quartile,blast_quartile=Q3,Q3,123,95,1.22929500342231,0.922655715263518,1.86995208761123
+SuppS16_OS_by_blast_quartiles,OS,spliceosome–chromatin myelodysplasia-related,blast_quartile,blast_quartile=Q4,Q4,123,89,1.06776180698152,0.856947296372348,1.74401095140315
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,16,12,1.80547945205479,1.24657534246575,NA
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,18,10,2.75068493150685,1.27123287671233,NA
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,33,24,1.94246575342466,1.47397260273973,3.18082191780822
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,35,1.51506849315069,1.31780821917808,2.2958904109589
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=TP53-complex,TP53-complex,77,61,0.786301369863014,0.619178082191781,0.980821917808219
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,29,18,1.6027397260274,1.42465753424658,NA
+SuppS9_MDSAML_IPSSM_OS_by_cluster,OS,IPSSM_risk_plot=IPSSM_Very-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,42,28,0.912328767123288,0.608219178082192,2.1972602739726
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=NPM1-mutant AML,NPM1-mutant AML,27,16,2.31074606433949,1.09787816563997,NA
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,78,59,1.68767123287671,1.45479452054795,2.45205479452055
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,2,1,3.07671232876712,NA,NA
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=TP53-complex,TP53-complex,103,87,0.69041095890411,0.484931506849315,0.868493150684931
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,54,30,1.85626283367556,1.52328767123288,3.04109589041096
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,35,23,3.7041095890411,2.02191780821918,6.7041095890411
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=oligomutated MDS/AML,oligomutated MDS/AML,168,107,1.96851471594798,1.57260273972603,2.98082191780822
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=rearrangement-defined AML,rearrangement-defined AML,17,9,6.11362080766598,2.32991101984942,NA
+Supp_Borderline_OS_KM,OS,10-19% BM blasts or ICC MDS/AML,ClusterPlot,ClusterPlot=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,32,26,1.14168377823409,0.848733744010951,1.77960301163587
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,159,105,1.82888432580424,1.26488706365503,2.51060917180014
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,268,198,1.25941136208077,1.095890411,1.51676933607118
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,268,86,7.24833333333333,6.13916666666667,10.7158333333333
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=TP53-complex,TP53-complex,379,338,0.482191781,0.416666666666667,0.555783709787817
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,115,62,2.04333333333333,1.325,3.394520548
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,150,44,9.21833333333333,4.95916666666667,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,228,123,2.5,1.81083333333333,3.90166666666667
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,164,113,1.58795345653662,1.22655715263518,1.96851471594798
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,696,531,1.134246575,1.04109589,1.27857631759069
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_favorable,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,382,182,8.38329911019849,4.493150685,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_favorable,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,17,7,NA,1.87816563997262,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_favorable,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,325,104,NA,11.16712329,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,601,355,1.96577686516085,1.45106091718001,2.734246575
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,19,16,2.0807665982204,0.881587953456537,4.402739726
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,199,40,8.62333333333333,5.89083333333333,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,50,15,8.8186173853525,5.9616666666666696,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,317,145,4.19416666666667,3.2662559890486,7.39166666666667
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,380,217,2.83333333333333,2.13278576317591,3.964383562
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,194,121,1.91101984941821,1.419178082,3.139726027
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_adverse,ClusterPlot,All,All,2,2,0.312328767123288,0.134246575342466,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,1,1,0.572602739726027,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,1,1,0.263013698630137,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,1,1,1.08493150684932,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_intermediate,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,2,2,1.2397260273972626,0.945205479452055,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=ELN2024_intermediate,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,1,1,0.772602739726027,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,63,41,1.80547945205479,1.48219178082192,2.45205479452055
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,20,15,2.28493150684932,1.87123287671233,3.7041095890411
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=TP53-complex,TP53-complex,33,24,1.6958904109589,1.40821917808219,2.32876712328767
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,88,53,2.13972602739726,1.60821917808219,3.01369863013699
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,31,23,1.12876712328767,0.780821917808219,4.03561643835616
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,87,58,1.52876712328767,1.27671232876712,2.01917808219178
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,365,137,5.74794520547945,5.03561643835616,6.68493150684932
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=TP53-complex,TP53-complex,11,2,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,12,4,4.98630136986301,4.72328767123288,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,138,44,8.24383561643836,5.4986301369863,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,166,52,5.77534246575342,4.67671232876712,10.1452054794521
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,15,8,2.86849315068493,1.33150684931507,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,45,25,2.83835616438356,1.88767123287671,4.4
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,40,23,2.26575342465753,1.46575342465753,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,33,16,3.72602739726027,2.2958904109589,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,86,55,2.92054794520548,2.18082191780822,3.81095890410959
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,89,39,4.47945205479452,4.01917808219178,5.5013698630137
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,27,10,1.98630136986301,1.78630136986301,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,47,20,5.96712328767123,3.56712328767123,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,67,22,5.38356164383562,4.27123287671233,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,83,61,1.43287671232877,1.28219178082192,2
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=TP53-complex,TP53-complex,172,140,0.750684931506849,0.654794520547945,0.912328767123288
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,65,45,1.52328767123288,1.14794520547945,1.68219178082192
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,69,53,0.912328767123288,0.70958904109589,1.38630136986301
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,13,10,1.26575342465753,0.605479452054794,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,200,45,9.03287671232877,7.17534246575342,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,54,7,10.7123287671233,6.91232876712329,NA
+Supp_ELN2022_ELN2024_IPSSM_OS_by_cluster,OS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,33,3,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,1,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,2,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=TP53-complex,TP53-complex,4,2,0.758904109589041,0.172602739726027,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,1,1,1.16164383561644,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,8,2,NA,0.821917808219178,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,2,1,0.063013698630137,0.063013698630137,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_adverse,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,1,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_favorable,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,6,1,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_favorable,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,6,4,1.641095890410958,0.545205479452055,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2022_intermediate,ClusterPlot,All,All,1,1,0.764383561643836,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_adverse,ClusterPlot,All,All,2,1,0.334246575342466,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,1,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,1,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_favorable,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,1,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_intermediate,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,2,1,0.821917808219178,0.821917808219178,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=ELN2024_intermediate,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,1,1,0.706849315068493,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,63,17,4.32876712328767,2.33972602739726,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,20,3,NA,2.68493150684932,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=TP53-complex,TP53-complex,33,6,NA,2.2,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,88,25,3.96712328767123,2.62739726027397,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,31,7,4.14246575342466,4.00547945205479,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,87,22,4.17260273972603,3.02191780821918,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,365,11,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=TP53-complex,TP53-complex,11,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,12,1,NA,4.68219178082192,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,138,11,9.45205479452055,8.93972602739726,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,166,14,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,15,4,2.24931506849315,1.92328767123288,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,45,8,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,40,2,NA,4.2986301369863,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,33,4,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,86,15,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,89,4,NA,6.54520547945206,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,27,5,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,47,5,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Moderate-Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,67,8,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,83,29,2.23835616438356,1.50684931506849,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=TP53-complex,TP53-complex,172,60,1.52054794520548,1.0986301369863,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,65,26,1.55616438356164,1.37808219178082,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,69,29,1.42739726027397,0.904109589041096,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-High,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,13,5,1.33424657534247,0.712328767123288,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,200,0,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,54,1,NA,NA,NA
+Supp_ELN2022_ELN2024_IPSSM_PFS_by_cluster,PFS,RiskStrat_plot=IPSSM_Very-Low,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,33,2,NA,NA,NA
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=1,1,870,435,4.931506849,3.66666666666667,7.205479452
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=2,2,510,174,6.66575342465753,5.34794520547945,9.21833333333333
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=3,3,912,669,1.26575342465753,1.14442162902122,1.40177960301164
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=4,4,359,209,1.88219178082192,1.65205479452055,2.24657534246575
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=5,5,1145,645,2.75616438356164,2.18082191780822,3.84120465434634
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=6,6,1189,389,6.15583333333333,5.72328767123288,6.87671232876712
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=7,7,613,518,0.632876712,0.555783709787817,0.715068493150685
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=8,8,1071,519,3.38356164383562,2.96986301369863,4.16666666666667
+Supp_KM_OS_PFS_cluster_numbers,OS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=9,9,471,329,1.46575342465753,1.317808219,1.68767123287671
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=1,1,3,1,NA,0.063013698630137,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=2,2,307,30,NA,8.93972602739726,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=3,3,23,8,1.95342465753425,1.33424657534247,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=4,4,234,61,4.2986301369863,3.33150684931507,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=5,5,10,3,NA,0.764383561643836,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=6,6,723,28,NA,NA,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=7,7,235,72,2.25753424657534,1.63013698630137,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=8,8,523,96,NA,NA,NA
+Supp_KM_OS_PFS_cluster_numbers,PFS,Cluster numbers,ClusterNumPlot,ClusterNumPlot=9,9,183,53,2.92602739726027,2.24931506849315,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,23,13,1.80833333333333,1.1013698630137,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,16,8,3.14166666666667,2.58583333333333,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=TP53-complex,TP53-complex,82,56,0.632876712328767,0.494166666666667,0.997260273972603
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,35,28,1.325,0.75890411,1.64657534246575
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,15,8,3.97833333333333,2.2625,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,81,50,1.41666666666667,1.03835616438356,2.5
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,11,8,0.764166666666667,0.468493150684932,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,41,30,0.969199178644764,0.505833333333333,2
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,127,85,1.68493150684932,1.45083333333333,2.2958904109589
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,129,44,7.24833333333333,5.7975,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,80,39,2.21583333333333,1.77083333333333,3.8525
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,124,39,8.8186173853525,5.085,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,101,49,3.53833333333333,2.84931506849315,5.80833333333333
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML MR-Gen,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,44,34,0.952772073921971,0.747945205,1.33333333333333
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,47,35,1.02395619438741,0.75890411,2.19028062970568
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,27,20,1.56878850102669,1,3.82465753424658
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,35,12,8.68493150684932,2.28416666666667,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=TP53-complex,TP53-complex,32,27,0.824657534246575,0.364134154688569,1.443835616
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,18,11,2.18356164383562,1.42739726027397,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,37,11,9.55068493150685,4.80583333333333,NA
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,196,101,4.06,3.14031485284052,6.821917808
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,279,192,1.624657534,1.28678986995209,2.10540725530459
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML NOS,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,236,156,1.90828199863107,1.5605749486653,2.526027397
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML TP53,ClusterPlot,group=TP53-complex,TP53-complex,72,61,0.550684931506849,0.326027397260274,0.857534246575342
+Supp_MDSAML_OS_by_cluster,OS,ICC=MDS/AML TP53,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,14,12,0.717808219178082,0.457534246575342,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,7,3,NA,0.0657534246575342,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,1,0,NA,NA,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=TP53-complex,TP53-complex,14,3,NA,1.10684931506849,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,11,7,1.37808219178082,0.671232876712329,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,3,1,NA,0.23013698630137,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,23,9,NA,0.50958904109589,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Cyto,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,1,0,NA,NA,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Gen,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,43,20,1.84109589041096,1.32602739726027,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Gen,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,26,8,2.03013698630137,1.36438356164384,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Gen,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,15,5,NA,2.02191780821918,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Gen,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,41,16,3.14246575342466,2.51506849315069,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML MR-Gen,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,5,2,2.22739726027397,0.567123287671233,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,14,5,2.37260273972603,0.898630136986301,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,11,0,NA,NA,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=TP53-complex,TP53-complex,18,5,2.2,1.63013698630137,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,17,3,NA,2.05205479452055,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,19,3,NA,5.00547945205479,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,32,9,4.17260273972603,2.83835616438356,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,1,0,NA,NA,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML NOS,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,5,3,1.33424657534247,0.712328767123288,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML TP53,ClusterPlot,group=TP53-complex,TP53-complex,56,24,0.786301369863014,0.564383561643836,NA
+Supp_MDSAML_PFS_by_cluster,PFS,ICC=MDS/AML TP53,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,13,5,1.42739726027397,0.558904109589041,NA
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,1133,636,2.794520548,2.219178082,3.88227241615332
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,206,170,1.115068493,0.881587953456537,1.41666666666667
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=TP53-complex,TP53-complex,326,306,0.479123887748118,0.407939767282683,0.550684932
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,285,167,2.657534247,2.002739726,3.64681724845996
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,802,397,5.34154688569473,3.964383562,NA
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - AML,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,860,632,1.265753425,1.134246575,1.4154688569473
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,245,148,1.7625,1.45479452054795,2.03835616438356
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,1121,355,6.26849315068493,5.81369863013699,7.24931506849315
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=TP53-complex,TP53-complex,278,203,0.915068493150685,0.764383561643836,1.04931506849315
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,310,173,2.04333333333333,1.6958904109589,2.68767123287671
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,405,138,6.65833333333333,5.085,NA
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,771,348,3.6027397260274,3.14794520547945,4.31506849315068
+Supp_OS_PFS_MDS_AML_clusters,OS,Overall Survival - MDS,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,68,38,1.91666666666667,0.916666666666667,4.16666666666667
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,163,48,2.92602739726027,2.24931506849315,NA
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,668,25,NA,NA,NA
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=TP53-complex,TP53-complex,226,66,NA,1.63013698630137,NA
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,208,53,4.46849315068493,3.33150684931507,NA
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,217,23,9.45205479452055,8.93972602739726,NA
+Supp_OS_PFS_MDS_AML_clusters,PFS,Progression-Free Survival - MDS,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,508,95,NA,NA,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=NPM1-mutant AML,NPM1-mutant AML,1132,635,2.802739726,2.26146475017112,3.88227241615332
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,220,172,1.356164384,1.0958904109589,1.73305954825462
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,43,21,5.72328767123288,5.18275154004107,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=TP53-complex,TP53-complex,341,315,0.536618754277892,0.470910335386721,0.657534247
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,48,30,3.39452054794521,1.920547945,6.66027397260274
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,16,8.8186173853525,2.98356164383562,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,381,211,3.038356164,2.39288158795346,4.4517453798768
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=rearrangement-defined AML,rearrangement-defined AML,800,396,5.34154688569473,3.964383562,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Intensive,ClusterPlot,group=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,803,595,1.28219178082192,1.14989733059548,1.454794521
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,35,1.48219178082192,1.34520547945205,2.88493150684931
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,38,19,4.34794520547945,3.07671232876712,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=TP53-complex,TP53-complex,84,67,1.00547945205479,0.868493150684931,1.2986301369863
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,54,44,1.68493150684932,1.46575342465753,2.50958904109589
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,28,3.46575342465753,2.13698630136986,6.7041095890411
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Non-Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,99,62,2.31232876712329,1.47397260273973,3.53424657534247
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,103,64,1.38630136986301,1.2027397260274,2
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,599,202,5.96438356164384,5.33972602739726,7.17534246575342
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=TP53-complex,TP53-complex,99,77,0.608219178082192,0.457534246575342,0.857534246575342
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,144,76,1.68219178082192,1.55068493150685,2.26575342465753
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,239,73,6.91232876712329,5.35890410958904,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,OS,Untreated,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,290,119,4.20821917808219,2.87671232876712,5.46575342465753
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,30,9,NA,2.33972602739726,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,31,8,NA,6.54520547945206,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=TP53-complex,TP53-complex,37,10,NA,1.19452054794521,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,27,9,4.98630136986301,2.6958904109589,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,23,4,NA,NA,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,109,31,NA,NA,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,47,20,1.84109589041096,1.32602739726027,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,38,4,NA,NA,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=TP53-complex,TP53-complex,84,29,1.8958904109589,1.24657534246575,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,54,25,2.55068493150685,1.55616438356164,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,38,16,5.00547945205479,4.00547945205479,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Non-Intensive,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,99,35,3.46027397260274,2.34246575342466,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,103,24,2.92602739726027,2.23835616438356,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,599,13,NA,NA,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=TP53-complex,TP53-complex,99,31,4.36712328767123,0.676712328767123,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,144,26,4.46849315068493,4.12054794520548,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,239,9,NA,8.93972602739726,NA
+Supp_Treatment_OS_PFS_byCluster_2x3,PFS,Untreated,ClusterPlot,group=oligomutated MDS/AML,oligomutated MDS/AML,290,27,NA,NA,NA
+Supp_Treatment_OS_withinCluster_3x3,OS,RUNX1/BCOR high-blast,TreatmentGroup,group=Intensive,Intensive,220,172,1.356164384,1.0958904109589,1.73305954825462
+Supp_Treatment_OS_withinCluster_3x3,OS,RUNX1/BCOR high-blast,TreatmentGroup,group=Non-Intensive,Non-Intensive,47,35,1.48219178082192,1.34520547945205,2.88493150684931
+Supp_Treatment_OS_withinCluster_3x3,OS,RUNX1/BCOR high-blast,TreatmentGroup,group=Untreated,Untreated,103,64,1.38630136986301,1.2027397260274,2
+Supp_Treatment_OS_withinCluster_3x3,OS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Intensive,Intensive,43,21,5.72328767123288,5.18275154004107,NA
+Supp_Treatment_OS_withinCluster_3x3,OS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Non-Intensive,Non-Intensive,38,19,4.34794520547945,3.07671232876712,NA
+Supp_Treatment_OS_withinCluster_3x3,OS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Untreated,Untreated,599,202,5.96438356164384,5.33972602739726,7.17534246575342
+Supp_Treatment_OS_withinCluster_3x3,OS,TP53-complex,TreatmentGroup,group=Intensive,Intensive,341,315,0.536618754277892,0.470910335386721,0.657534247
+Supp_Treatment_OS_withinCluster_3x3,OS,TP53-complex,TreatmentGroup,group=Non-Intensive,Non-Intensive,84,67,1.005479452,0.868493150684931,1.2986301369863
+Supp_Treatment_OS_withinCluster_3x3,OS,TP53-complex,TreatmentGroup,group=Untreated,Untreated,99,77,0.608219178082192,0.457534246575342,0.857534246575342
+Supp_Treatment_OS_withinCluster_3x3,OS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Intensive,Intensive,48,30,3.394520548,1.92054794520548,6.66027397260274
+Supp_Treatment_OS_withinCluster_3x3,OS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Non-Intensive,Non-Intensive,54,44,1.68493150684932,1.46575342465753,2.50958904109589
+Supp_Treatment_OS_withinCluster_3x3,OS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Untreated,Untreated,144,76,1.68219178082192,1.55068493150685,2.26575342465753
+Supp_Treatment_OS_withinCluster_3x3,OS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Intensive,Intensive,38,16,8.8186173853525,2.98356164383562,NA
+Supp_Treatment_OS_withinCluster_3x3,OS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Non-Intensive,Non-Intensive,38,28,3.46575342465753,2.13698630136986,6.7041095890411
+Supp_Treatment_OS_withinCluster_3x3,OS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Untreated,Untreated,239,73,6.91232876712329,5.35890410958904,NA
+Supp_Treatment_OS_withinCluster_3x3,OS,oligomutated MDS/AML,TreatmentGroup,group=Intensive,Intensive,381,211,3.03835616438356,2.39288158795346,4.4517453798768
+Supp_Treatment_OS_withinCluster_3x3,OS,oligomutated MDS/AML,TreatmentGroup,group=Non-Intensive,Non-Intensive,99,62,2.31232876712329,1.47397260273973,3.53424657534247
+Supp_Treatment_OS_withinCluster_3x3,OS,oligomutated MDS/AML,TreatmentGroup,group=Untreated,Untreated,290,119,4.20821917808219,2.87671232876712,5.46575342465753
+Supp_Treatment_PFS_withinCluster_3x3,PFS,RUNX1/BCOR high-blast,TreatmentGroup,group=Intensive,Intensive,30,9,NA,2.33972602739726,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,RUNX1/BCOR high-blast,TreatmentGroup,group=Non-Intensive,Non-Intensive,47,20,1.84109589041096,1.32602739726027,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,RUNX1/BCOR high-blast,TreatmentGroup,group=Untreated,Untreated,103,24,2.92602739726027,2.23835616438356,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Intensive,Intensive,31,8,NA,6.54520547945206,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Non-Intensive,Non-Intensive,38,4,NA,NA,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,SF3B1-dominant low-blast MDS,TreatmentGroup,group=Untreated,Untreated,599,13,NA,NA,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,TP53-complex,TreatmentGroup,group=Intensive,Intensive,37,10,NA,1.19452054794521,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,TP53-complex,TreatmentGroup,group=Non-Intensive,Non-Intensive,84,29,1.8958904109589,1.24657534246575,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,TP53-complex,TreatmentGroup,group=Untreated,Untreated,99,31,4.36712328767123,0.676712328767123,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Intensive,Intensive,27,9,4.98630136986301,2.6958904109589,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Non-Intensive,Non-Intensive,54,25,2.55068493150685,1.55616438356164,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,U2AF1/ASXL1 dysplastic,TreatmentGroup,group=Untreated,Untreated,144,26,4.46849315068493,4.12054794520548,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Intensive,Intensive,23,4,NA,NA,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Non-Intensive,Non-Intensive,38,16,5.00547945205479,4.00547945205479,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,low-blast myelodysplastic/CMML-like,TreatmentGroup,group=Untreated,Untreated,239,9,NA,8.93972602739726,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,oligomutated MDS/AML,TreatmentGroup,group=Intensive,Intensive,109,31,NA,NA,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,oligomutated MDS/AML,TreatmentGroup,group=Non-Intensive,Non-Intensive,99,35,3.46027397260274,2.34246575342466,NA
+Supp_Treatment_PFS_withinCluster_3x3,PFS,oligomutated MDS/AML,TreatmentGroup,group=Untreated,Untreated,290,27,NA,NA,NA
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=NPM1-mutant AML,NPM1-mutant AML,1145,645,2.75616438356164,2.18082191780822,3.84120465434634
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=RUNX1/BCOR high-blast,RUNX1/BCOR high-blast,471,329,1.46575342465753,1.317808219,1.68767123287671
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=SF3B1-dominant low-blast MDS,SF3B1-dominant low-blast MDS,1189,389,6.15583333333333,5.72328767123288,6.87671232876712
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=TP53-complex,TP53-complex,613,518,0.632876712,0.555783709787817,0.715068493150685
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=U2AF1/ASXL1 dysplastic,U2AF1/ASXL1 dysplastic,359,209,1.88219178082192,1.65205479452055,2.24657534246575
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=low-blast myelodysplastic/CMML-like,low-blast myelodysplastic/CMML-like,510,174,6.66575342465753,5.34794520547945,9.21833333333333
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=oligomutated MDS/AML,oligomutated MDS/AML,1071,519,3.38356164383562,2.96986301369863,4.16666666666667
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=rearrangement-defined AML,rearrangement-defined AML,870,435,4.931506849,3.66666666666667,7.205479452
+paper_tables_cluster_OS,OS,All classes,ClusterPlot,ClusterPlot=spliceosome–chromatin myelodysplasia-related,spliceosome–chromatin myelodysplasia-related,912,669,1.26575342465753,1.14442162902122,1.40177960301164

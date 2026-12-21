@@ -1,0 +1,46 @@
+"config","class","class_name","n_published","n_refit","jaccard"
+"LOCO_Tazi",1,"fusion-enriched AML",799,2131,0.319225574065736
+"LOCO_Tazi",2,"TET2-dominant low-blast",15,32,0.0444444444444444
+"LOCO_Tazi",3,"spliceosome–chromatin myelodysplasia-related",800,78,0.0185614849187935
+"LOCO_Tazi",4,"U2AF1/ASXL1 dysplastic",21,109,0.160714285714286
+"LOCO_Tazi",5,"NPM1-mutant AML",1129,598,0.203484320557491
+"LOCO_Tazi",6,"SF3B1-dominant low-blast MDS",12,7,0.117647058823529
+"LOCO_Tazi",7,"TP53-complex",304,243,0.672782874617737
+"LOCO_Tazi",8,"oligomutated MDS/AML",272,54,0.0830564784053156
+"LOCO_Tazi",9,"SRSF2-dominant",190,290,0.411764705882353
+"LOCO_IWGPM",1,"fusion-enriched AML",3,3,0.5
+"LOCO_IWGPM",2,"TET2-dominant low-blast",317,0,0
+"LOCO_IWGPM",3,"spliceosome–chromatin myelodysplasia-related",24,60,0.0769230769230769
+"LOCO_IWGPM",4,"U2AF1/ASXL1 dysplastic",238,55,0.0353356890459364
+"LOCO_IWGPM",5,"NPM1-mutant AML",10,20,0.5
+"LOCO_IWGPM",6,"SF3B1-dominant low-blast MDS",727,1042,0.542284219703575
+"LOCO_IWGPM",7,"TP53-complex",235,151,0.601659751037344
+"LOCO_IWGPM",8,"oligomutated MDS/AML",540,331,0.253237410071942
+"LOCO_IWGPM",9,"SRSF2-dominant",187,619,0.275316455696203
+"LOCO_Kewan",1,"fusion-enriched AML",68,40,0.5
+"LOCO_Kewan",2,"TET2-dominant low-blast",188,55,0.0125
+"LOCO_Kewan",3,"spliceosome–chromatin myelodysplasia-related",89,71,0.415929203539823
+"LOCO_Kewan",4,"U2AF1/ASXL1 dysplastic",104,128,0.705882352941177
+"LOCO_Kewan",5,"NPM1-mutant AML",6,8,0.555555555555556
+"LOCO_Kewan",6,"SF3B1-dominant low-blast MDS",454,589,0.72396694214876
+"LOCO_Kewan",7,"TP53-complex",74,67,0.807692307692308
+"LOCO_Kewan",8,"oligomutated MDS/AML",276,217,0.540625
+"LOCO_Kewan",9,"SRSF2-dominant",98,182,0.346153846153846
+"NOBLAST",1,"fusion-enriched AML",870,811,0.731204943357364
+"NOBLAST",2,"TET2-dominant low-blast",520,561,0.675968992248062
+"NOBLAST",3,"spliceosome–chromatin myelodysplasia-related",913,895,0.358377160030053
+"NOBLAST",4,"U2AF1/ASXL1 dysplastic",363,396,0.642857142857143
+"NOBLAST",5,"NPM1-mutant AML",1145,1239,0.878644602048857
+"NOBLAST",6,"SF3B1-dominant low-blast MDS",1193,1184,0.726216412490922
+"NOBLAST",7,"TP53-complex",613,566,0.859621451104101
+"NOBLAST",8,"oligomutated MDS/AML",1088,955,0.487982520029133
+"NOBLAST",9,"SRSF2-dominant",475,573,0.645211930926217
+"REPRO",1,"fusion-enriched AML",870,868,0.970521541950113
+"REPRO",2,"TET2-dominant low-blast",520,525,0.949626865671642
+"REPRO",3,"spliceosome–chromatin myelodysplasia-related",913,922,0.950053134962806
+"REPRO",4,"U2AF1/ASXL1 dysplastic",363,361,0.97275204359673
+"REPRO",5,"NPM1-mutant AML",1145,1149,0.996518711923412
+"REPRO",6,"SF3B1-dominant low-blast MDS",1193,1195,0.986688851913478
+"REPRO",7,"TP53-complex",613,617,0.968
+"REPRO",8,"oligomutated MDS/AML",1088,1083,0.957619477006312
+"REPRO",9,"SRSF2-dominant",475,460,0.956066945606695

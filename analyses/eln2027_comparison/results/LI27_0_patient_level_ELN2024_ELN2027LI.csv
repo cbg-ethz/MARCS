@@ -1,0 +1,353 @@
+"ID","MARCS","MARCS_display","WHO22s","use_eln2024","ELN24cat","ELN27cat","ELN27_reason","AGE","OS_YEARS","OS_STATUS"
+"PD14868a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.7125256673511,0.191649555099247,1
+"PD14871a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.6577686516085,0.37782340862423,1
+"PD14873a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,71.7809719370294,0.550308008213552,1
+"PD14874a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.0143737166324,0.20807665982204,1
+"PD14875a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.7953456536619,1.58795345653662,1
+"PD14877c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,84.104038329911,0.0657084188911704,1
+"PD14879a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",76.5010266940452,0.112251882272416,1
+"PD14881a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.135523613963,1.13347022587269,1
+"PD14882c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,90.7652292950034,0.054757015742642,1
+"PD14883a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.7166324435318,0.0219028062970568,1
+"PD14884a","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.1984941820671,1.2539356605065,1
+"PD14885a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,74.7405886379192,0.0301163586584531,1
+"PD14888a","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",74.8199863107461,0.728268309377139,1
+"PD14893c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,85.4729637234771,1.19917864476386,1
+"PD14898c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.8309377138946,0.082135523613963,1
+"PD14900a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.5728952772074,0.240930869267625,1
+"PD14902a","rearrangement-defined AML","fusion-enriched AML","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.7125256673511,0.449007529089665,1
+"PD14903a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,84.3148528405202,0.112251882272416,1
+"PD14905a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.0102669404517,0.314852840520192,1
+"PD14908a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",77.9192334017796,0.0684462696783025,1
+"PD14916c","NPM1-mutant AML","NPM1-mutant AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.4544832306639,1.09240246406571,1
+"PD14919a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",74.5790554414784,1.77960301163587,1
+"PD14923a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,68.4052019164956,0.0219028062970568,1
+"PD14924a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,78.8254620123203,0.42984257357974,1
+"PD14925a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.766598220397,0.262833675564682,1
+"PD14927a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,69.5824777549624,0.26009582477755,1
+"PD14928a","rearrangement-defined AML","fusion-enriched AML","AML-RUNX1::RUNX1T1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.3039014373717,0.303901437371663,1
+"PD14931a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72,0.0657084188911704,1
+"PD14932a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,54.4613278576318,0.10403832991102,1
+"PD14933c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.435318275154,0.531143052703628,1
+"PD14937c","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",80.1341546885695,0.451745379876797,1
+"PD14940a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",71.1375770020534,0.243668720054757,1
+"PD14943a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.9219712525667,0.301163586584531,1
+"PD14949a","rearrangement-defined AML","fusion-enriched AML","AML-RUNX1::RUNX1T1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.1067761806981,0.0492813141683778,1
+"PD14952a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,70.3518138261465,0.402464065708419,1
+"PD14954c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,71.356605065024,1.21286789869952,1
+"PD14955c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",79.8193018480493,0.0164271047227926,1
+"PD14973c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",67.7289527720739,0.810403832991102,1
+"PD14975a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,71.5400410677618,0.188911704312115,1
+"PD14978a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.8015058179329,0.15605749486653,1
+"PD14996a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.974674880219,0.629705681040383,1
+"PD15001a","rearrangement-defined AML","fusion-enriched AML","AML-RUNX1::RUNX1T1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,66.1848049281314,0.851471594798084,1
+"PD15005a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",83.0554414784394,0.271047227926078,1
+"PD15010c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,83.8412046543463,0.257357973990418,1
+"PD15014a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",69.2073921971253,0.0739219712525667,1
+"PD15017c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.0492813141684,0.339493497604381,1
+"PD15022a","SF3B1-dominant low-blast MDS","SF3B1-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.5639972621492,0.517453798767967,1
+"PD15053a","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",80.6461327857632,0.0438056125941136,1
+"PD15071a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,71.8603696098563,0.621492128678987,1
+"PD15073c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",71.3894592744695,0.624229979466119,1
+"PD15075a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,66.8281998631075,0.438056125941136,1
+"PD15088a","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,66.2313483915127,0.0985626283367557,1
+"PD15092c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.9247091033539,0.243668720054757,1
+"PD15098a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.5462012320329,0.0848733744010951,1
+"PD15100c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,69.7385352498289,0.153319644079398,1
+"PD15106a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,62.2861054072553,2.507871321013,1
+"PD15111a","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",83.0554414784394,0.416153319644079,1
+"PD15114a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.1806981519507,1.33607118412047,1
+"PD15130a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.9383983572895,0.53388090349076,1
+"PD15132a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",84.2518822724162,0.265571526351814,1
+"PD15141a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",74.4175222450376,0.219028062970568,1
+"PD15143a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.3086926762491,0.835044490075291,1
+"PD15154a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.4182067077344,0.465434633812457,1
+"PD15156a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,83.2032854209446,0.65160848733744,1
+"PD15159a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.9582477754962,0.314852840520192,1
+"PD15163a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,82.9158110882957,0.202600958247775,1
+"PD15166a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.9952087611225,0.0766598220396988,1
+"PD15171c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,83.1622176591376,0.0739219712525667,1
+"PD15173a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,62.0862422997947,0.298425735797399,1
+"PD15174a","TP53-complex","TP53-complex","AML-MECOM",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,70.8418891170431,0.240930869267625,1
+"PD15175a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",73.7056810403833,0.11772758384668,1
+"PD15179a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.5044490075291,1.56878850102669,1
+"PD15180c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.2450376454483,1.36892539356605,1
+"PD15181a","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.4161533196441,0.0438056125941136,1
+"PD15183c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.1060917180014,0.134154688569473,1
+"PD15184a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.113620807666,0.569472963723477,1
+"PD15186a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,81.1252566735113,0.323066392881588,1
+"PD15187a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.9623545516769,0.0602327173169062,1
+"PD15189a","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.409993155373,0.306639288158795,1
+"PD15190a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,64.7638603696099,0.369609856262834,1
+"PD15194c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,78.3983572895277,0.175222450376454,1
+"PD15198a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.5701574264203,0.26009582477755,1
+"PD15201a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.757015742642,0.292950034223135,1
+"PD15202c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.3422313483915,1.58795345653662,1
+"PD15203a","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.1930184804928,0.761122518822724,1
+"PD15205a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.7063655030801,0.054757015742642,1
+"PD15206c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,80.788501026694,0.0109514031485284,1
+"PD15207a","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.5995893223819,0.202600958247775,1
+"PD15209a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,77.4045174537988,0.0164271047227926,1
+"PD15211a","U2AF1/ASXL1 dysplastic","ASXL1-dysplastic","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.4401095140315,0.454483230663929,1
+"PD15213a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.2251882272416,1.47022587268994,1
+"PD15217a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.5585215605749,0.216290212183436,1
+"PD15218a","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,66.880219028063,2.85557837097878,1
+"PD15219a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.3258042436687,0.183436002737851,1
+"PD15224a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,74.2696783025325,1.99863107460643,1
+"PD15226c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,74.943189596167,1.44284736481862,1
+"PD15228a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,66.8035592060233,0.301163586584531,1
+"PD15229c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,67.5893223819302,0.799452429842574,1
+"PD15230a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.8637919233402,0.106776180698152,1
+"PD15231c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.7330595482546,1.29500342231348,1
+"PD15237a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.419575633128,0.0574948665297741,1
+"PD15239a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",77.2621492128679,0.235455167693361,1
+"PD15241c","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.9206023271732,0.0438056125941136,1
+"PD15245a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.82340862423,0.68993839835729,1
+"PD15246a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,68.9856262833676,0.0301163586584531,1
+"PD15247a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.3422313483915,1.51676933607118,1
+"PD15249c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,73.0075290896646,0.676249144421629,1
+"PD15251a","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.5571526351814,2.19849418206708,1
+"PD15253a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.3559206023272,0.706365503080082,1
+"PD15256a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.7611225188227,0.342231348391513,1
+"PD15257a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,75.5619438740589,0.594113620807666,1
+"PD15259a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,71.1978097193703,0.0410677618069815,1
+"PD15262a","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",81.3853524982888,0.123203285420945,1
+"PD15265a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.7426420260096,0.150581793292266,1
+"PD15266a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",69.7905544147844,0.158795345653662,1
+"PD15270c","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.9192334017796,0.0219028062970568,1
+"PD15271a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.5058179329227,0.249144421629021,1
+"PD15280a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.8733744010951,0.0219028062970568,1
+"PD15281a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,83.5373032169747,1.21286789869952,1
+"PD15289c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.9644079397673,0.0109514031485284,1
+"PD15292c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,83.1841204654346,0.870636550308008,1
+"PD15294a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",65.9712525667351,1.63997262149213,1
+"PD15297a","TP53-complex","TP53-complex","Not assessable",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.6680355920602,0.323066392881588,1
+"PD15305a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,71.419575633128,0.0711841204654346,1
+"PD15306c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,75.1348391512663,0.0465434633812457,1
+"PD15309c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,67.2799452429843,0.0657084188911704,1
+"PD15310a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.555099247091,0.438056125941136,1
+"PD15312c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.870636550308,0.0574948665297741,1
+"PD15316a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.3340177960301,0.364134154688569,1
+"PD15318c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.1129363449692,1.65366187542779,1
+"PD15319c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.6488706365503,0.421629021218344,1
+"PD15328a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",74.9787816563997,0.750171115674196,1
+"PD15329a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,82.425735797399,0.314852840520192,1
+"PD15332c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.0102669404517,0.114989733059548,1
+"PD15333a","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.9575633127995,0.136892539356605,1
+"PD15336a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,72.3011635865845,0.139630390143737,1
+"PD15339a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,77.1362080766598,0.673511293634497,1
+"PD15340a","NPM1-mutant AML","NPM1-mutant AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,83.5044490075291,1.00752908966461,1
+"PD15341c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,68.2381930184805,0.848733744010951,1
+"PD15342c","rearrangement-defined AML","fusion-enriched AML","AML-KMT2A",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",67.2169746748802,0.0903490759753593,1
+"PD15357c","rearrangement-defined AML","fusion-enriched AML","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.3867214236824,1.40999315537303,1
+"PD15367a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,75.4058863791923,1.71937029431896,1
+"PD15373a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",82.2012320328542,0.31211498973306,1
+"PD15395c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,88.7967145790554,0.219028062970568,1
+"PD15403a","low-blast myelodysplastic/CMML-like","TET2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",83.1622176591376,0.11772758384668,1
+"PD15407a","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_favorable",NA,78.1930184804928,1.47843942505133,1
+"PD15424a","NPM1-mutant AML","NPM1-mutant AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,70.7460643394935,0.213552361396304,1
+"PD15426a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,68.807665982204,1.03490759753593,1
+"PD15443a","SF3B1-dominant low-blast MDS","SF3B1-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",83.8877481177276,0.0465434633812457,1
+"PD15444c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,76.3750855578371,0.0657084188911704,1
+"PD15445c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,75.3018480492813,0.87337440109514,1
+"PD15446a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",91.0746064339494,0.369609856262834,1
+"PD15448a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.4298425735797,0.618754277891855,1
+"PD15454a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,77.8726899383984,0.616016427104723,1
+"PD15455c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,76.7145790554415,0.941820670773443,1
+"PD15461c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.4093086926762,1.14168377823409,1
+"PD15463c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,68.788501026694,0.199863107460643,1
+"PD15480a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.2772073921971,0.939082819986311,1
+"PD15485c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.0403832991102,0.0985626283367557,1
+"PD15497a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,75.3292265571526,0.20807665982204,1
+"PD15498c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,64.5667351129363,0.284736481861739,1
+"PD15505a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,66.3271731690623,0.364134154688569,1
+"PD15511a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,75.2936344969199,0.265571526351814,1
+"PD15525a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,84.9472963723477,2.09719370294319,1
+"PD19638a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,87.4469541409993,0.0492813141683778,1
+"PD19640a","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,65.4647501711157,0.232717316906229,1
+"PD19642c","U2AF1/ASXL1 dysplastic","ASXL1-dysplastic","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.6714579055441,0.0876112251882272,1
+"PD19643c","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.35318275154,4.16427104722793,0
+"PD19644a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.6064339493498,0.766598220396988,1
+"PD19645c","low-blast myelodysplastic/CMML-like","TET2-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.684462696783,2.46680355920602,1
+"PD19646a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.2511978097194,0.240930869267625,1
+"PD19647a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,74.9650924024641,0.109514031485284,1
+"PD19648a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,78.3600273785079,1.11978097193703,1
+"PD19650c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.9028062970568,0.0109514031485284,1
+"PD19651a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",81.4811772758385,0.626967830253251,1
+"PD19652c","TP53-complex","TP53-complex","Not assessable",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",75.3483915126626,0.0438056125941136,1
+"PD19654a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",81.2539356605065,1.39630390143737,1
+"PD19655a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",77.741273100616,0.254620123203285,1
+"PD19656a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.3456536618754,0.657084188911704,1
+"PD19657c","rearrangement-defined AML","fusion-enriched AML","AML-CBFB::MYH11",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.5051334702259,1.07597535934292,1
+"PD19658a","oligomutated MDS/AML","oligomutated","AML-CBFB::MYH11",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",73.1635865845311,4.16700889801506,0
+"PD19659a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MECOM",TRUE,"ELN2024_intermediate","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",76.6078028747433,2.24503764544832,1
+"PD19660a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,71.0581793292266,0.106776180698152,1
+"PD19661a","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.5701574264203,4.04928131416838,1
+"PD19662c","oligomutated MDS/AML","oligomutated","AML-CBFB::MYH11",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.6919917864476,1.492128678987,1
+"PD19663c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,82.0752908966461,0.0219028062970568,1
+"PD19664a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",75.2087611225188,0.16974674880219,1
+"PD19665a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",72.7118412046543,0.416153319644079,1
+"PD19666a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.2375085557837,0.336755646817248,1
+"PD19667a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,75.668720054757,0.158795345653662,1
+"PD19668a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",67.1129363449692,0.0958247775496235,1
+"PD19669a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.8336755646817,0.082135523613963,1
+"PD19670a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,66.735112936345,1.2539356605065,1
+"PD19672c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,66.4202600958248,0.0684462696783025,1
+"PD19673a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,75.6386036960986,0.314852840520192,1
+"PD19674c","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.6132785763176,0.881587953456537,1
+"PD19675a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",76.1615331964408,1.03490759753593,1
+"PD19676a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",71.9972621492129,0.473648186173854,1
+"PD19677a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.8637919233402,0.0985626283367557,1
+"PD19678c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.6167008898015,0.0958247775496235,1
+"PD19679a","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.4873374401095,2.94592744695414,1
+"PD19681a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.1013004791239,1.26762491444216,1
+"PD19986a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.3463381245722,0.210814510609172,1
+"PD19987a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.8179329226557,0.42984257357974,1
+"PD19989a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",80.2135523613963,0.186173853524983,1
+"PD19991a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,85.864476386037,4.06297056810404,0
+"PD19993a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,70.2368240930869,0.0246406570841889,1
+"PD19994a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",77.0458590006845,4.91991786447639,0
+"PD19996a","rearrangement-defined AML","fusion-enriched AML","AML-RUNX1::RUNX1T1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.7932922655715,0.457221081451061,1
+"PD19997a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.1464750171116,0.517453798767967,1
+"PD20000a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,84.35318275154,0.0903490759753593,1
+"PD20001c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",81.4893908281999,0.082135523613963,1
+"PD20002a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.5290896646133,0.514715947980835,1
+"PD20003a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.2525667351129,0.188911704312115,1
+"PD20004a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.1526351813826,0.249144421629021,1
+"PD20006a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,85.8672142368241,0.153319644079398,1
+"PD20007c","NPM1-mutant AML","NPM1-mutant AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.45106091718,0.4435318275154,1
+"PD20008a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",68.7008898015058,0.153319644079398,1
+"PD20009a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,85.4537987679671,0.917180013689254,1
+"PD20011c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.6262833675565,0.153319644079398,1
+"PD20012a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.1190965092403,0.145106091718001,1
+"PD20013a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.3997262149213,0.054757015742642,1
+"PD20015a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72,0.769336071184121,1
+"PD20016a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.1916495550992,0.0684462696783025,1
+"PD20017a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,81.0650239561944,0.0520191649555099,1
+"PD20019a","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.0150581793292,0.936344969199179,1
+"PD20020c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,68.8104038329911,0.0383299110198494,1
+"PD20022a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-DD",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.5694729637235,0.027378507871321,1
+"PD20023c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,80.2573579739904,0.109514031485284,1
+"PD20026c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.8884325804244,1.53867214236824,1
+"PD20027c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,71.5811088295688,0.791238877481177,1
+"PD20028a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.429158110883,0.120465434633812,1
+"PD20320a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,74.6502395619439,0.229979466119097,1
+"PD20329a","rearrangement-defined AML","fusion-enriched AML","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.7809719370294,0.561259411362081,1
+"PD20330a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",75.7070499657769,0.763860369609856,1
+"PD23334c","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,79.9151266255989,0.522929500342231,1
+"PD23335a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",74.6611909650924,1.18822724161533,1
+"PD25473c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,85.7604380561259,0.0328542094455852,1
+"PD25475c","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,74.3326488706365,0.706365503080082,1
+"PD25477a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.9849418206708,0.399726214921287,1
+"PD25480a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.3901437371663,0.607802874743327,1
+"PD25481c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,77.7029431895962,4.17522245037645,0
+"PD25482c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.8336755646817,4.13141683778234,0
+"PD25484c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,74.0780287474333,0.229979466119097,1
+"PD25486a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,73.8726899383984,0.054757015742642,1
+"PD25488c","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,75.3976728268309,1.06228610540726,1
+"PD25489c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",75.9151266255989,1.57426420260096,1
+"PD25490a","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",82.1054072553046,3.32101300479124,1
+"PD25492c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.6488706365503,0.971937029431896,1
+"PD25493a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.8028747433265,1.89459274469541,1
+"PD25494c","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,74.4859685147159,2.13552361396304,1
+"PD25496a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.2265571526352,2.09445585215606,1
+"PD25498a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",71.2306639288159,0.454483230663929,1
+"PD25499a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,67.4332648870637,0.246406570841889,1
+"PD25501a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,79.5044490075291,0.383299110198494,1
+"PD25502c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,76.3148528405202,0.492813141683778,1
+"PD25503c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,81.4318959616701,1.05681040383299,1
+"PD25504c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,73.9986310746064,0.114989733059548,1
+"PD25505a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.4620123203285,0.109514031485284,1
+"PD25506a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,78.2231348391513,0.479123887748118,1
+"PD25507a","rearrangement-defined AML","fusion-enriched AML","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.7515400410678,2.97878165639973,1
+"PD25509c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,83.5482546201232,0.243668720054757,1
+"PD25510a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,77.2265571526352,0.188911704312115,1
+"PD25512c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.6221765913758,0.736481861738535,1
+"PD25513a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,77.2128678986995,0.0903490759753593,1
+"PD25515a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.1943874058864,3.86310746064339,1
+"PD25517a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",73.555099247091,0.91170431211499,1
+"PD25519c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.5886379192334,0.265571526351814,1
+"PD25520a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",80.9801505817933,0.996577686516085,1
+"PD25521a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.5859000684463,0.314852840520192,1
+"PD25524c","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_favorable",NA,73.9164955509925,1.40177960301164,1
+"PD25525a","rearrangement-defined AML","fusion-enriched AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.6796714579055,2.36002737850787,1
+"PD25526a","TP53-complex","TP53-complex","Not assessable",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,75.6741957563313,0.197125256673511,1
+"PD25528a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",66.9541409993155,0.501026694045175,1
+"PD25533c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,85.3086926762491,0.177960301163587,1
+"PD25534c","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_favorable",NA,76.7118412046543,2.89664613278576,1
+"PD25535c","rearrangement-defined AML","fusion-enriched AML","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",68.1232032854209,0.334017796030116,1
+"PD25536a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.4318959616701,0.287474332648871,1
+"PD25537a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,78.6721423682409,0.952772073921971,1
+"PD25538c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",76.041067761807,1.53867214236824,1
+"PD25539a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",78.8336755646817,2.0041067761807,1
+"PD25540a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,69.782340862423,0.479123887748118,1
+"PD25541a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.6516084873374,0.835044490075291,1
+"PD25542a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,67.9452429842574,0.388774811772758,1
+"PD25543a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.4900752908966,0.191649555099247,1
+"PD25544a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,67.917864476386,0.583162217659138,1
+"PD25548a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,81.7850787132101,0.164271047227926,1
+"PD25549c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",70.1190965092403,2.72416153319644,1
+"PD25550a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,74.0917180013689,0.602327173169062,1
+"PD25552c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.0958247775496,0.0930869267624914,1
+"PD25553c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.766598220397,0.388774811772758,1
+"PD25555a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.3709787816564,1.96303901437372,1
+"PD25558a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,79.9972621492129,0.0793976728268309,1
+"PD25559a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,78.8774811772758,0.438056125941136,1
+"PD25560a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",72.4517453798768,3.3347022587269,0
+"PD25561a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,76.8377823408624,1.73305954825462,1
+"PD25562a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,79.5427789185489,0.629705681040383,1
+"PD25563c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",77.1526351813826,0.303901437371663,1
+"PD25564c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,79.0280629705681,0.112251882272416,1
+"PD25565a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.7693360711841,1.25941136208077,1
+"PD25566a","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,80.8624229979466,0.054757015742642,1
+"PD25567c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,79.9945242984257,0.451745379876797,1
+"PD25568c","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",69.741273100616,0.706365503080082,1
+"PD25569c","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",78.7214236824093,0.0574948665297741,1
+"PD25570a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,86.4394250513347,0.966461327857632,1
+"PD25571a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",74.0041067761807,0.147843942505133,1
+"PD25573a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,78.9185489390828,0.813141683778234,1
+"PD25574c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","NPM1/IDH2 with PTPN11 (now intermediate)",82.5133470225873,0.246406570841889,1
+"PD25575c","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,72.4024640657084,0.246406570841889,1
+"PD25576c","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.1581108829569,0.197125256673511,1
+"PD25577c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",75.1813826146475,1.77138945927447,1
+"PD25578c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,78.9541409993155,0.328542094455852,1
+"PD25579a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,65.6810403832991,0.668035592060233,1
+"PD25580a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.0732375085558,0.331279945242984,1
+"PD25583a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,69.8398357289528,0.741957563312799,1
+"PD25587c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.476386036961,3.37029431895962,0
+"PD25588a","oligomutated MDS/AML","oligomutated","AML-DD",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",71.9780971937029,3.14031485284052,1
+"PD25589a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",82.2231348391513,0.632443531827515,1
+"PD25591a","TP53-complex","TP53-complex","Not assessable",FALSE,"ELN2024_adverse","ELN2027LI_adverse",NA,83.7837097878166,0.566735112936345,1
+"PD25592c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",69.2511978097194,0.717316906228611,1
+"PD25593a","oligomutated MDS/AML","oligomutated","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",63.3483915126626,3.2662559890486,1
+"PD25594a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.0670773442847,0.0766598220396988,1
+"PD25595a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,78.8939082819986,0.114989733059548,1
+"PD25596a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,72.5612594113621,0.120465434633812,1
+"PD25597a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,74.7022587268994,1.73579739904175,1
+"PD25598c","oligomutated MDS/AML","oligomutated","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,83.1074606433949,0.0629705681040383,1
+"PD25599a","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,82.2313483915127,0.862422997946612,1
+"PD25601c","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",86.1026694045175,0.054757015742642,1
+"PD25602a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",69.0924024640657,0.150581793292266,1
+"PD25604c","oligomutated MDS/AML","oligomutated","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",73.6865160848734,0.0465434633812457,1
+"PD25606c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","IDH1 without NPM1/IDH2 (favourable only with ivosidenib)",80.0876112251882,0.131416837782341,1
+"PD25607c","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",79.8001368925394,0.112251882272416,1
+"PD25608a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,80.9062286105407,0.0328542094455852,1
+"PD25609c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,78.4969199178645,2.35181382614648,1
+"PD25610c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,76.6351813826146,3.0280629705681,0
+"PD25611a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",85.3716632443532,0.818617385352498,1
+"PD25612c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,70.798083504449,0.26009582477755,1
+"PD25613a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,72.2026009582478,0.0465434633812457,1
+"PD25614c","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,82.5927446954141,0.0410677618069815,1
+"PD25615a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",75.2306639288159,0.63791923340178,1
+"PD25616a","RUNX1/BCOR high-blast","SRSF2-dominant","AML-MR",TRUE,"ELN2024_intermediate","ELN2027LI_adverse","complex karyotype or MECOM (now adverse)",72.5338809034908,0.172484599589322,1
+"PD25617a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,74.9541409993155,0.177960301163587,1
+"PD25618c","rearrangement-defined AML","fusion-enriched AML","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",84.3750855578371,0.109514031485284,1
+"PD25620c","rearrangement-defined AML","fusion-enriched AML","AML-CEBPA",TRUE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",79.895961670089,0.317590691307324,1
+"PD25621a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,73.990417522245,2.62833675564682,1
+"PD25622a","spliceosome–chromatin myelodysplasia-related","secondary-type AML","AML-MR",TRUE,"ELN2024_favorable","ELN2027LI_favorable",NA,73.8918548939083,0.0520191649555099,1
+"PD25623a","NPM1-mutant AML","NPM1-mutant AML","AML-NPM1",TRUE,"ELN2024_intermediate","ELN2027LI_intermediate",NA,73.990417522245,0.462696783025325,1
+"PD25624c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.4709103353867,1.16632443531828,1
+"PD25625a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,71.315537303217,0.320328542094456,1
+"PD25626c","RUNX1/BCOR high-blast","SRSF2-dominant","Not assessable",FALSE,"ELN2024_favorable","ELN2027LI_intermediate","no NPM1/IDH2 mutation (other subgroups now intermediate)",80.7912388774812,1.44010951403149,1
+"PD25627a","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,76.8788501026694,0.0739219712525667,1
+"PD25629c","TP53-complex","TP53-complex","AML-MR",TRUE,"ELN2024_adverse","ELN2027LI_adverse",NA,81.5523613963039,0.413415468856947,1

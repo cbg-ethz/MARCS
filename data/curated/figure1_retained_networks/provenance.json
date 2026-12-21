@@ -1,0 +1,52 @@
+{
+  "source": "Original frozen Figure1.pdf before readability edits",
+  "retained_edges_only": true,
+  "direction_and_edge_posteriors_not_reconstructed": true,
+  "panels": [
+    {
+      "panel": 1,
+      "nodes": 12,
+      "edges": 7
+    },
+    {
+      "panel": 2,
+      "nodes": 17,
+      "edges": 14
+    },
+    {
+      "panel": 3,
+      "nodes": 29,
+      "edges": 32
+    },
+    {
+      "panel": 4,
+      "nodes": 16,
+      "edges": 11
+    },
+    {
+      "panel": 5,
+      "nodes": 17,
+      "edges": 18
+    },
+    {
+      "panel": 6,
+      "nodes": 16,
+      "edges": 15
+    },
+    {
+      "panel": 7,
+      "nodes": 22,
+      "edges": 23
+    },
+    {
+      "panel": 8,
+      "nodes": 11,
+      "edges": 7
+    },
+    {
+      "panel": 9,
+      "nodes": 15,
+      "edges": 11
+    }
+  ]
+}

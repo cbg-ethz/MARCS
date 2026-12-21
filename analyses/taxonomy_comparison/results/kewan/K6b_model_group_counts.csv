@@ -1,0 +1,13 @@
+"population","taxonomy","groups_observed","model_groups"
+"Kewan, WHO 2022 MDS (n=1104)","MARCS",8,7
+"Kewan, WHO 2022 MDS (n=1104)","Kewan MC (14)",14,14
+"Kewan, WHO 2022 MDS (n=1104)","Kewan risk groups (5)",5,5
+"Kewan, WHO 2022 MDS (n=1104)","IWG-PM (adapted)",15,13
+"Kewan, all patients (n=1357)","MARCS",9,9
+"Kewan, all patients (n=1357)","Kewan MC (14)",14,14
+"Kewan, all patients (n=1357)","Kewan risk groups (5)",5,5
+"Kewan, all patients (n=1357)","IWG-PM (adapted)",16,14
+"Kewan, WHO 2022 MDS uniquely assignable to IWG-PM without proxies (n=742)","MARCS",8,6
+"Kewan, WHO 2022 MDS uniquely assignable to IWG-PM without proxies (n=742)","Kewan MC (14)",14,9
+"Kewan, WHO 2022 MDS uniquely assignable to IWG-PM without proxies (n=742)","Kewan risk groups (5)",5,5
+"Kewan, WHO 2022 MDS uniquely assignable to IWG-PM without proxies (n=742)","IWG-PM (adapted)",13,10

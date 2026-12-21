@@ -1,0 +1,8 @@
+source_dataset,trt_missing,n,total,pct
+Bernard_IWG-PM_MDS;IPSSM_df_clinical,FALSE,2165,2279,95
+Bernard_IWG-PM_MDS;IPSSM_df_clinical,TRUE,114,2279,5
+CCF,TRUE,1357,1357,100
+IPSSM_df_clinical,TRUE,2,2,100
+PD_unmapped_raw_values,FALSE,1473,1473,100
+Tazi_NCRIUK_AML,FALSE,1717,1717,100
+Tazi_NCRIUK_AML;patients_3scores,FALSE,352,352,100

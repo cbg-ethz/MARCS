@@ -1,0 +1,11 @@
+item,value,pct
+n,870,NA
+"any recurrent fusion/rearrangement feature (t(8;21), inv(16), t(6;9), t(9;11), t(v;11), inv(3), t(9;22))",473,54.4
+fusion feature excluding 11q23 in complex karyotype,464,53.3
+CEBPA biallelic (level 2),105,12.1
+CEBPA any,153,17.6
+neither fusion feature nor CEBPA any,253,29.1
+Kewan members (translocations not measured),68,7.8
+BM blasts >=20%,843,96.9
+"age, median (IQR)",47 (36-59),NA
+"number of drivers (32 genes), median",1,NA

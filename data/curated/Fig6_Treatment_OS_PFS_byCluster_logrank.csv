@@ -1,0 +1,7 @@
+panel,endpoint,treatment,n,clusters_shown,p_logrank_clusters
+OS - Intensive,OS,Intensive,3806,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; NPM1-mutant AML; oligomutated MDS/AML; rearrangement-defined AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,6.583149970191185e-119
+OS - Non-Intensive,OS,Non-Intensive,360,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,3.155136439124068e-15
+OS - Untreated,OS,Untreated,1474,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,1.6507849157657955e-58
+PFS - Intensive,PFS,Intensive,257,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,0.6274126375227905
+PFS - Non-Intensive,PFS,Non-Intensive,360,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,7.468593077109499e-6
+PFS - Untreated,PFS,Untreated,1474,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,2.567827120108702e-56

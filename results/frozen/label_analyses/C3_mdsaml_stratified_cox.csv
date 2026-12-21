@@ -1,0 +1,6 @@
+model,n,events,chisq,df,p
+OS: class | strata(subtype),553,348,NA,7,NA
+OS: class + age + cohort | strata(subtype),553,348,27.189055601465952,7,3.0814866065110067e-4
+OS: class + age + cohort + treatment | strata(subtype),352,245,7.757671970512774,7,0.3544464853049367
+OS: MR-Gen + MR-Cyto only,365,232,23.932320507192344,7,0.0011709811715926916
+OS: TP53 + NOS only,188,116,13.282598919174688,5,0.020869642309937805

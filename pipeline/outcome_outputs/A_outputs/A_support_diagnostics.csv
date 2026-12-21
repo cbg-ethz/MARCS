@@ -1,0 +1,25 @@
+"population","class","n_population","n_class_in_population","age_median","age_q1","age_q3","ipssm_median","ipssm_q1","ipssm_q3","pop_ipssm_median","class_ipssm_p2.5","class_ipssm_p97.5","overlap_fraction","at_risk_5y_in_population","supported","five_year_reportable"
+"lower-risk (VL/L/ML)","TP53-complex",1235,15,68,58,80,-0.8,-1.125,-0.56,-1.03,-0.91,4.723,0.432388663967611,7,FALSE,FALSE
+"lower-risk (VL/L/ML)","SRSF2-myelodysplasia-related",1235,19,74,67,80,-0.52,-0.69,-0.195,-1.03,-0.689,3.069,0.307692307692308,2,FALSE,FALSE
+"lower-risk (VL/L/ML)","U2AF1/ASXL1 dysplastic",1235,40,73,67.75,77.5,-0.38,-0.595,-0.1575,-1.03,-0.75225,3.05175,0.3417004048583,2,FALSE,FALSE
+"lower-risk (VL/L/ML)","oligomutated MDS/AML",1235,267,68,59.5,75,-0.78,-1.235,-0.485,-1.03,-1.839,3.0095,0.907692307692308,43,TRUE,TRUE
+"lower-risk (VL/L/ML)","TET2-dominant low-blast",1235,239,75,68,81,-1.08,-1.435,-0.605,-1.03,-2.274,1.224,0.980566801619433,47,TRUE,TRUE
+"lower-risk (VL/L/ML)","SF3B1-dominant low-blast MDS",1235,655,73,65,80,-1.18,-1.57,-0.765,-1.03,-2.1395,0.58,0.970040485829959,134,TRUE,TRUE
+"higher-risk (MH/H/VH)","TP53-complex",970,220,71,62.75,77,2.67,1.87,3.445,1.225,-0.91,4.723,0.993814432989691,1,TRUE,FALSE
+"higher-risk (MH/H/VH)","SRSF2-myelodysplasia-related",970,164,73,65,79,1.525,0.88,2.02,1.225,-0.689,3.069,0.897938144329897,7,TRUE,FALSE
+"higher-risk (MH/H/VH)","U2AF1/ASXL1 dysplastic",970,194,72,64,78,1.065,0.5825,1.7875,1.225,-0.75225,3.05175,0.895876288659794,6,TRUE,FALSE
+"higher-risk (MH/H/VH)","oligomutated MDS/AML",970,256,67.5,59,76,0.88,0.3875,1.65,1.225,-1.839,3.0095,0.88659793814433,18,TRUE,TRUE
+"higher-risk (MH/H/VH)","TET2-dominant low-blast",970,68,75,67,79,0.55,0.18,0.9575,1.225,-2.274,1.224,0.5,5,FALSE,FALSE
+"higher-risk (MH/H/VH)","SF3B1-dominant low-blast MDS",970,68,74,64,79,0.36,0.16,0.6425,1.225,-2.1395,0.58,0.264948453608247,4,FALSE,FALSE
+"VL+L (sensitivity)","TP53-complex",993,12,63.5,56.75,78.75,-0.91,-1.13,-0.6775,-1.19,-0.91,4.723,0.294058408862034,6,FALSE,FALSE
+"VL+L (sensitivity)","SRSF2-myelodysplasia-related",993,11,74,69.5,79,-0.68,-1.275,-0.6,-1.19,-0.689,3.069,0.138972809667674,1,FALSE,FALSE
+"VL+L (sensitivity)","U2AF1/ASXL1 dysplastic",993,13,75,68,80,-0.74,-0.96,-0.61,-1.19,-0.75225,3.05175,0.181268882175227,2,FALSE,FALSE
+"VL+L (sensitivity)","oligomutated MDS/AML",993,199,67,58,74,-0.97,-1.37,-0.68,-1.19,-1.839,3.0095,0.885196374622356,34,TRUE,TRUE
+"VL+L (sensitivity)","TET2-dominant low-blast",993,192,75,68,81,-1.19,-1.5525,-0.9175,-1.19,-2.274,1.224,0.97583081570997,40,TRUE,TRUE
+"VL+L (sensitivity)","SF3B1-dominant low-blast MDS",993,566,73,65,80,-1.285,-1.64,-0.9425,-1.19,-2.1395,0.58,0.962739174219537,124,TRUE,TRUE
+"H+VH (sensitivity)","TP53-complex",736,210,71,62.25,77,2.72,1.995,3.495,1.66,-0.91,4.723,0.991847826086957,1,TRUE,FALSE
+"H+VH (sensitivity)","SRSF2-myelodysplasia-related",736,148,74,65.75,80,1.615,1.0125,2.075,1.66,-0.689,3.069,0.865489130434783,6,TRUE,FALSE
+"H+VH (sensitivity)","U2AF1/ASXL1 dysplastic",736,154,73,64.25,78,1.33,0.8925,1.9625,1.66,-0.75225,3.05175,0.862771739130435,3,TRUE,FALSE
+"H+VH (sensitivity)","oligomutated MDS/AML",736,166,67,59,76.75,1.41,0.9075,2.06,1.66,-1.839,3.0095,0.85054347826087,7,TRUE,FALSE
+"H+VH (sensitivity)","TET2-dominant low-blast",736,35,75,69.5,78,0.95,0.745,1.21,1.66,-2.274,1.224,0.341032608695652,1,FALSE,FALSE
+"H+VH (sensitivity)","SF3B1-dominant low-blast MDS",736,23,74,66.5,79,0.94,0.655,1.18,1.66,-2.1395,0.58,0.03125,0,FALSE,FALSE

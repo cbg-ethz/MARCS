@@ -1,0 +1,10 @@
+strata,median
+ClusterPlot=TP53-complex,0.632876712
+ClusterPlot=RUNX1/BCOR high-blast,1.46575342465753
+ClusterPlot=spliceosome–chromatin myelodysplasia-related,1.26575342465753
+ClusterPlot=U2AF1/ASXL1 dysplastic,1.88219178082192
+ClusterPlot=NPM1-mutant AML,2.75616438356164
+ClusterPlot=oligomutated MDS/AML,3.38356164383562
+ClusterPlot=rearrangement-defined AML,4.931506849
+ClusterPlot=low-blast myelodysplastic/CMML-like,6.66575342465753
+ClusterPlot=SF3B1-dominant low-blast MDS,6.15583333333333

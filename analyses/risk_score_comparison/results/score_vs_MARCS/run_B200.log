@@ -1,0 +1,31 @@
+M1     IWG-PM cohort, OS                                            n=2241 events=1086 models=40
+M2     IWG-PM cohort, leukaemia-free survival                       n=2241 events=1143 models=40
+M3     Kewan cohort, all, OS                                        n=1357 events=535 models=40
+M4     Kewan cohort, WHO 2022 MDS, OS                               n=1104 events=385 models=40
+M5     Pooled IPSS-M-scored (IWG-PM + Kewan), OS                    n=3598 events=1621 models=40
+M6     Pooled, IPSS-M lower risk (VL-ML), OS                        n=1992 events=583 models=40
+M7     Pooled, IPSS-M higher risk (MH-VH), OS                       n=1606 events=1038 models=40
+M8     Pooled, marrow blasts <5%, OS                                n=2094 events=768 models=40
+M9     Pooled, marrow blasts 5-9%, OS                               n=668 events=340 models=40
+M10    Pooled, marrow blasts 10-19%, OS                             n=594 events=369 models=40
+M11    Kewan, marrow blasts >=20% (secondary AML), OS               n=242 events=144 models=40
+M12    Pooled, age >=70, OS                                         n=2129 events=1029 models=40
+M13    Pooled, age <70, OS                                          n=1469 events=592 models=40
+M14    IWG-PM cohort, untreated, OS                                 n=1490 events=623 models=40
+M15    IWG-PM cohort, untreated, leukaemia-free survival            n=1490 events=645 models=40
+M16    IWG-PM cohort, lower risk, leukaemia-free survival           n=1237 events=409 models=40
+M17    IWG-PM cohort, higher risk, leukaemia-free survival          n=1004 events=734 models=40
+E1     Tazi ELN2022-scored, OS                                      n=3096 events=1851 models=30
+E2: 'ref' must be of length one
+E3: 'ref' must be of length one
+E4: 'ref' must be of length one
+E5     Tazi, age >=60, OS                                           n=838 events=638 models=30
+E6     Tazi, age <60, OS                                            n=2258 events=1213 models=30
+E7     Tazi, ELN2022 favourable, OS                                 n=680 events=258 models=10
+E8     Tazi, ELN2022 intermediate, OS                               n=1173 events=657 models=10
+E9     Tazi, ELN2022 adverse, OS                                    n=1243 events=936 models=10
+E10    Tazi, marrow blasts 20-29%, OS                               n=263 events=172 models=30
+L1     ELN2024-scored subset (n with published ELN2024), OS         n=352 events=343 models=30
+L2     Tazi ELN2022-scored, ELN2024 proxy (exploratory), OS         n=3096 events=1851 models=30
+L3     Tazi, age >=60, ELN2024 proxy (exploratory), OS              n=838 events=638 models=30
+done

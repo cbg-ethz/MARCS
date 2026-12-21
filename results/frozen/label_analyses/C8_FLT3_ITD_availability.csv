@@ -1,0 +1,13 @@
+cohort,FLT3,ITD,NPM1,n
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),0,0,0,2243
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),0,0,1,20
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),0,1,0,5
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),0,1,1,2
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),1,0,0,9
+IWG-PM (IPSSM_df_mut FLT3 / FLT3_ITD),1,0,1,2
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),0,0,0,230
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),0,0,1,40
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),1,0,0,10
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),1,0,1,17
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),1,1,0,25
+Tazi ELN2024-scored 352 (patients_3scores.csv FLT3 / ITD),1,1,1,30

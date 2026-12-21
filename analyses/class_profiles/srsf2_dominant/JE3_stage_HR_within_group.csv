@@ -1,0 +1,7 @@
+group,n,HR_AML_vs_MDS,lo,hi,p
+MARCS class (SRSF2-mut members),446,2.13,1.06,4.3,0.034
+"SRSF2-mut, other classes",512,7.47,3.12,17.9,6.4e-06
+All SRSF2-mut,958,3.88,2.26,6.68,9.5e-07
+Rule SRSF2+(IDH or STAG2),413,1.79,0.68,4.73,0.24
+SRSF2+IDH1/2,282,2.77,0.86,8.94,0.088
+SRSF2+STAG2,198,3.78,0.46,30.86,0.22

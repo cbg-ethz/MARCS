@@ -1,0 +1,10 @@
+collect_best.R  2026-11-09T01:02:43+0100
+
+LOCO_Tazi   20 seed(s) | best seed 18 | loglik -32168.75 (range -32352.95 to -32168.75) | 335-562 min
+LOCO_IWGPM  20 seed(s) | best seed 2 | loglik -48576.55 (range -48838.39 to -48576.55) | 289-712 min
+LOCO_Kewan  20 seed(s) | best seed 16 | loglik -60206.29 (range -60341.07 to -60206.29) | 306-577 min
+NOBLAST     20 seed(s) | best seed 9 | loglik -68492.91 (range -68556.97 to -68492.91) | 305-793 min
+REPRO        1 seed(s) | best seed 68 | loglik -72664.58 (range -72664.58 to -72664.58) | 628-628 min
+
+return/ written. Bring it back with:
+  tar czf class_learning_return.tgz return logs

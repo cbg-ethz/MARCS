@@ -1,0 +1,11 @@
+k10,n,mapped_k9,top5
+1,703,spliceosome–chromatin myelodysplasia-related,RUNX1 51% vs 9%; SRSF2 32% vs 12%; FLT3 34% vs 15%; +8 18% vs 7%; NRAS 19% vs 9%
+2,516,U2AF1/ASXL1 dysplastic,ASXL1 74% vs 11%; U2AF1 38% vs 4%; EZH2 28% vs 3%; TET2 43% vs 21%; RUNX1 28% vs 12%
+3,546,TP53-complex,complex karyotype 97% vs 4%; TP53 84% vs 2%; -5/del(5q) 63% vs 2%; -7/del(7q) 42% vs 5%; -17/del(17p) 29% vs 0%
+4,983,oligomutated MDS/AML,U2AF1 11% vs 5%; BCOR 6% vs 4%; -7/del(7q) 9% vs 7%; MPL 2% vs 1%; IDH1 5% vs 5%
+5,549,RUNX1/BCOR high-blast,SRSF2 97% vs 7%; TET2 57% vs 19%; ASXL1 46% vs 13%; RUNX1 33% vs 11%; STAG2 24% vs 5%
+6,1117,NPM1-mutant AML,NPM1 96% vs 1%; FLT3 61% vs 8%; DNMT3A 52% vs 14%; PTPN11 15% vs 3%; IDH2 16% vs 7%
+7,809,rearrangement-defined AML,inv(16) 21% vs 0%; t(8;21) 20% vs 0%; CEBPA 18% vs 3%; FLT3 28% vs 15%; KIT 13% vs 1%
+8,249,RUNX1/BCOR high-blast,IDH2 100% vs 5%; DNMT3A 55% vs 18%; SRSF2 33% vs 13%; STAG2 19% vs 6%; BCOR 9% vs 4%
+9,296,spliceosome–chromatin myelodysplasia-related,-7/del(7q) 36% vs 6%; NRAS 35% vs 9%; PTPN11 21% vs 4%; t(v;11) 16% vs 1%; KRAS 18% vs 3%
+10,1412,SF3B1-dominant low-blast MDS,SF3B1 51% vs 4%; TET2 30% vs 20%; ZRSR2 8% vs 2%; JAK2 7% vs 2%; MPL 2% vs 1%

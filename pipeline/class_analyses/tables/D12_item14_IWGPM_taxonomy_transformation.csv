@@ -1,0 +1,2 @@
+endpoint,n,AML,c_taxonomy_age,c_class_age,c_both_age,LRT_class_over_taxonomy,df_class,LRT_taxonomy_over_class,df_tax,p_class_over_tax,p_tax_over_class
+cause-specific AML transformation (+ age),2279,360,0.7574380348512393,0.7530011432008468,0.7830723378168141,68.95587025012901,8,101.73837017762617,17,7.928665051686657e-12,4.2329340798450595e-14

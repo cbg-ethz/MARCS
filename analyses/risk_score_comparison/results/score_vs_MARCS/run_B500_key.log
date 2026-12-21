@@ -1,0 +1,7 @@
+M7     Pooled, IPSS-M higher risk (MH-VH), OS                       n=1606 events=1038 models=40
+E1     Tazi ELN2022-scored, OS                                      n=3096 events=1851 models=30
+E2     Tazi, blast-defined AML, OS                                  n=1556 events=1072 models=30
+E3     Tazi, AML-MR, OS                                             n=844 events=670 models=30
+E5     Tazi, age >=60, OS                                           n=838 events=638 models=30
+E9     Tazi, ELN2022 adverse, OS                                    n=1243 events=936 models=10
+done

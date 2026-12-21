@@ -1,0 +1,193 @@
+00_setup.R: master n=7180; TG 3460/732/1515/1473; ELN2022 S6 n=3217, Fig4/Table1 n=3311; IPSS-M 2201/2902 ok; pooled n=7140
+B0_labels_B.R: ICC_27 and WHO_27 reproduce the 27 Oct S5/S4 crosstabs exactly (all cells).
+C0v3_setup_labels.R [labels v3]: WHO22 not assessable 366; ICC22 not assessable 573; LFS events 1173; AML transformations 360
+Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  1,6,7 ; coefficient may be infinite. 
+null device 
+          1 
+                                                                               label
+1                                                     IWG-PM IPSS-M Very-High + High
+2                                                       IWG-PM IPSS-M Low + Very-Low
+3                                     IWG-PM whole cohort, classes >=40, age x cause
+4      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+5 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+     n AML death_noAML k_classes interaction_chisq interaction_df interaction_p
+1  757 244         332         7          4.105711              6  6.623733e-01
+2  993  42         264         6         25.500571              5  1.115051e-04
+3 2244 348         795         6         57.415775              5  4.151230e-11
+4 2205 340         774         6         22.404633              5  4.385196e-04
+5 2200 338         778         7         20.750393              6  2.033952e-03
+           stratum   n LFS_events k logrank_unadj_p cox_age_adj_chisq
+1 Very-High + High 757        576 7    3.429648e-07          44.69249
+2   Low + Very-Low 993        306 6    3.903826e-01          10.02439
+3              Low 693        246 5    2.780446e-01          10.59478
+  cox_age_adj_df cox_age_adj_p
+1              6  5.387036e-08
+2              5  7.454717e-02
+3              4  3.151614e-02
+                                                                                label
+1                                                      IWG-PM IPSS-M Very-High + High
+2                                                      IWG-PM IPSS-M Very-High + High
+3                                                      IWG-PM IPSS-M Very-High + High
+4                                                      IWG-PM IPSS-M Very-High + High
+5                                                      IWG-PM IPSS-M Very-High + High
+6                                                      IWG-PM IPSS-M Very-High + High
+7                                                      IWG-PM IPSS-M Very-High + High
+8                                                      IWG-PM IPSS-M Very-High + High
+9                                                      IWG-PM IPSS-M Very-High + High
+10                                                     IWG-PM IPSS-M Very-High + High
+11                                                     IWG-PM IPSS-M Very-High + High
+12                                                     IWG-PM IPSS-M Very-High + High
+13                                                       IWG-PM IPSS-M Low + Very-Low
+14                                                       IWG-PM IPSS-M Low + Very-Low
+15                                                       IWG-PM IPSS-M Low + Very-Low
+16                                                       IWG-PM IPSS-M Low + Very-Low
+17                                                       IWG-PM IPSS-M Low + Very-Low
+18                                                       IWG-PM IPSS-M Low + Very-Low
+19                                                       IWG-PM IPSS-M Low + Very-Low
+20                                                       IWG-PM IPSS-M Low + Very-Low
+21                                                       IWG-PM IPSS-M Low + Very-Low
+22                                                       IWG-PM IPSS-M Low + Very-Low
+23                                     IWG-PM whole cohort, classes >=40, age x cause
+24                                     IWG-PM whole cohort, classes >=40, age x cause
+25                                     IWG-PM whole cohort, classes >=40, age x cause
+26                                     IWG-PM whole cohort, classes >=40, age x cause
+27                                     IWG-PM whole cohort, classes >=40, age x cause
+28                                     IWG-PM whole cohort, classes >=40, age x cause
+29                                     IWG-PM whole cohort, classes >=40, age x cause
+30                                     IWG-PM whole cohort, classes >=40, age x cause
+31                                     IWG-PM whole cohort, classes >=40, age x cause
+32                                     IWG-PM whole cohort, classes >=40, age x cause
+33      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+34      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+35      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+36      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+37      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+38      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+39      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+40      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+41      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+42      IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause
+43 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+44 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+45 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+46 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+47 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+48 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+49 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+50 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+51 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+52 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+53 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+54 IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause
+                                          class n_class events
+1                                  TP53-complex     210     69
+2                                  TP53-complex     210    102
+3                         RUNX1/BCOR high-blast     148     47
+4                         RUNX1/BCOR high-blast     148     64
+5  spliceosome–chromatin myelodysplasia-related      21      7
+6  spliceosome–chromatin myelodysplasia-related      21     10
+7                        U2AF1/ASXL1 dysplastic     154     52
+8                        U2AF1/ASXL1 dysplastic     154     57
+9           low-blast myelodysplastic/CMML-like      35      9
+10          low-blast myelodysplastic/CMML-like      35     18
+11                 SF3B1-dominant low-blast MDS      23      5
+12                 SF3B1-dominant low-blast MDS      23     12
+13                                 TP53-complex      12      0
+14                                 TP53-complex      12      3
+15                        RUNX1/BCOR high-blast      11      1
+16                        RUNX1/BCOR high-blast      11      0
+17                       U2AF1/ASXL1 dysplastic      13      2
+18                       U2AF1/ASXL1 dysplastic      13      3
+19          low-blast myelodysplastic/CMML-like     192     12
+20          low-blast myelodysplastic/CMML-like     192     42
+21                 SF3B1-dominant low-blast MDS     566     11
+22                 SF3B1-dominant low-blast MDS     566    173
+23                                 TP53-complex     235     72
+24                                 TP53-complex     235    111
+25                        RUNX1/BCOR high-blast     187     55
+26                        RUNX1/BCOR high-blast     187     75
+27                       U2AF1/ASXL1 dysplastic     238     61
+28                       U2AF1/ASXL1 dysplastic     238     91
+29          low-blast myelodysplastic/CMML-like     317     31
+30          low-blast myelodysplastic/CMML-like     317     95
+31                 SF3B1-dominant low-blast MDS     727     28
+32                 SF3B1-dominant low-blast MDS     727    242
+33                                 TP53-complex     235     72
+34                                 TP53-complex     235    111
+35                        RUNX1/BCOR high-blast     183     53
+36                        RUNX1/BCOR high-blast     183     73
+37                       U2AF1/ASXL1 dysplastic     234     61
+38                       U2AF1/ASXL1 dysplastic     234     88
+39          low-blast myelodysplastic/CMML-like     307     30
+40          low-blast myelodysplastic/CMML-like     307     88
+41                 SF3B1-dominant low-blast MDS     723     28
+42                 SF3B1-dominant low-blast MDS     723    241
+43                                 TP53-complex     229     69
+44                                 TP53-complex     229    108
+45                        RUNX1/BCOR high-blast     180     52
+46                        RUNX1/BCOR high-blast     180     71
+47 spliceosome–chromatin myelodysplasia-related      22      8
+48 spliceosome–chromatin myelodysplasia-related      22     10
+49                       U2AF1/ASXL1 dysplastic     233     60
+50                       U2AF1/ASXL1 dysplastic     233     88
+51          low-blast myelodysplastic/CMML-like     307     30
+52          low-blast myelodysplastic/CMML-like     307     88
+53                 SF3B1-dominant low-blast MDS     720     28
+54                 SF3B1-dominant low-blast MDS     720    241
+                cause     csHR     lo     hi        p
+1  AML transformation 1.36e+00 0.9460  1.945 9.73e-02
+2   death without AML 1.50e+00 1.0996  2.039 1.04e-02
+3  AML transformation 8.48e-01 0.5686  1.264 4.17e-01
+4   death without AML 7.86e-01 0.5562  1.110 1.71e-01
+5  AML transformation 1.24e+00 0.5647  2.735 5.89e-01
+6   death without AML 1.43e+00 0.7337  2.775 2.95e-01
+7  AML transformation 8.58e-01 0.5822  1.266 4.41e-01
+8   death without AML 6.38e-01 0.4473  0.911 1.33e-02
+9  AML transformation 6.42e-01 0.3145  1.310 2.23e-01
+10  death without AML 8.46e-01 0.5002  1.430 5.32e-01
+11 AML transformation 4.24e-01 0.1690  1.066 6.80e-02
+12  death without AML 6.51e-01 0.3509  1.208 1.73e-01
+13 AML transformation 9.02e-08 0.0000    Inf 9.95e-01
+14  death without AML 4.60e-01 0.1387  1.528 2.05e-01
+15 AML transformation 1.64e+00 0.2146 12.577 6.33e-01
+16  death without AML 2.39e-07 0.0000    Inf 9.91e-01
+17 AML transformation 1.90e+00 0.4244  8.548 4.00e-01
+18  death without AML 6.52e-01 0.2013  2.110 4.75e-01
+19 AML transformation 7.19e-01 0.3239  1.594 4.16e-01
+20  death without AML 6.10e-01 0.3955  0.942 2.57e-02
+21 AML transformation 2.19e-01 0.0997  0.481 1.57e-04
+22  death without AML 9.29e-01 0.6602  1.306 6.70e-01
+23 AML transformation 2.80e+00 2.0602  3.794 4.13e-11
+24  death without AML 2.50e+00 1.9724  3.177 4.54e-14
+25 AML transformation 2.12e+00 1.5177  2.964 1.07e-05
+26  death without AML 1.56e+00 1.1885  2.046 1.34e-03
+27 AML transformation 1.68e+00 1.2170  2.324 1.63e-03
+28  death without AML 1.29e+00 0.9968  1.657 5.30e-02
+29 AML transformation 4.37e-01 0.2897  0.658 7.66e-05
+30  death without AML 5.29e-01 0.4110  0.681 7.48e-07
+31 AML transformation 1.64e-01 0.1078  0.251 5.64e-17
+32  death without AML 5.89e-01 0.4837  0.716 1.24e-07
+33 AML transformation 7.52e-01 0.5208  1.085 1.28e-01
+34  death without AML 1.12e+00 0.8426  1.491 4.34e-01
+35 AML transformation 9.01e-01 0.6288  1.291 5.70e-01
+36  death without AML 7.95e-01 0.5942  1.064 1.23e-01
+37 AML transformation 9.59e-01 0.6864  1.340 8.07e-01
+38  death without AML 8.09e-01 0.6200  1.055 1.17e-01
+39 AML transformation 8.62e-01 0.5587  1.328 5.00e-01
+40  death without AML 7.60e-01 0.5811  0.993 4.43e-02
+41 AML transformation 4.76e-01 0.3000  0.754 1.58e-03
+42  death without AML 1.13e+00 0.9074  1.410 2.73e-01
+43 AML transformation 6.86e-01 0.4727  0.995 4.68e-02
+44  death without AML 1.14e+00 0.8551  1.528 3.67e-01
+45 AML transformation 7.76e-01 0.5379  1.119 1.74e-01
+46  death without AML 7.74e-01 0.5762  1.041 8.99e-02
+47 AML transformation 1.08e+00 0.5132  2.263 8.43e-01
+48  death without AML 1.26e+00 0.6565  2.421 4.86e-01
+49 AML transformation 8.69e-01 0.6194  1.220 4.19e-01
+50  death without AML 7.96e-01 0.6094  1.040 9.45e-02
+51 AML transformation 8.53e-01 0.5530  1.315 4.72e-01
+52  death without AML 7.53e-01 0.5749  0.986 3.89e-02
+53 AML transformation 4.93e-01 0.3107  0.781 2.62e-03
+54  death without AML 1.13e+00 0.9050  1.405 2.84e-01

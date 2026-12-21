@@ -1,0 +1,16 @@
+"Tazi_class","n","main_MARCS_class","share_main"
+"CEBPA biallelic",105,"fusion-enriched AML",0.980952380952381
+"DNMT3A-IDH1/2",36,"oligomutated MDS/AML",0.527777777777778
+"NPM1",1110,"NPM1-mutant AML",0.975675675675676
+"No events",100,"oligomutated MDS/AML",0.59
+"TP53/complex",369,"TP53-complex",0.799457994579946
+"Trisomies",79,"spliceosome–chromatin myelodysplasia-related",0.569620253164557
+"WT1",61,"fusion-enriched AML",0.786885245901639
+"inv(16)",174,"fusion-enriched AML",0.971264367816092
+"inv(3)",39,"spliceosome–chromatin myelodysplasia-related",0.948717948717949
+"mNOS",269,"spliceosome–chromatin myelodysplasia-related",0.405204460966543
+"s-AML1 (1 s-AML gene)",219,"spliceosome–chromatin myelodysplasia-related",0.634703196347032
+"s-AML2 (>=2 s-AML genes)",667,"spliceosome–chromatin myelodysplasia-related",0.587706146926537
+"t(6;9)",31,"fusion-enriched AML",0.903225806451613
+"t(8;21)",161,"fusion-enriched AML",0.968944099378882
+"t(v;11q23)/KMT2A",122,"fusion-enriched AML",0.926229508196721

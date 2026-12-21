@@ -1,0 +1,77 @@
+audit,matrix,raw,n,WHO2022_blast_tier_from_raw_BM,ICC_blast_tier_from_raw_BM
+ICC_matrix_vs_raw,MDS/AML NOS,AML NOS,619,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Gen,AML MR-Gen,264,NA,NA
+ICC_matrix_vs_raw,MDS-IB1,MDS-EB,230,NA,NA
+ICC_matrix_vs_raw,AML MR-Cyto,AML MR-Gen,226,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,AML MR-Gen,115,NA,NA
+ICC_matrix_vs_raw,MDS-LB,AML NOS,110,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS-EB,66,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Cyto,AML MR-Cyto,63,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Cyto,AML MR-Gen,63,NA,NA
+ICC_matrix_vs_raw,MDS-IB2,MDS/AML NOS,58,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Cyto,AML TP53,33,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,AML t(9;11),31,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS-TP53,27,NA,NA
+ICC_matrix_vs_raw,MDS-SF3B1,MDS/MPN-RS-T,27,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/MPN-U,22,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Cyto,MDS/AML TP53,20,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS/AML MR-Gen,17,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/AML MR-Gen,16,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,AML MR-Cyto,16,NA,NA
+ICC_matrix_vs_raw,MDS-LB,AML MR-Gen,14,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS/AML TP53,14,NA,NA
+ICC_matrix_vs_raw,AML MR-Cyto,AML t(9;11),12,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/AML NOS,10,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS/AML MR-Cyto,10,NA,NA
+ICC_matrix_vs_raw,MDS-IB1,MDS-TP53,8,NA,NA
+ICC_matrix_vs_raw,MDS-SF3B1,MDS/MPN-U,8,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/AML MR-Cyto,7,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/MPN-RS-T,7,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS-TP53,7,NA,NA
+ICC_matrix_vs_raw,MDS-5q,MDS/MPN-U,5,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Gen,AML TP53,5,NA,NA
+ICC_matrix_vs_raw,MDS-IB1,MDS/MPN-U,3,NA,NA
+ICC_matrix_vs_raw,MDS-IB2,MDS/AML MR-Gen,3,NA,NA
+ICC_matrix_vs_raw,MDS-SF3B1,MDS/AML MR-Gen,3,NA,NA
+ICC_matrix_vs_raw,AML MR-Gen,AML t(9;11),2,NA,NA
+ICC_matrix_vs_raw,AML TP53,AML t(9;11),2,NA,NA
+ICC_matrix_vs_raw,MDS-LB,MDS/AML TP53,2,NA,NA
+ICC_matrix_vs_raw,MDS-LB,aCML,2,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Cyto,MDS/MPN-U,2,NA,NA
+ICC_matrix_vs_raw,MDS/AML MR-Gen,MDS/MPN-U,2,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,AML TP53,2,NA,NA
+ICC_matrix_vs_raw,AML NPM1,AML t(9;11),1,NA,NA
+ICC_matrix_vs_raw,MDS-5q,aCML,1,NA,NA
+ICC_matrix_vs_raw,MDS-IB1,aCML,1,NA,NA
+ICC_matrix_vs_raw,MDS-IB2,AML t(9;11),1,NA,NA
+ICC_matrix_vs_raw,MDS-LB,AML MR-Cyto,1,NA,NA
+ICC_matrix_vs_raw,MDS-LB,AML TP53,1,NA,NA
+ICC_matrix_vs_raw,MDS/AML NOS,MDS/MPN-U,1,NA,NA
+ICC_raw_blast_or_term_issue,MDS-IB1,MDS-EB,230,NA,MDS-IB1 range (5-9%)
+ICC_raw_blast_or_term_issue,MDS/AML MR-Gen,MDS/AML MR-Gen,87,NA,MDS low-blast range (<5%)
+ICC_raw_blast_or_term_issue,MDS/AML NOS,MDS-EB,66,NA,MDS-IB1 range (5-9%)
+ICC_raw_blast_or_term_issue,MDS-LB,MDS-LB,24,NA,MDS/AML range (10-19%)
+ICC_raw_blast_or_term_issue,MDS/AML MR-Cyto,MDS/AML MR-Cyto,13,NA,MDS low-blast range (<5%)
+ICC_raw_blast_or_term_issue,MDS/AML MR-Cyto,MDS/AML TP53,4,NA,MDS low-blast range (<5%)
+ICC_raw_blast_or_term_issue,MDS-LB,MDS/AML MR-Gen,2,NA,MDS low-blast range (<5%)
+WHO2022_matrix_vs_raw,MDS NOS,MDS-IB1,126,NA,NA
+WHO2022_matrix_vs_raw,MDS NOS,MDS-IB2,54,NA,NA
+WHO2022_matrix_vs_raw,AML t(9;11),AML t(v;11),49,NA,NA
+WHO2022_matrix_vs_raw,MDS-SF3B1,MDS/MPN-RS-T,28,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,MDS/MPN-U,21,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,MDS-IB2,13,NA,NA
+WHO2022_matrix_vs_raw,MDS-SF3B1,MDS/MPN-U,9,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,MDS/MPN-RS-T,6,NA,NA
+WHO2022_matrix_vs_raw,MDS-IB1,MDS/MPN-U,4,NA,NA
+WHO2022_matrix_vs_raw,MDS-IB2,MDS/MPN-U,4,NA,NA
+WHO2022_matrix_vs_raw,MDS NOS,MDS/MPN-U,3,NA,NA
+WHO2022_matrix_vs_raw,AML t(v;11),MDS/MPN-U,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-5q,MDS/MPN-U,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-5q,aCML,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-IB1,aCML,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,AML MRC,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,AML NOS,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-LB,aCML,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-SF3B1,AML MRC,1,NA,NA
+WHO2022_matrix_vs_raw,MDS-SF3B1,aCML,1,NA,NA
+WHO2022_raw_blast_tier_issue,MDS-LB,MDS-LB,168,MDS-IB2 range (10-19%),NA

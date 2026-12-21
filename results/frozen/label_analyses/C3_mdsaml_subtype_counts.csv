@@ -1,0 +1,5 @@
+subtype,old_n,new_n,new_IWGPM,new_Kewan,new_Tazi
+MDS/AML-MR-Gen,299,342,211,131,0
+MDS/AML-MR-Cyto,127,23,13,10,0
+MDS/AML-TP53,122,103,85,18,0
+MDS/AML-NOS,102,85,51,34,0

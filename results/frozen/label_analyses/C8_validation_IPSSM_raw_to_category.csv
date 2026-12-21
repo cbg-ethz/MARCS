@@ -1,0 +1,7 @@
+raw,cat,n
+High (IPSSM),IPSSM_High,112
+Low (IPSSM),IPSSM_Low,130
+Moderate High (IPSSM),IPSSM_Moderate-High,81
+Moderate Low (IPSSM),IPSSM_Moderate-Low,88
+Very High (IPSSM),IPSSM_Very-High,56
+Very Low (IPSSM),IPSSM_Very-Low,25

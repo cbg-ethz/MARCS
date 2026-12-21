@@ -1,0 +1,7 @@
+subset,n,events,k,chisq,df,p,groups,threshold
+AML+MDS,1035,639,9,299.37550144741647,8,5.592114838074354e-60,TP53-complex; RUNX1/BCOR; Spliceosome-chromatin; U2AF1/ASXL1; NPM1-mutant AML; Oligomutated; Rearrangement-defined AML; CMML-like; SF3B1-dominant,all
+AML+MDS,1035,639,9,299.37550144741647,8,5.592114838074354e-60,TP53-complex; RUNX1/BCOR; Spliceosome-chromatin; U2AF1/ASXL1; NPM1-mutant AML; Oligomutated; Rearrangement-defined AML; CMML-like; SF3B1-dominant,>=25
+AML,543,345,8,147.46874774504192,7,1.3801920119022427e-28,TP53-complex; RUNX1/BCOR; Spliceosome-chromatin; U2AF1/ASXL1; NPM1-mutant AML; Oligomutated; Rearrangement-defined AML; CMML-like,all
+AML,506,313,6,134.53217103754253,5,2.5966673641647316e-27,TP53-complex; RUNX1/BCOR; Spliceosome-chromatin; NPM1-mutant AML; Oligomutated; Rearrangement-defined AML,>=25 (Fig 5c)
+MDS,492,294,8,189.49744294005112,7,1.916454305652525e-37,TP53-complex; RUNX1/BCOR; Spliceosome-chromatin; U2AF1/ASXL1; NPM1-mutant AML; Oligomutated; CMML-like; SF3B1-dominant,all
+MDS,483,289,6,185.9748819491463,5,2.831746732754805e-38,TP53-complex; RUNX1/BCOR; U2AF1/ASXL1; Oligomutated; CMML-like; SF3B1-dominant,>=25 (Fig 5d)

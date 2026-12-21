@@ -1,0 +1,5 @@
+n,events,k,chisq,df,p,groups,label_matrix
+70,29,2,1.1664783809278787,1,0.2801260217028233,TP53-complex; oligomutated MDS/AML,MDS/AML TP53
+48,19,3,2.1434115879592763,2,0.34242391430272034,TP53-complex; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML,MDS/AML MR-Cyto
+135,53,4,3.949989326974902,3,0.26691526349107986,RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like,MDS/AML MR-Gen
+112,25,6,11.779685489467647,5,0.03793453568286506,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,MDS/AML NOS

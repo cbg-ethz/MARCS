@@ -1,0 +1,16 @@
+Running pipeline/class_learning/00_build_input.R 
+Running scripts/00_prepare_analysis.R 
+Running pipeline/class_analyses/D2_audit_sample_and_class_names.R 
+Running pipeline/class_analyses/D3_item01_lunn_mcneil.R 
+Running pipeline/class_analyses/D12_item14_classifiers.R 
+Running pipeline/class_analyses/D15_key_conditional.R 
+Running scripts/01_kewan_taxonomy.R 
+Running scripts/02_class_resolution.R 
+Running scripts/04_verify_original_iwg.R 
+Running tests/test_taxonomy.R 
+Running scripts/03_main_sankey.R 
+Running scripts/05_kewan_figure.R 
+Running pipeline/figure_code/30_fig3_os_lfs_cif.R 
+Running pipeline/figure_code/40_fig4_within_strata.R 
+Running pipeline/figure_code/50_fig5_cause_specific_forest.R 
+Reproduction and verification completed. Build the documents separately with scripts/build_documents.py.

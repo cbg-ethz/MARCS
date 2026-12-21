@@ -1,0 +1,25 @@
+row,metric,model_A,model_B,estimate,lo,hi,source
+"MDS, IWG-PM cohort; n=2,239",C,MARCS+age+sex,IWG-PM+age+sex,0.0015518220552766,-0.0137883954541095,0.0142270215666019,iwgpm/I4_paired_differences.csv
+"MDS, IWG-PM cohort; n=2,239",Brier,MARCS+age+sex,IWG-PM+age+sex,0.0057868449494823,-0.0022715464394764,0.0145315831502939,iwgpm/I4_paired_differences.csv
+"MDS, IWG-PM cohort; n=2,239",C,MARCS+IPSS-M+age+sex,IWG-PM+IPSS-M+age+sex,0.0007967387602308,-0.0046639174754807,0.0031544360239562,iwgpm/I4_paired_differences.csv
+"MDS, IWG-PM cohort; n=2,239",Brier,MARCS+IPSS-M+age+sex,IWG-PM+IPSS-M+age+sex,-5.55119240377823e-05,-0.0026097561101015,0.0040288034147142,iwgpm/I4_paired_differences.csv
+"All ELN2022-scored AML; n=3,096",C,MARCS+age+sex,Tazi+age+sex,-0.0200599557888568,-0.0287591457988587,-0.0137704735220049,tazi/T4_paired_differences.csv
+"All ELN2022-scored AML; n=3,096",Brier,MARCS+age+sex,Tazi+age+sex,0.0054812408458507,0.0019547358190153,0.010101443894907,tazi/T4_paired_differences.csv
+"All ELN2022-scored AML; n=3,096",C,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.0087474093067637,-0.0165663737713396,-0.0031769525467379,tazi/T4_paired_differences.csv
+"All ELN2022-scored AML; n=3,096",Brier,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,0.0019227169158187,-0.000799479596053,0.0058858416858452,tazi/T4_paired_differences.csv
+"MARCS + WHO genetic labels; n=3,096",C,MARCS+WHO genetic+age+sex,Tazi+age+sex,-0.0038574992294692,-0.0100472704230665,0.0014899184223356,tazi_alternatives/R4_variant_paired_differences.csv
+"MARCS + WHO genetic labels; n=3,096",Brier,MARCS+WHO genetic+age+sex,Tazi+age+sex,-0.0003945303722105,-0.0033158191356988,0.0029730669355518,tazi_alternatives/R4_variant_paired_differences.csv
+"MARCS + WHO genetic labels; n=3,096",C,MARCS+WHO genetic+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.0032282252044822,-0.0093720276546206,0.0020759853862207,tazi_alternatives/R4_variant_paired_differences.csv
+"MARCS + WHO genetic labels; n=3,096",Brier,MARCS+WHO genetic+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.000481818352786,-0.0033500429992201,0.002839932401682,tazi_alternatives/R4_variant_paired_differences.csv
+"Blast-defined AML; n=1,556",C,MARCS+age+sex,Tazi+age+sex,-0.0044337775604197,-0.0163203239943382,0.0059221561944285,tazi_blast_defined/S4_paired_differences.csv
+"Blast-defined AML; n=1,556",Brier,MARCS+age+sex,Tazi+age+sex,-0.0014807492553676,-0.0075071274962601,0.0048539138982464,tazi_blast_defined/S4_paired_differences.csv
+"Blast-defined AML; n=1,556",C,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.0043240722814745,-0.0169285272502838,0.0057007236482941,tazi_blast_defined/S4_paired_differences.csv
+"Blast-defined AML; n=1,556",Brier,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.0014782370091389,-0.0073740722745218,0.004661719827223,tazi_blast_defined/S4_paired_differences.csv
+"AML, myelodysplasia-related; n=844",C,MARCS+age+sex,Tazi+age+sex,0.0048348370272569,-0.0103661348103334,0.0177778364967986,tazi_blast_defined/S4_paired_differences.csv
+"AML, myelodysplasia-related; n=844",Brier,MARCS+age+sex,Tazi+age+sex,-0.0040458612729559,-0.0111706616484228,0.002766716750685,tazi_blast_defined/S4_paired_differences.csv
+"AML, myelodysplasia-related; n=844",C,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,0.0049202227820752,-0.0100983557693028,0.0172304393703412,tazi_blast_defined/S4_paired_differences.csv
+"AML, myelodysplasia-related; n=844",Brier,MARCS+ELN2022+age+sex,Tazi+ELN2022+age+sex,-0.0038716379237936,-0.0108520443985429,0.0025510707366238,tazi_blast_defined/S4_paired_differences.csv
+"WHO 2022 MDS; n=1,104",C,MARCS+age+sex,Kewan MC (14)+age+sex,0.0200911314355486,-0.0093303655611225,0.0364547530596846,kewan/K4_paired_differences.csv
+"WHO 2022 MDS; n=1,104",Brier,MARCS+age+sex,Kewan MC (14)+age+sex,0.0016477512418698,-0.0097255939625338,0.0166499427762875,kewan/K4_paired_differences.csv
+"WHO 2022 MDS; n=1,104",C,MARCS+IPSS-M+age+sex,Kewan MC (14)+IPSS-M+age+sex,0.0061288962539206,-0.0082832073536794,0.0122400680394983,kewan/K4_paired_differences.csv
+"WHO 2022 MDS; n=1,104",Brier,MARCS+IPSS-M+age+sex,Kewan MC (14)+IPSS-M+age+sex,0.001434290256713,-0.0046550209056582,0.0122632238286699,kewan/K4_paired_differences.csv

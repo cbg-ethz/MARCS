@@ -1,0 +1,53 @@
+Starting requested_only frozen_MDS n= 315 deaths= 87 
+  100 / 500 bootstrap resamples
+  200 / 500 bootstrap resamples
+  300 / 500 bootstrap resamples
+  400 / 500 bootstrap resamples
+  500 / 500 bootstrap resamples
+            model   n deaths c_corrected B_ok
+          age_sex 315     87   0.5983722  500
+    MARCS_age_sex 315     87   0.7129113  500
+ taxonomy_age_sex 315     87   0.6856234  500
+            IPSSM 315     87   0.7533034  500
+      MARCS_IPSSM 315     87   0.7446600  500
+   taxonomy_IPSSM 315     87   0.7542045  500
+Starting requested_only WHO_v3_MDS n= 475 deaths= 145 
+  100 / 500 bootstrap resamples
+  200 / 500 bootstrap resamples
+  300 / 500 bootstrap resamples
+  400 / 500 bootstrap resamples
+  500 / 500 bootstrap resamples
+            model   n deaths c_corrected B_ok
+          age_sex 475    145   0.6104639  500
+    MARCS_age_sex 475    145   0.7001886  500
+ taxonomy_age_sex 475    145   0.6609107  500
+            IPSSM 475    145   0.7293316  500
+      MARCS_IPSSM 475    145   0.7261006  500
+   taxonomy_IPSSM 475    145   0.7270791  500
+Starting structural_omission frozen_MDS n= 497 deaths= 167 
+  100 / 500 bootstrap resamples
+  200 / 500 bootstrap resamples
+  300 / 500 bootstrap resamples
+  400 / 500 bootstrap resamples
+  500 / 500 bootstrap resamples
+            model   n deaths c_corrected B_ok
+          age_sex 497    167   0.6128831  500
+    MARCS_age_sex 497    167   0.7477565  500
+ taxonomy_age_sex 497    167   0.7147411  500
+            IPSSM 497    167   0.7691140  500
+      MARCS_IPSSM 497    167   0.7730004  500
+   taxonomy_IPSSM 497    167   0.7610364  500
+Starting structural_omission WHO_v3_MDS n= 742 deaths= 264 
+  100 / 500 bootstrap resamples
+  200 / 500 bootstrap resamples
+  300 / 500 bootstrap resamples
+  400 / 500 bootstrap resamples
+  500 / 500 bootstrap resamples
+            model   n deaths c_corrected B_ok
+          age_sex 742    264   0.5992921  500
+    MARCS_age_sex 742    264   0.7310890  500
+ taxonomy_age_sex 742    264   0.7065685  500
+            IPSSM 742    264   0.7549679  500
+      MARCS_IPSSM 742    264   0.7631764  500
+   taxonomy_IPSSM 742    264   0.7516697  500
+Completed four conditional comparisons. No full-taxonomy or independent MARCS validation is claimed.

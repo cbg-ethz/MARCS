@@ -1,0 +1,73 @@
+column,description
+ID,Patient identifier of the source release
+cohort,Source cohort
+role,discovery (class learning) or external validation
+diagnosis_source,Diagnosis as recorded in the source (WHO 2016 for the discovery cohorts; AML/MDS/CMML/MPN for MD Anderson)
+diagnosis_family,"AML, MDS, CMML, MDS/MPN, MPN or other, from diagnosis_source"
+who2022,Rule-based WHO 2022 diagnosis (Supplementary Methods S-M3)
+icc2022,Rule-based ICC 2022 diagnosis (Supplementary Methods S-M3)
+age_years,"Age at diagnosis, years"
+sex,female / male
+bm_blasts_pct,"Bone-marrow blasts, %"
+pb_blasts_pct,"Peripheral-blood blasts, %"
+hb_g_dl,"Haemoglobin, g/dL (values > 25 recorded in g/L divided by 10)"
+hb_unit_corrected,TRUE if haemoglobin was converted from g/L
+plt_10e9_l,"Platelets, 10^9/L"
+wbc_10e9_l,"White-cell count, 10^9/L"
+ASXL1,"ASXL1 mutation: 1 = mutated, 0 = not detected"
+BCOR,"BCOR mutation: 1 = mutated, 0 = not detected"
+CBL,"CBL mutation: 1 = mutated, 0 = not detected"
+CEBPA,"CEBPA mutation: 1 = mutated, 0 = not detected"
+CUX1,"CUX1 mutation: 1 = mutated, 0 = not detected"
+DNMT3A,"DNMT3A mutation: 1 = mutated, 0 = not detected"
+ETV6,"ETV6 mutation: 1 = mutated, 0 = not detected"
+EZH2,"EZH2 mutation: 1 = mutated, 0 = not detected"
+FLT3,"FLT3 mutation: 1 = mutated, 0 = not detected"
+GATA2,"GATA2 mutation: 1 = mutated, 0 = not detected"
+GNAS,"GNAS mutation: 1 = mutated, 0 = not detected"
+IDH1,"IDH1 mutation: 1 = mutated, 0 = not detected"
+IDH2,"IDH2 mutation: 1 = mutated, 0 = not detected"
+JAK2,"JAK2 mutation: 1 = mutated, 0 = not detected"
+KIT,"KIT mutation: 1 = mutated, 0 = not detected"
+KRAS,"KRAS mutation: 1 = mutated, 0 = not detected"
+MPL,"MPL mutation: 1 = mutated, 0 = not detected"
+NF1,"NF1 mutation: 1 = mutated, 0 = not detected"
+NPM1,"NPM1 mutation: 1 = mutated, 0 = not detected"
+NRAS,"NRAS mutation: 1 = mutated, 0 = not detected"
+PHF6,"PHF6 mutation: 1 = mutated, 0 = not detected"
+PTPN11,"PTPN11 mutation: 1 = mutated, 0 = not detected"
+RAD21,"RAD21 mutation: 1 = mutated, 0 = not detected"
+RUNX1,"RUNX1 mutation: 1 = mutated, 0 = not detected"
+SF3B1,"SF3B1 mutation: 1 = mutated, 0 = not detected"
+SRSF2,"SRSF2 mutation: 1 = mutated, 0 = not detected"
+STAG2,"STAG2 mutation: 1 = mutated, 0 = not detected"
+TET2,"TET2 mutation: 1 = mutated, 0 = not detected"
+TP53,"TP53 mutation: 1 = mutated, 0 = not detected"
+U2AF1,"U2AF1 mutation: 1 = mutated, 0 = not detected"
+WT1,"WT1 mutation: 1 = mutated, 0 = not detected"
+ZRSR2,"ZRSR2 mutation: 1 = mutated, 0 = not detected"
+cebpa_biallelic,1 if biallelic CEBPA (allelic state recorded only in the Tazi cohort)
+cyto_trisomy8,"Cytogenetic lesion (model input X.8): 1 = present, 0 = absent or not detected"
+cyto_complex,"Cytogenetic lesion (model input complex): 1 = present, 0 = absent or not detected"
+cyto_del17p,"Cytogenetic lesion (model input X.17): 1 = present, 0 = absent or not detected"
+cyto_del5q,"Cytogenetic lesion (model input X.5): 1 = present, 0 = absent or not detected"
+cyto_del7q,"Cytogenetic lesion (model input X.7): 1 = present, 0 = absent or not detected"
+cyto_inv16,"Cytogenetic lesion (model input inv.16.): 1 = present, 0 = absent or not detected"
+cyto_inv3,"Cytogenetic lesion (model input inv.3.): 1 = present, 0 = absent or not detected"
+cyto_t6_9,"Cytogenetic lesion (model input t.6.9.): 1 = present, 0 = absent or not detected"
+cyto_t8_21,"Cytogenetic lesion (model input t.8.21.): 1 = present, 0 = absent or not detected"
+cyto_t9_11,"Cytogenetic lesion (model input t.9.11.): 1 = present, 0 = absent or not detected"
+cyto_t9_22,"Cytogenetic lesion (model input t.9.22.): 1 = present, 0 = absent or not detected"
+cyto_t_v_11,"Cytogenetic lesion (model input t.v.11.): 1 = present, 0 = absent or not detected"
+os_years,"Overall survival time, years"
+os_status,"1 = death, 0 = censored"
+aml_transformation_years,"Time to recorded AML transformation or censoring, years (IWG-PM only)"
+aml_transformation_status,1 = recorded AML transformation (IWG-PM only)
+treatment,intensive / non-intensive / untreated
+eln2022,ELN2022 category (rule-based reconstruction for the discovery AML cohorts; source value for MD Anderson)
+eln2024,ELN2024 category for less-intensive therapy (352 Tazi NCRI-UK patients)
+ipssm_category,IPSS-M category
+ipssm_score,Continuous IPSS-M score
+marcs_class,MARCS class (frozen model)
+marcs_max_posterior,Posterior probability of the assigned class
+in_analysis,"FALSE for the 170 MD Anderson MPN patients, outside the MDS-AML spectrum"

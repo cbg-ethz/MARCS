@@ -1,0 +1,11 @@
+panel,group,n,events
+D1,secondary-type AML,120,102
+D1,TET2-dominant,222,90
+D1,other classes,170,103
+D1,SRSF2-dominant,446,321
+D4,TET2-dominant,52,19
+D4,SRSF2-dominant,18,12
+D5,MDS,180,102
+D5,AML,204,168
+D5,MDS/AML,61,46
+D5,CMML,19,12

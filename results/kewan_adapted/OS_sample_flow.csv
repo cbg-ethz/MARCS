@@ -1,0 +1,5 @@
+"profile","population","n","deaths","MARCS_raw_groups","MARCS_model_groups","taxonomy_raw_groups","taxonomy_model_groups"
+"requested_only","frozen_MDS",315,87,6,5,11,5
+"requested_only","WHO_v3_MDS",475,145,6,5,11,7
+"structural_omission","frozen_MDS",497,167,8,6,13,9
+"structural_omission","WHO_v3_MDS",742,264,8,6,13,10

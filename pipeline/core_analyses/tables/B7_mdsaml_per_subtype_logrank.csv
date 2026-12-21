@@ -1,0 +1,9 @@
+n,events,k,chisq,df,p,groups,subtype,scope,n_with_OS
+299,183,6,33.63091773132537,5,2.819696450413031e-6,RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,MR-Gen,all classes,299
+297,182,5,31.034587120710555,4,3.0120620908430153e-6,RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like,MR-Gen,classes with n>=10 (Fig 3 rule),299
+127,97,8,5.818431095348124,7,0.5611031825240016,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML; rearrangement-defined AML; low-blast myelodysplastic/CMML-like; SF3B1-dominant low-blast MDS,MR-Cyto,all classes,127
+110,82,4,1.9489222163100635,3,0.5830754766079256,TP53-complex; RUNX1/BCOR high-blast; U2AF1/ASXL1 dysplastic; oligomutated MDS/AML,MR-Cyto,classes with n>=10 (Fig 3 rule),127
+122,98,5,4.777564762502351,4,0.3108913751213451,TP53-complex; RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; oligomutated MDS/AML; low-blast myelodysplastic/CMML-like,TP53,all classes,122
+119,97,2,2.1318510336802334,1,0.1442664485898314,TP53-complex; oligomutated MDS/AML,TP53,classes with n>=10 (Fig 3 rule),122
+102,49,6,5.825202506403609,5,0.3236007950089944,RUNX1/BCOR high-blast; spliceosome–chromatin myelodysplasia-related; NPM1-mutant AML; oligomutated MDS/AML; rearrangement-defined AML; low-blast myelodysplastic/CMML-like,NOS,all classes,102
+91,42,2,2.4641038569867675,1,0.11647411464277478,oligomutated MDS/AML; low-blast myelodysplastic/CMML-like,NOS,classes with n>=10 (Fig 3 rule),102

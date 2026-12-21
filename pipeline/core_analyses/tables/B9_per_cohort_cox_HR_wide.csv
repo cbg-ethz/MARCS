@@ -1,0 +1,9 @@
+class,Tazi,Bernard,Kewan
+RUNX1/BCOR high-blast,0.40 (0.33-0.48),0.54 (0.43-0.69),0.34 (0.23-0.50)
+spliceosome–chromatin myelodysplasia-related,0.40 (0.34-0.46),1.36 (0.85-2.18),0.65 (0.44-0.96)
+U2AF1/ASXL1 dysplastic,0.38 (0.24-0.61),0.48 (0.38-0.60),0.33 (0.22-0.49)
+NPM1-mutant AML,0.25 (0.22-0.29),0.90 (0.42-1.92),0.53 (0.19-1.48)
+oligomutated MDS/AML,0.24 (0.20-0.29),0.34 (0.28-0.42),0.21 (0.15-0.30)
+rearrangement-defined AML,0.25 (0.21-0.29),1.09 (0.35-3.41),0.40 (0.26-0.62)
+low-blast myelodysplastic/CMML-like,0.25 (0.13-0.49),0.17 (0.14-0.22),0.09 (0.06-0.14)
+SF3B1-dominant low-blast MDS,0.26 (0.13-0.53),0.18 (0.14-0.21),0.09 (0.06-0.13)

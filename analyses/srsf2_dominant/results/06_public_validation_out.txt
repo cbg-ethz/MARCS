@@ -1,0 +1,108 @@
+H1. Clonal order of SRSF2 and its partners in the public cohorts
+  SRSF2 is the largest clone (within 0.05): MSK 57.8 % of 154 patients; Beat AML 38.9 % of 108 
+                cohort        gene     n partner_smaller similar partner_larger
+                <char>      <char> <int>           <num>   <num>          <num>
+ 1: MSK (MDS/CMML/AML)        TET2    74            45.9    36.5           17.6
+ 2: MSK (MDS/CMML/AML)       ASXL1    59            66.1    25.4            8.5
+ 3: MSK (MDS/CMML/AML)       RUNX1    44            65.9    20.5           13.6
+ 4: MSK (MDS/CMML/AML) RAS pathway    43            79.1    14.0            7.0
+ 5: MSK (MDS/CMML/AML)        IDH2    33            42.4    33.3           24.2
+ 6: MSK (MDS/CMML/AML)        JAK2    30            40.0    30.0           30.0
+ 7: MSK (MDS/CMML/AML)       STAG2    25            40.0     4.0           56.0
+ 8: MSK (MDS/CMML/AML)      DNMT3A    20            45.0    25.0           30.0
+ 9: MSK (MDS/CMML/AML)        TP53    17            70.6    23.5            5.9
+10: MSK (MDS/CMML/AML)      SETBP1    16            50.0    43.8            6.2
+11: MSK (MDS/CMML/AML)        IDH1    13            61.5    30.8            7.7
+12: MSK (MDS/CMML/AML)        BCOR    12            50.0     0.0           50.0
+13: MSK (MDS/CMML/AML)       CEBPA    12            75.0    16.7            8.3
+14: MSK (MDS/CMML/AML)        FLT3     8            62.5    37.5            0.0
+15:           Beat AML        IDH2    37            32.4    35.1           32.4
+16:           Beat AML       RUNX1    32            31.2    18.8           50.0
+17:           Beat AML       ASXL1    32            59.4    31.2            9.4
+18:           Beat AML       STAG2    23            47.8    39.1           13.0
+19:           Beat AML RAS pathway    23            65.2    21.7           13.0
+20:           Beat AML        TET2    20            20.0    35.0           45.0
+21:           Beat AML        NPM1    16            75.0    12.5           12.5
+22:           Beat AML        IDH1    16            37.5    37.5           25.0
+23:           Beat AML        BCOR    12            66.7    25.0            8.3
+24:           Beat AML        JAK2    10            50.0     0.0           50.0
+25:           Beat AML      DNMT3A     8            50.0    12.5           37.5
+26:           Beat AML      SETBP1     8            87.5    12.5            0.0
+27:           Beat AML        FLT3     8            62.5    12.5           25.0
+                cohort        gene     n partner_smaller similar partner_larger
+    median_diff   p_sign        q x_linked
+          <num>    <num>    <num>   <lgcl>
+ 1:      -0.044 2.56e-04 8.98e-04    FALSE
+ 2:      -0.099 1.24e-06 8.69e-06    FALSE
+ 3:      -0.107 1.06e-04 4.95e-04    FALSE
+ 4:      -0.295 3.11e-08 4.35e-07    FALSE
+ 5:      -0.015 1.63e-01 2.53e-01    FALSE
+ 6:      -0.009 8.56e-01 9.21e-01    FALSE
+ 7:       0.070 4.24e-01 5.78e-01     TRUE
+ 8:       0.006 8.24e-01 9.21e-01    FALSE
+ 9:      -0.279 2.35e-03 6.58e-03    FALSE
+10:      -0.066 4.54e-01 5.78e-01    FALSE
+11:      -0.123 3.42e-03 7.98e-03    FALSE
+12:      -0.010 1.00e+00 1.00e+00     TRUE
+13:      -0.183 3.86e-02 6.75e-02    FALSE
+14:      -0.310 7.81e-03 1.56e-02    FALSE
+15:       0.007 5.11e-01 6.04e-01    FALSE
+16:       0.043 1.10e-01 2.05e-01    FALSE
+17:      -0.069 3.33e-03 4.13e-02    FALSE
+18:      -0.044 3.47e-02 9.02e-02     TRUE
+19:      -0.124 1.06e-02 4.60e-02    FALSE
+20:       0.016 5.03e-01 6.04e-01    FALSE
+21:      -0.189 2.13e-02 6.91e-02    FALSE
+22:      -0.029 4.54e-01 6.04e-01    FALSE
+23:      -0.089 6.35e-03 4.13e-02     TRUE
+24:       0.002 1.00e+00 1.00e+00    FALSE
+25:      -0.036 7.27e-01 7.87e-01    FALSE
+26:      -0.142 7.03e-02 1.52e-01    FALSE
+27:      -0.190 2.89e-01 4.70e-01    FALSE
+    median_diff   p_sign        q x_linked
+
+H3. SRSF2-mutated patients in MSK by diagnosis:
+
+ AML CMML  MDS 
+ 215   29  134 
+
+H3. Co-mutations in SRSF2-mutated CMML versus MDS (MSK):
+    feature CMML_pct MDS_pct n_CMML n_MDS     OR      lo     hi       p      q
+     <char>    <num>   <num>  <int> <int>  <num>   <num>  <num>   <num>  <num>
+ 1:    TET2     75.9    42.5     29   134  4.209 1.59911  12.50 0.00176 0.0299
+ 2:    JAK2     13.8     1.5     29   134 10.322 1.39566 119.96 0.00961 0.0817
+ 3:   STAG2      3.4    16.4     29   134  0.183 0.00426   1.24 0.08079 0.3482
+ 4:  PTPN11      6.9     0.7     29   134  9.642 0.48608 582.97 0.08194 0.3482
+ 5:    IDH2      3.4    15.7     29   134  0.193 0.00449   1.31 0.12984 0.4415
+ 6:     NF1      6.9     2.2     29   134  3.203 0.25616  29.39 0.21641 0.6132
+ 7:   ASXL1     20.7    32.8     29   134  0.535 0.16613   1.48 0.26763 0.6186
+ 8:    BCOR      0.0     6.0     29   134  0.000 0.00000   2.71 0.35255 0.6186
+ 9:    TP53      0.0     6.0     29   134  0.000 0.00000   2.71 0.35255 0.6186
+10:    IDH1      0.0     6.7     29   134  0.000 0.00000   2.33 0.36390 0.6186
+11:     CBL     10.3     6.0     29   134  1.809 0.28999   8.21 0.41456 0.6407
+12:     RAS     27.6    20.1     29   134  1.506 0.51865   4.03 0.45401 0.6432
+13:  DNMT3A      6.9     4.5     29   134  1.575 0.14790   9.44 0.63330 0.8282
+14:    NRAS      3.4     8.2     29   134  0.401 0.00897   2.97 0.69478 0.8437
+15:   RUNX1     17.2    21.6     29   134  0.756 0.20694   2.27 0.80153 0.9084
+16:    KRAS      3.4     3.0     29   134  1.160 0.02277  12.31 1.00000 1.0000
+17:  SETBP1      0.0     3.0     29   134  0.000 0.00000   7.11 1.00000 1.0000
+
+H2. Beat AML, SRSF2-mutated patients with survival: 104  deaths: 73 
+
+H2. Overall survival by co-mutation within SRSF2-mutated Beat AML (age, sex):
+    feature carriers     n deaths    HR    lo    hi      p     q
+     <char>    <int> <int>  <num> <num> <num> <num>  <num> <num>
+ 1:    IDH2       36   104     73 0.568 0.341 0.944 0.0292 0.241
+ 2:   STAG2       22   104     73 1.862 1.040 3.332 0.0363 0.241
+ 3:     RAS       21   104     73 1.790 0.996 3.217 0.0516 0.241
+ 4:    BCOR       12   104     73 1.755 0.907 3.396 0.0947 0.327
+ 5:  DNMT3A        7   104     73 0.414 0.129 1.332 0.1390 0.327
+ 6:    FLT3       14   104     73 0.540 0.238 1.225 0.1403 0.327
+ 7:    NRAS       14   104     73 1.602 0.812 3.163 0.1744 0.349
+ 8:   ASXL1       29   104     73 1.391 0.828 2.338 0.2129 0.373
+ 9:    TET2       18   104     73 1.450 0.756 2.781 0.2630 0.409
+10:    IDH1       15   104     73 0.710 0.360 1.404 0.3251 0.455
+11:    KRAS        5   104     73 1.681 0.514 5.500 0.3903 0.497
+12:   RUNX1       31   104     73 1.130 0.683 1.870 0.6349 0.741
+13:  SETBP1        7   104     73 1.094 0.493 2.426 0.8252 0.830
+14:    NPM1       16   104     73 0.930 0.480 1.803 0.8296 0.830

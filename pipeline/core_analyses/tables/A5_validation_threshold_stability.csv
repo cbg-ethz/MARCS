@@ -1,0 +1,5 @@
+variable,discovery_median_all7180,validation_median_1323,validation_median_AML_MDS_1035,validation_n_nonmissing_1035,pct_validation_1035_above_discovery_cut
+AGE,64,66,66,1035,55.169082125603865
+HB,9.5,9.6,9.3,1035,42.1256038647343
+PLT,83,81,64,1035,41.06280193236715
+WBC,6,5.3,4,1035,34.78260869565217

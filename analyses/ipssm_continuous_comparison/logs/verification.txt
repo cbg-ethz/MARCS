@@ -1,0 +1,5 @@
+PASS: independent formula Cox models reproduce apparent C for MARCS and continuous IPSS-M in IWG-PM.
+PASS: cohort-stratified C matches summary(coxph) and concordance(formula): 0.753001001657.
+PASS: all 180 paired corrected differences equal the differences between corrected model C-indices.
+PASS: 36 configurations, 144 model rows, 72 nested likelihood-ratio tests; all B_success >= 450 of 500.
+PASS: WHO 2022 MDS complete-case n=1911 IWG-PM + 1104 Kewan = 3015; same patients across adjustments.

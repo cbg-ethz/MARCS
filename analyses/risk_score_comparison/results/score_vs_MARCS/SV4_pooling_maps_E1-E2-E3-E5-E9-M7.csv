@@ -1,0 +1,53 @@
+pop_id,population,group,n,deaths,model_group
+E1,"Tazi ELN2022-scored, OS",low-blast myelodysplastic/CMML-like,7,4,pooled (rare groups)
+E1,"Tazi ELN2022-scored, OS",NPM1-mutant AML,1042,553,NPM1-mutant AML
+E1,"Tazi ELN2022-scored, OS",oligomutated MDS/AML,215,112,oligomutated MDS/AML
+E1,"Tazi ELN2022-scored, OS",rearrangement-defined AML,772,369,rearrangement-defined AML
+E1,"Tazi ELN2022-scored, OS",RUNX1/BCOR high-blast,134,105,RUNX1/BCOR high-blast
+E1,"Tazi ELN2022-scored, OS",SF3B1-dominant low-blast MDS,1,1,pooled (rare groups)
+E1,"Tazi ELN2022-scored, OS",spliceosome–chromatin myelodysplasia-related,678,474,spliceosome–chromatin myelodysplasia-related
+E1,"Tazi ELN2022-scored, OS",TP53-complex,237,225,TP53-complex
+E1,"Tazi ELN2022-scored, OS",U2AF1/ASXL1 dysplastic,10,8,pooled (rare groups)
+E2,"Tazi, blast-defined AML, OS",low-blast myelodysplastic/CMML-like,4,2,pooled (rare groups)
+E2,"Tazi, blast-defined AML, OS",NPM1-mutant AML,41,30,NPM1-mutant AML
+E2,"Tazi, blast-defined AML, OS",oligomutated MDS/AML,208,109,oligomutated MDS/AML
+E2,"Tazi, blast-defined AML, OS",rearrangement-defined AML,316,172,rearrangement-defined AML
+E2,"Tazi, blast-defined AML, OS",RUNX1/BCOR high-blast,121,98,RUNX1/BCOR high-blast
+E2,"Tazi, blast-defined AML, OS",SF3B1-dominant low-blast MDS,1,1,pooled (rare groups)
+E2,"Tazi, blast-defined AML, OS",spliceosome–chromatin myelodysplasia-related,622,431,spliceosome–chromatin myelodysplasia-related
+E2,"Tazi, blast-defined AML, OS",TP53-complex,233,221,TP53-complex
+E2,"Tazi, blast-defined AML, OS",U2AF1/ASXL1 dysplastic,10,8,pooled (rare groups)
+E3,"Tazi, AML-MR, OS",low-blast myelodysplastic/CMML-like,3,2,pooled (rare groups)
+E3,"Tazi, AML-MR, OS",NPM1-mutant AML,4,3,pooled (rare groups)
+E3,"Tazi, AML-MR, OS",oligomutated MDS/AML,73,44,oligomutated MDS/AML
+E3,"Tazi, AML-MR, OS",rearrangement-defined AML,36,22,rearrangement-defined AML
+E3,"Tazi, AML-MR, OS",RUNX1/BCOR high-blast,118,96,RUNX1/BCOR high-blast
+E3,"Tazi, AML-MR, OS",SF3B1-dominant low-blast MDS,1,1,pooled (rare groups)
+E3,"Tazi, AML-MR, OS",spliceosome–chromatin myelodysplasia-related,367,274,spliceosome–chromatin myelodysplasia-related
+E3,"Tazi, AML-MR, OS",TP53-complex,232,220,TP53-complex
+E3,"Tazi, AML-MR, OS",U2AF1/ASXL1 dysplastic,10,8,pooled (rare groups)
+E5,"Tazi, age >=60, OS",low-blast myelodysplastic/CMML-like,2,2,pooled (rare groups)
+E5,"Tazi, age >=60, OS",NPM1-mutant AML,299,195,NPM1-mutant AML
+E5,"Tazi, age >=60, OS",oligomutated MDS/AML,64,45,oligomutated MDS/AML
+E5,"Tazi, age >=60, OS",rearrangement-defined AML,117,85,rearrangement-defined AML
+E5,"Tazi, age >=60, OS",RUNX1/BCOR high-blast,57,48,RUNX1/BCOR high-blast
+E5,"Tazi, age >=60, OS",spliceosome–chromatin myelodysplasia-related,216,181,spliceosome–chromatin myelodysplasia-related
+E5,"Tazi, age >=60, OS",TP53-complex,78,77,TP53-complex
+E5,"Tazi, age >=60, OS",U2AF1/ASXL1 dysplastic,5,5,pooled (rare groups)
+E9,"Tazi, ELN2022 adverse, OS",low-blast myelodysplastic/CMML-like,3,2,pooled (rare groups)
+E9,"Tazi, ELN2022 adverse, OS",NPM1-mutant AML,80,49,NPM1-mutant AML
+E9,"Tazi, ELN2022 adverse, OS",oligomutated MDS/AML,75,48,oligomutated MDS/AML
+E9,"Tazi, ELN2022 adverse, OS",rearrangement-defined AML,143,97,rearrangement-defined AML
+E9,"Tazi, ELN2022 adverse, OS",RUNX1/BCOR high-blast,127,102,RUNX1/BCOR high-blast
+E9,"Tazi, ELN2022 adverse, OS",spliceosome–chromatin myelodysplasia-related,498,364,spliceosome–chromatin myelodysplasia-related
+E9,"Tazi, ELN2022 adverse, OS",TP53-complex,236,224,TP53-complex
+E9,"Tazi, ELN2022 adverse, OS",U2AF1/ASXL1 dysplastic,10,8,pooled (rare groups)
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",NPM1-mutant AML,15,10,pooled (rare groups)
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",RUNX1/BCOR high-blast,252,166,RUNX1/BCOR high-blast
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",SF3B1-dominant low-blast MDS,85,53,SF3B1-dominant low-blast MDS
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",TP53-complex,294,222,TP53-complex
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",U2AF1/ASXL1 dysplastic,268,166,U2AF1/ASXL1 dysplastic
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",low-blast myelodysplastic/CMML-like,114,63,low-blast myelodysplastic/CMML-like
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",oligomutated MDS/AML,398,244,oligomutated MDS/AML
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",rearrangement-defined AML,69,39,rearrangement-defined AML
+M7,"Pooled, IPSS-M higher risk (MH-VH), OS",spliceosome–chromatin myelodysplasia-related,111,75,spliceosome–chromatin myelodysplasia-related

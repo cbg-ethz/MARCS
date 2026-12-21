@@ -1,0 +1,11 @@
+#!/usr/bin/env Rscript
+suppressPackageStartupMessages({library(aricode);library(ggplot2)})
+ROOT=normalizePath(Sys.getenv('MARCS_ROOT',unset=getwd()));OUT=file.path(ROOT,'results/class_resolution');dir.create(OUT,recursive=TRUE,showWarnings=FALSE)
+f9=readRDS(file.path(ROOT,'data/source/marcs_9k.rds'));f10=readRDS(file.path(ROOT,'data/source/marcs_k10.rds'))
+stopifnot(identical(names(f9$clustermembership),names(f10$clustermembership)))
+ct=table(k9=as.integer(f9$clustermembership),k10=as.integer(f10$clustermembership))
+write.csv(as.data.frame.matrix(ct),file.path(OUT,'k9_by_k10_counts.csv'))
+summ=do.call(rbind,lapply(seq_len(ncol(ct)),function(i){v=sort(ct[,i],decreasing=TRUE);data.frame(k10=i,n=sum(v),largest_k9=names(v)[1],largest_share=v[1]/sum(v),second_k9=names(v)[2],second_share=v[2]/sum(v),n_k9_contributors_ge10pct=sum(v/sum(v)>=.10))}))
+write.csv(summ,file.path(OUT,'k10_mixture_composition.csv'),row.names=FALSE)
+write.csv(data.frame(ARI=ARI(as.integer(f9$clustermembership),as.integer(f10$clustermembership))),file.path(OUT,'agreement.csv'),row.names=FALSE)
+print(summ);print(ct)

@@ -1,0 +1,13 @@
+"population","test","chisq","df","p"
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","MARCS added to age+sex",316.349386811966,6,2.56058186947084e-65
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","Tazi added to age+sex",441.061204856884,14,2.7553735986484e-85
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","MARCS added to Tazi+age+sex",44.2282774167215,6,6.66022876187854e-08
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","Tazi added to MARCS+age+sex",168.940095461636,14,1.12097337811371e-28
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","MARCS added to ELN2022+age+sex",167.491372176206,6,1.53100398171251e-33
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","Tazi added to ELN2022+age+sex",237.60361568824,14,1.04458113836075e-42
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","MARCS added to Tazi+ELN2022+age+sex",44.2326597879801,6,6.64690864260769e-08
+"Tazi, ELN2022-scored intensively treated AML (n=3096)","Tazi added to MARCS+ELN2022+age+sex",114.344903300003,14,8.00396806814809e-18
+"Tazi, all patients (n=3542)","MARCS added to age+sex",369.297763805742,7,9.08213189670157e-76
+"Tazi, all patients (n=3542)","Tazi added to age+sex",476.311405576307,14,9.66405887240408e-93
+"Tazi, all patients (n=3542)","MARCS added to Tazi+age+sex",42.1293703443007,7,4.91004579908543e-07
+"Tazi, all patients (n=3542)","Tazi added to MARCS+age+sex",149.143012114873,14,1.06660480386288e-24

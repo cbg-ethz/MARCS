@@ -1,0 +1,97 @@
+category,class,n,framework
+TP53-complex,TP53-complex,194,IWG-PM
+mNOS,oligomutated MDS/AML,86,IWG-PM
+No-event,SF3B1-dominant low-blast MDS,85,IWG-PM
+SRSF2,low-blast myelodysplastic/CMML-like,21,IWG-PM
+SF3B1,SF3B1-dominant low-blast MDS,343,IWG-PM
+CCUS-like,oligomutated MDS/AML,73,IWG-PM
+No-event,oligomutated MDS/AML,55,IWG-PM
+del(5q),oligomutated MDS/AML,43,IWG-PM
+AML-like,oligomutated MDS/AML,23,IWG-PM
+U2AF1-34,U2AF1/ASXL1 dysplastic,12,IWG-PM
+IDH-STAG2,RUNX1/BCOR high-blast,116,IWG-PM
+IDH-STAG2,oligomutated MDS/AML,34,IWG-PM
+bi-TET2,low-blast myelodysplastic/CMML-like,194,IWG-PM
+mNOS,SF3B1-dominant low-blast MDS,65,IWG-PM
+DDX41,oligomutated MDS/AML,38,IWG-PM
+ZRSR2,low-blast myelodysplastic/CMML-like,14,IWG-PM
+DDX41,SF3B1-dominant low-blast MDS,12,IWG-PM
+bi-TET2,oligomutated MDS/AML,5,IWG-PM
+bi-TET2,SF3B1-dominant low-blast MDS,66,IWG-PM
+CCUS-like,low-blast myelodysplastic/CMML-like,52,IWG-PM
+IDH-STAG2,U2AF1/ASXL1 dysplastic,34,IWG-PM
+U2AF1-157,SF3B1-dominant low-blast MDS,7,IWG-PM
+ZRSR2,SF3B1-dominant low-blast MDS,13,IWG-PM
+EZH2-ASXL1,U2AF1/ASXL1 dysplastic,75,IWG-PM
+EZH2-ASXL1,SF3B1-dominant low-blast MDS,3,IWG-PM
+SF3B1,oligomutated MDS/AML,24,IWG-PM
+mNOS,U2AF1/ASXL1 dysplastic,20,IWG-PM
+-7/SETBP1,TP53-complex,15,IWG-PM
+bi-TET2,RUNX1/BCOR high-blast,16,IWG-PM
+BCOR/L1,oligomutated MDS/AML,43,IWG-PM
+IDH-STAG2,SF3B1-dominant low-blast MDS,24,IWG-PM
+TP53-complex,oligomutated MDS/AML,44,IWG-PM
+-7/SETBP1,U2AF1/ASXL1 dysplastic,30,IWG-PM
+U2AF1-157,U2AF1/ASXL1 dysplastic,35,IWG-PM
+SRSF2,RUNX1/BCOR high-blast,9,IWG-PM
+IDH-STAG2,low-blast myelodysplastic/CMML-like,8,IWG-PM
+del(5q),spliceosome–chromatin myelodysplasia-related,1,IWG-PM
+del(5q),SF3B1-dominant low-blast MDS,18,IWG-PM
+CCUS-like,TP53-complex,5,IWG-PM
+SRSF2,oligomutated MDS/AML,4,IWG-PM
+-7/SETBP1,low-blast myelodysplastic/CMML-like,8,IWG-PM
+EZH2-ASXL1,RUNX1/BCOR high-blast,6,IWG-PM
+U2AF1-34,oligomutated MDS/AML,23,IWG-PM
+bi-TET2,U2AF1/ASXL1 dysplastic,7,IWG-PM
+-7/SETBP1,oligomutated MDS/AML,24,IWG-PM
+del(5q),U2AF1/ASXL1 dysplastic,1,IWG-PM
+der(1;7),oligomutated MDS/AML,9,IWG-PM
+BCOR/L1,SF3B1-dominant low-blast MDS,13,IWG-PM
+TP53-complex,low-blast myelodysplastic/CMML-like,1,IWG-PM
+TP53-complex,RUNX1/BCOR high-blast,2,IWG-PM
+DDX41,low-blast myelodysplastic/CMML-like,10,IWG-PM
+ZRSR2,U2AF1/ASXL1 dysplastic,2,IWG-PM
+U2AF1-157,low-blast myelodysplastic/CMML-like,1,IWG-PM
+-7/SETBP1,RUNX1/BCOR high-blast,18,IWG-PM
+DDX41,RUNX1/BCOR high-blast,6,IWG-PM
+U2AF1-34,TP53-complex,1,IWG-PM
+U2AF1-34,SF3B1-dominant low-blast MDS,9,IWG-PM
+del(5q),RUNX1/BCOR high-blast,1,IWG-PM
+mNOS,spliceosome–chromatin myelodysplasia-related,3,IWG-PM
+SF3B1,U2AF1/ASXL1 dysplastic,5,IWG-PM
+TP53-complex,SF3B1-dominant low-blast MDS,6,IWG-PM
+mNOS,TP53-complex,5,IWG-PM
+CCUS-like,SF3B1-dominant low-blast MDS,31,IWG-PM
+del(5q),low-blast myelodysplastic/CMML-like,2,IWG-PM
+SRSF2,SF3B1-dominant low-blast MDS,14,IWG-PM
+BCOR/L1,spliceosome–chromatin myelodysplasia-related,11,IWG-PM
+-7/SETBP1,spliceosome–chromatin myelodysplasia-related,1,IWG-PM
+TP53-complex,U2AF1/ASXL1 dysplastic,7,IWG-PM
+BCOR/L1,U2AF1/ASXL1 dysplastic,8,IWG-PM
+der(1;7),SF3B1-dominant low-blast MDS,2,IWG-PM
+AML-like,SF3B1-dominant low-blast MDS,3,IWG-PM
+U2AF1-157,oligomutated MDS/AML,11,IWG-PM
+-7/SETBP1,SF3B1-dominant low-blast MDS,12,IWG-PM
+SF3B1,TP53-complex,1,IWG-PM
+BCOR/L1,low-blast myelodysplastic/CMML-like,5,IWG-PM
+del(5q),TP53-complex,5,IWG-PM
+AML-like,NPM1-mutant AML,10,IWG-PM
+DDX41,TP53-complex,3,IWG-PM
+bi-TET2,TP53-complex,2,IWG-PM
+der(1;7),TP53-complex,1,IWG-PM
+BCOR/L1,RUNX1/BCOR high-blast,9,IWG-PM
+TP53-complex,rearrangement-defined AML,1,IWG-PM
+U2AF1-34,spliceosome–chromatin myelodysplasia-related,2,IWG-PM
+mNOS,low-blast myelodysplastic/CMML-like,1,IWG-PM
+AML-like,RUNX1/BCOR high-blast,2,IWG-PM
+mNOS,rearrangement-defined AML,2,IWG-PM
+CCUS-like,spliceosome–chromatin myelodysplasia-related,2,IWG-PM
+AML-like,TP53-complex,2,IWG-PM
+mNOS,RUNX1/BCOR high-blast,1,IWG-PM
+CCUS-like,RUNX1/BCOR high-blast,1,IWG-PM
+TP53-complex,spliceosome–chromatin myelodysplasia-related,1,IWG-PM
+AML-like,spliceosome–chromatin myelodysplasia-related,2,IWG-PM
+AML-like,U2AF1/ASXL1 dysplastic,1,IWG-PM
+IDH-STAG2,spliceosome–chromatin myelodysplasia-related,1,IWG-PM
+SRSF2,TP53-complex,1,IWG-PM
+der(1;7),U2AF1/ASXL1 dysplastic,1,IWG-PM

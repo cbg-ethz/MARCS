@@ -1,0 +1,25 @@
+"ELN2022","MARCS","ELN2027","Freq"
+"ELN2022_favorable","fusion-enriched AML","ELN2027_favorable",320
+"ELN2022_favorable","NPM1-mutant AML","ELN2027_favorable",401
+"ELN2022_adverse","NPM1-mutant AML","ELN2027_favorable",2
+"ELN2022_favorable","oligomutated","ELN2027_favorable",6
+"ELN2022_favorable","secondary-type AML","ELN2027_favorable",7
+"ELN2022_favorable","SRSF2-dominant","ELN2027_favorable",7
+"ELN2022_favorable","TET2-dominant","ELN2027_favorable",3
+"ELN2022_favorable","TP53-complex","ELN2027_favorable",1
+"ELN2022_intermediate","fusion-enriched AML","ELN2027_intermediate",309
+"ELN2022_intermediate","NPM1-mutant AML","ELN2027_intermediate",561
+"ELN2022_adverse","NPM1-mutant AML","ELN2027_intermediate",72
+"ELN2022_intermediate","oligomutated","ELN2027_intermediate",134
+"ELN2022_intermediate","secondary-type AML","ELN2027_intermediate",173
+"ELN2022_adverse","secondary-type AML","ELN2027_intermediate",5
+"ELN2022_intermediate","SF3B1-dominant","ELN2027_intermediate",1
+"ELN2022_intermediate","TET2-dominant","ELN2027_intermediate",1
+"ELN2022_adverse","ASXL1-dysplastic","ELN2027_adverse",10
+"ELN2022_adverse","fusion-enriched AML","ELN2027_adverse",143
+"ELN2022_adverse","NPM1-mutant AML","ELN2027_adverse",6
+"ELN2022_adverse","oligomutated","ELN2027_adverse",75
+"ELN2022_adverse","secondary-type AML","ELN2027_adverse",493
+"ELN2022_adverse","SRSF2-dominant","ELN2027_adverse",127
+"ELN2022_adverse","TET2-dominant","ELN2027_adverse",3
+"ELN2022_adverse","TP53-complex","ELN2027_adverse",236

@@ -1,0 +1,39 @@
+input,group,present_in_validation
+ASXL1,IPSS-M main gene,yes
+CBL,IPSS-M main gene,yes
+DNMT3A,IPSS-M main gene,yes
+ETV6,IPSS-M main gene,yes
+EZH2,IPSS-M main gene,yes
+FLT3,IPSS-M main gene,yes
+IDH2,IPSS-M main gene,yes
+KRAS,IPSS-M main gene,yes
+MLL_PTD,IPSS-M main gene,MLL (gene-level; PTD not distinguishable)
+NPM1,IPSS-M main gene,yes
+NRAS,IPSS-M main gene,yes
+RUNX1,IPSS-M main gene,yes
+SF3B1,IPSS-M main gene,yes
+SRSF2,IPSS-M main gene,yes
+TP53multi,IPSS-M main gene,no (TP53 binary only)
+U2AF1,IPSS-M main gene,yes
+BCOR,IPSS-M residual gene,yes
+BCORL1,IPSS-M residual gene,yes
+CEBPA,IPSS-M residual gene,yes
+ETNK1,IPSS-M residual gene,yes
+GATA2,IPSS-M residual gene,yes
+GNB1,IPSS-M residual gene,no
+IDH1,IPSS-M residual gene,yes
+NF1,IPSS-M residual gene,yes
+PHF6,IPSS-M residual gene,yes
+PPM1D,IPSS-M residual gene,no
+PRPF8,IPSS-M residual gene,no
+PTPN11,IPSS-M residual gene,yes
+SETBP1,IPSS-M residual gene,yes
+STAG2,IPSS-M residual gene,yes
+WT1,IPSS-M residual gene,yes
+IPSS-R cytogenetic category (full karyotype),cytogenetics,"no (only -5/5q, -7/7q, +8, -Y, 11q, inv(16), t(8;21), 20q)"
+complex karyotype,cytogenetics,no
+del(17p)/-17,cytogenetics,no
+TP53 allelic state (multi-hit),TP53,no
+BM blasts,clinical,yes
+Hb,clinical,yes
+PLT,clinical,yes

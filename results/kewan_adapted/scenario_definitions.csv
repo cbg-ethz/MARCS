@@ -1,0 +1,6 @@
+"profile","role","changes"
+"requested_only","requested analysis","Omit MLL-PTD/MYC terms; CK defines TP53-complex; TP53 mutation without CK presumed single-hit"
+"structural_omission","structural sensitivity","Requested changes plus omission of unrecorded inv(3) and der(1;7)"
+"structural_U2AF1","coverage strategy only","Structural sensitivity plus combined U2AF1 gene-level group"
+"structural_U2AF1_chr7","coverage strategy only","Combined U2AF1 plus chromosome-7 loss (monosomy 7/del7q) and SETBP1 proxy group"
+"gene_level_proxies","coverage strategy only","Previous changes plus all IDH2 hotspots and TET2/SRSF2 co-mutation proxy; not bi-TET2"

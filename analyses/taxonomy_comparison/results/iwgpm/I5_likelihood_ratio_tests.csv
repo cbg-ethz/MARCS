@@ -1,0 +1,5 @@
+"population","test","chisq","df","p"
+"IWG-PM cohort, original IWG-PM labels (n=2239)","MARCS added to IWG-PM+age+sex",73.2554254781917,7,3.24010872382741e-13
+"IWG-PM cohort, original IWG-PM labels (n=2239)","IWG-PM added to MARCS+age+sex",138.546640813036,17,4.17803178047105e-21
+"IWG-PM cohort, original IWG-PM labels (n=2239)","MARCS added to IWG-PM+IPSS-M+age+sex",15.2700791606167,7,0.0326890827060541
+"IWG-PM cohort, original IWG-PM labels (n=2239)","IWG-PM added to MARCS+IPSS-M+age+sex",26.1222798157978,17,0.0722613506187254

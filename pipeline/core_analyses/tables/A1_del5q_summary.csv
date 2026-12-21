@@ -1,0 +1,7 @@
+grp,definition,n,TP53_mut,complex_karyotype,ge1_additional_driver_gene,ge2_additional_driver_genes,ge1_driver_gene_excl_TP53,median_n_driver_excl_TP53,TP53_or_complex_or_other_cyto,no_lesion_beyond_del5q,median_n_driver_genes,ge1_additional_cyto_lesion,del7,del17,source_diag_isolated_del5q,Bernard,Kewan,Tazi
+TP53-complex members,WHO 2022 MDS-5q (62),44,38,43,44,18,20,0,44,0,1,43,17,7,0,43,0,1
+all,WHO 2022 MDS-5q (62),62,39,46,57,24,33,1,48,4,1,46,17,7,0,57,4,1
+other classes,WHO 2022 MDS-5q (62),18,1,3,13,6,13,1,4,4,1,3,0,0,0,14,4,0
+TP53-complex members,ICC MDS-5q (136),93,83,89,91,36,39,0,93,0,1,91,42,15,0,88,0,5
+all,ICC MDS-5q (136),136,87,97,124,55,72,1,106,7,1,100,44,15,0,129,1,6
+other classes,ICC MDS-5q (136),43,4,8,33,19,33,1,13,7,1,9,2,0,0,41,1,1

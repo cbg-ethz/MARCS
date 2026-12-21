@@ -1,0 +1,13 @@
+set,endpoint,n,events,class_LRT_chisq,class_df,class_LRT_p,class_Wald_p,interaction_LRT_chisq,interaction_df,interaction_LRT_p,note
+"primary: 2,200 (classes >=10)",AML transformation (Fine-Gray),2200,338,17.81147208216862,6,0.006721018323866564,0.020398607799083115,11.514772882854231,6,0.07371141005330509,
+"primary: 2,200 (classes >=10)",AML transformation (cause-specific),2200,338,13.368647807519665,6,0.037541324897169846,NA,11.436886133846201,6,0.07577668098690271,
+"primary: 2,200 (classes >=10)",death without AML (cause-specific),2200,778,19.516185834425414,6,0.0033751338436057592,NA,10.800107640036003,6,0.09475432409368467,
+sensitivity: HSCT as 3rd competing event,AML transformation (Fine-Gray),2194,326,20.724058328211868,6,0.002056178821996552,0.007289949203464855,11.03955896566822,6,0.08716148223542661,178 HSCT before AML/death (event 3); 6 transplanted without date excluded
+sensitivity: HSCT as 3rd competing event,AML transformation (cause-specific),2194,326,17.364475780612793,6,0.008033071766066041,NA,11.566426502165996,6,0.07237039832965605,178 HSCT before AML/death (event 3); 6 transplanted without date excluded
+sensitivity: HSCT as 3rd competing event,death without AML (cause-specific),2194,714,16.198587357166616,6,0.012726842719225397,NA,13.721218621449225,6,0.03291016357118498,178 HSCT before AML/death (event 3); 6 transplanted without date excluded
+sensitivity: censored at HSCT,AML transformation (Fine-Gray),2194,326,21.70366349141841,6,0.0013700334595039068,0.00628856817730683,11.089194516180214,6,0.08565857663269762,178 censored at HSCT
+sensitivity: censored at HSCT,AML transformation (cause-specific),2194,326,17.364475780612793,6,0.008033071766066041,NA,11.566426502165996,6,0.07237039832965605,178 censored at HSCT
+sensitivity: censored at HSCT,death without AML (cause-specific),2194,714,16.198587357166616,6,0.012726842719225397,NA,13.721218621449225,6,0.03291016357118498,178 censored at HSCT
+sensitivity: + treatment group (complete cases),AML transformation (Fine-Gray),2088,328,15.933801353933632,6,0.014113727398352703,0.039023127668530985,10.194496339973739,6,0.11669671331230536,112 with missing treatment excluded
+sensitivity: + treatment group (complete cases),AML transformation (cause-specific),2088,328,11.445122138317402,6,0.07555580805024696,NA,10.801530775604078,6,0.0947074781927634,112 with missing treatment excluded
+sensitivity: + treatment group (complete cases),death without AML (cause-specific),2088,717,19.74335315793178,6,0.0030761490236184403,NA,11.66232834690527,6,0.06993996198749142,112 with missing treatment excluded

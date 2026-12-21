@@ -1,0 +1,10 @@
+class,MR cytogenetics,>=2 MR genes,single MR gene only,history only
+TP53-complex,257,0,0,0
+RUNX1/BCOR high-blast,7,79,68,0
+spliceosome–chromatin myelodysplasia-related,138,101,221,7
+U2AF1/ASXL1 dysplastic,2,10,0,0
+NPM1-mutant AML,0,0,2,3
+oligomutated MDS/AML,21,8,46,10
+rearrangement-defined AML,16,0,12,7
+low-blast myelodysplastic/CMML-like,0,1,3,0
+SF3B1-dominant low-blast MDS,0,0,1,1

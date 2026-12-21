@@ -1,0 +1,4 @@
+population,label,n,AML,death_noAML,k_classes,ref,interaction_chisq,interaction_df,interaction_p,class_any_chisq,class_any_df,class_any_p,covariates_by_cause
+VL/L/ML,IWG-PM VL/L/ML continuous IPSS-M,1231,65,341,6,oligomutated MDS/AML,25.844116794340152,5,9.566691474930553e-5,37.211842501043975,10,5.201098982856751e-5,ipssm_s1 + ipssm_s2 + ipssm_s3 + age_s1 + age_s2 + age_s3 + SEXm
+VL/L,IWG-PM VL/L continuous IPSS-M,990,42,264,6,oligomutated MDS/AML,19.342663940571583,5,0.001659108198162863,33.549381966929104,10,2.2011857952556374e-4,ipssm_s1 + ipssm_s2 + ipssm_s3 + age_s1 + age_s2 + age_s3 + SEXm
+MH/H/VH,IWG-PM MH/H/VH continuous IPSS-M,968,273,436,7,oligomutated MDS/AML,7.313756482502868,6,0.2928031529323397,15.306482869871616,12,0.22510216122636187,ipssm_s1 + ipssm_s2 + ipssm_s3 + age_s1 + age_s2 + age_s3 + SEXm

@@ -1,0 +1,10 @@
+class,old_WHO_AMLMRC,new_WHO_AMLMR,new_WHO_AMLMR_prov,new_ICC_AML_MRGen,new_ICC_AML_MRCyto,new_ICC_MDSAML_MRGen,new_ICC_MDSAML_MRCyto
+TP53-complex,287,257,279,23,59,11,4
+RUNX1/BCOR high-blast,189,154,178,151,0,99,0
+spliceosome–chromatin myelodysplasia-related,554,467,523,481,84,12,1
+U2AF1/ASXL1 dysplastic,48,12,12,12,0,72,0
+NPM1-mutant AML,2,5,5,2,0,0,0
+oligomutated MDS/AML,146,85,103,59,19,94,16
+rearrangement-defined AML,57,35,42,14,29,0,1
+low-blast myelodysplastic/CMML-like,82,4,4,4,0,51,1
+SF3B1-dominant low-blast MDS,85,2,2,1,0,3,0

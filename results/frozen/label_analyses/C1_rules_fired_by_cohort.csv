@@ -1,0 +1,66 @@
+system,rule,Tazi,Kewan,Bernard
+WHO 2022,W0 source AML with BM <20% (PB unknown),122,5,0
+WHO 2022,"W1 defining genetic abnormality: CEBPA biallelic, blasts >=20%",110,0,0
+WHO 2022,W1 defining genetic abnormality: NPM1,1106,13,24
+WHO 2022,W1 defining genetic abnormality: inv(16),174,0,0
+WHO 2022,W1 defining genetic abnormality: inv(3)/t(3;3),44,0,4
+WHO 2022,W1 defining genetic abnormality: t(6;9),32,0,1
+WHO 2022,W1 defining genetic abnormality: t(8;21),163,0,0
+WHO 2022,W1 defining genetic abnormality: t(9;11)/t(v;11),143,0,10
+WHO 2022,"W1 defining genetic abnormality: t(9;22), blasts >=20%",9,0,0
+WHO 2022,W1x t(9;22) with blasts <20% (CML vs MDS not resolvable),0,0,1
+WHO 2022,W2 MDS/MPN from source WHO 2016: CMML,0,0,223
+WHO 2022,W2 MDS/MPN from source WHO 2016: MDS/MPN-U,0,0,42
+WHO 2022,W2 MDS/MPN from source WHO 2016: aCML,0,0,4
+WHO 2022,W2 MDS/MPN from source: MDS/MPN-RS-T + SF3B1,0,0,29
+WHO 2022,"W2 MDS/MPN from source: MDS/MPN-RS-T, SF3B1 wt",0,0,5
+WHO 2022,W3a AML-MR: MR cytogenetics,441,50,0
+WHO 2022,W3b AML-MR: MR gene mutation,552,77,0
+WHO 2022,W3c AML-MR: history of antecedent haematological disorder,28,0,0
+WHO 2022,W3d AML defined by differentiation,618,108,0
+WHO 2022,W4a MDS-biTP53: multi-hit (IWG-PM allelic state),0,0,182
+WHO 2022,W4a MDS-biTP53: proxy TP53 + complex karyotype or -17/17p,0,49,0
+WHO 2022,"W4b MDS-5q: del(5q) +/-1 other (not -7), no CK, BM <5% (PB <2%)",0,1,10
+WHO 2022,"W4c MDS-SF3B1: SF3B1, BM <5%, no del(5q)/-7/CK",0,209,371
+WHO 2022,"W4c' MDS-LB-RS: ring sideroblasts >=15% (IWG-PM), SF3B1 wt",0,0,18
+WHO 2022,W4d MDS-IB2: BM 10-19% or PB 5-19%,0,175,297
+WHO 2022,W4e MDS-IB1: BM 5-9% or PB 2-4%,0,217,334
+WHO 2022,W4f MDS-LB: BM <5% (PB <2% where recorded),0,453,726
+ICC 2022,"I0 source AML with BM <20% (PB unknown); BM-only rule: I3b MDS/AML-TP53: TP53 mutated, blasts 10-19% (VAF unknown)",16,0,0
+ICC 2022,I0 source AML with BM <20% (PB unknown); BM-only rule: I3c MDS-TP53: TP53 + complex karyotype,6,0,0
+ICC 2022,I0 source AML with BM <20% (PB unknown); BM-only rule: I4a MDS/AML MR gene mutation,47,0,0
+ICC 2022,I0 source AML with BM <20% (PB unknown); BM-only rule: I4b MDS/AML MR cytogenetics,8,0,0
+ICC 2022,I0 source AML with BM <20% (PB unknown); BM-only rule: I4c MDS/AML NOS,10,0,0
+ICC 2022,"I0 source AML with BM <20% (PB unknown); BM-only rule: I5b MDS-SF3B1: SF3B1 (VAF unknown), BM <5%, no del(5q)/-7/inv(3)/CK/RUNX1",1,0,0
+ICC 2022,I0 source AML with BM <20% (PB unknown); BM-only rule: I5c MDS-EB: BM 5-9% or PB 2-9%,17,1,0
+ICC 2022,"I0 source AML with BM <20% (PB unknown); BM-only rule: I5d MDS, NOS: BM <5% (PB <2% where recorded)",30,5,0
+ICC 2022,"I1 recurrent abnormality: CEBPA biallelic (bZIP proxy), blasts >=10%",111,0,0
+ICC 2022,"I1 recurrent abnormality: NPM1, blasts >=10%",1099,9,13
+ICC 2022,"I1 recurrent abnormality: inv(16), blasts >=10%",171,0,0
+ICC 2022,"I1 recurrent abnormality: inv(3)/t(3;3), blasts >=10%",43,0,0
+ICC 2022,"I1 recurrent abnormality: t(6;9), blasts >=10%",32,0,0
+ICC 2022,"I1 recurrent abnormality: t(8;21), blasts >=10%",161,0,0
+ICC 2022,"I1 recurrent abnormality: t(9;11), blasts >=10%",47,0,1
+ICC 2022,"I1 recurrent abnormality: t(9;22), blasts >=20%",9,0,0
+ICC 2022,"I1 recurrent abnormality: t(v;11), blasts >=10%",95,0,3
+ICC 2022,I1x t(9;22) with 10-19% blasts (CML-AP/BP vs MDS/AML),0,0,1
+ICC 2022,I2 MDS/MPN from source WHO 2016: CMML,0,0,226
+ICC 2022,I2 MDS/MPN from source WHO 2016: MDS/MPN-U,0,0,43
+ICC 2022,I2 MDS/MPN from source WHO 2016: aCML,0,0,4
+ICC 2022,I2 MDS/MPN from source: MDS/MPN-RS-T + SF3B1,0,0,29
+ICC 2022,"I2 MDS/MPN from source: MDS/MPN-RS-T, SF3B1 wt",0,0,5
+ICC 2022,"I3a AML-TP53: TP53 mutated, blasts >=20% (VAF unknown)",208,14,0
+ICC 2022,"I3b MDS/AML-TP53: TP53 mutated, blasts 10-19% (VAF unknown)",0,18,85
+ICC 2022,I3c MDS-TP53: TP53 + complex karyotype,0,31,0
+ICC 2022,I3c MDS-TP53: multi-hit (IWG-PM allelic state),0,0,112
+ICC 2022,I3c MDS-TP53: single-hit + complex karyotype (IWG-PM),0,0,14
+ICC 2022,I4a AML MR gene mutation,747,109,0
+ICC 2022,I4a MDS/AML MR gene mutation,0,131,211
+ICC 2022,I4b AML MR cytogenetics,191,34,0
+ICC 2022,I4b MDS/AML MR cytogenetics,0,10,13
+ICC 2022,I4c AML NOS,493,78,0
+ICC 2022,I4c MDS/AML NOS,0,34,51
+ICC 2022,"I5a MDS-del(5q): del(5q) +/-1 other (not -7), no CK, BM <5%",0,1,10
+ICC 2022,"I5b MDS-SF3B1: SF3B1 (VAF unknown), BM <5%, no del(5q)/-7/inv(3)/CK/RUNX1",0,203,355
+ICC 2022,I5c MDS-EB: BM 5-9% or PB 2-9%,0,218,344
+ICC 2022,"I5d MDS, NOS: BM <5% (PB <2% where recorded)",0,461,761

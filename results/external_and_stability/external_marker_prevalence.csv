@@ -1,0 +1,199 @@
+"class","gene","external_pct","discovery_pct","n_external","abs_diff"
+"fusion-enriched AML","TP53",3.66,1.15,82,2.51
+"fusion-enriched AML","NPM1",0,0,82,0
+"fusion-enriched AML","SF3B1",0,0.69,82,0.69
+"fusion-enriched AML","SRSF2",0,0.11,82,0.11
+"fusion-enriched AML","ASXL1",6.1,1.84,82,4.26
+"fusion-enriched AML","U2AF1",0,0.8,82,0.8
+"fusion-enriched AML","TET2",7.32,5.29,82,2.03
+"fusion-enriched AML","RUNX1",0,0.8,82,0.8
+"fusion-enriched AML","DNMT3A",3.66,2.3,82,1.36
+"fusion-enriched AML","FLT3",31.71,23.79,82,7.92
+"fusion-enriched AML","IDH1",0,0.34,82,0.34
+"fusion-enriched AML","IDH2",2.44,0.92,82,1.52
+"fusion-enriched AML","NRAS",28.05,19.54,82,8.51
+"fusion-enriched AML","KRAS",10.98,6.67,82,4.31
+"fusion-enriched AML","EZH2",3.66,2.64,82,1.02
+"fusion-enriched AML","STAG2",0,0.34,82,0.34
+"fusion-enriched AML","BCOR",0,0,82,0
+"fusion-enriched AML","CBL",6.1,1.95,82,4.15
+"fusion-enriched AML","ETV6",0,0.69,82,0.69
+"fusion-enriched AML","PHF6",0,0.69,82,0.69
+"fusion-enriched AML","WT1",14.63,11.15,82,3.48
+"fusion-enriched AML","ZRSR2",0,0,82,0
+"TET2-dominant low-blast","TP53",2.54,0.58,118,1.96
+"TET2-dominant low-blast","NPM1",0.85,0,118,0.85
+"TET2-dominant low-blast","SF3B1",0,1.15,118,1.15
+"TET2-dominant low-blast","SRSF2",50.85,45,118,5.85
+"TET2-dominant low-blast","ASXL1",27.12,15.96,118,11.16
+"TET2-dominant low-blast","U2AF1",3.39,2.31,118,1.08
+"TET2-dominant low-blast","TET2",88.14,91.73,118,3.59
+"TET2-dominant low-blast","RUNX1",8.47,6.15,118,2.32
+"TET2-dominant low-blast","DNMT3A",7.63,5.19,118,2.44
+"TET2-dominant low-blast","FLT3",0,0,118,0
+"TET2-dominant low-blast","IDH1",0.85,0.77,118,0.08
+"TET2-dominant low-blast","IDH2",1.69,2.12,118,0.43
+"TET2-dominant low-blast","NRAS",5.08,5.19,118,0.11
+"TET2-dominant low-blast","KRAS",10.17,8.46,118,1.71
+"TET2-dominant low-blast","EZH2",0,0.58,118,0.58
+"TET2-dominant low-blast","STAG2",0,0.58,118,0.58
+"TET2-dominant low-blast","BCOR",0,0.58,118,0.58
+"TET2-dominant low-blast","CBL",14.41,9.23,118,5.18
+"TET2-dominant low-blast","ETV6",0,0,118,0
+"TET2-dominant low-blast","PHF6",5.08,5.58,118,0.5
+"TET2-dominant low-blast","WT1",0,1.35,118,1.35
+"TET2-dominant low-blast","ZRSR2",17.8,21.35,118,3.55
+"spliceosome–chromatin myelodysplasia-related","TP53",4.88,1.97,82,2.91
+"spliceosome–chromatin myelodysplasia-related","NPM1",3.66,1.97,82,1.69
+"spliceosome–chromatin myelodysplasia-related","SF3B1",14.63,8.65,82,5.98
+"spliceosome–chromatin myelodysplasia-related","SRSF2",8.54,13.36,82,4.82
+"spliceosome–chromatin myelodysplasia-related","ASXL1",12.2,13.91,82,1.71
+"spliceosome–chromatin myelodysplasia-related","U2AF1",9.76,10.84,82,1.08
+"spliceosome–chromatin myelodysplasia-related","TET2",12.2,17.96,82,5.76
+"spliceosome–chromatin myelodysplasia-related","RUNX1",35.37,37.24,82,1.87
+"spliceosome–chromatin myelodysplasia-related","DNMT3A",37.8,23.77,82,14.03
+"spliceosome–chromatin myelodysplasia-related","FLT3",47.56,29.13,82,18.43
+"spliceosome–chromatin myelodysplasia-related","IDH1",9.76,9.86,82,0.0999999999999996
+"spliceosome–chromatin myelodysplasia-related","IDH2",17.07,11.17,82,5.9
+"spliceosome–chromatin myelodysplasia-related","NRAS",31.71,23.22,82,8.49
+"spliceosome–chromatin myelodysplasia-related","KRAS",3.66,6.57,82,2.91
+"spliceosome–chromatin myelodysplasia-related","EZH2",2.44,8.11,82,5.67
+"spliceosome–chromatin myelodysplasia-related","STAG2",7.32,9.31,82,1.99
+"spliceosome–chromatin myelodysplasia-related","BCOR",20.73,9.97,82,10.76
+"spliceosome–chromatin myelodysplasia-related","CBL",1.22,2.52,82,1.3
+"spliceosome–chromatin myelodysplasia-related","ETV6",3.66,2.74,82,0.92
+"spliceosome–chromatin myelodysplasia-related","PHF6",9.76,7.01,82,2.75
+"spliceosome–chromatin myelodysplasia-related","WT1",12.2,3.18,82,9.02
+"spliceosome–chromatin myelodysplasia-related","ZRSR2",1.22,2.3,82,1.08
+"U2AF1/ASXL1 dysplastic","TP53",6.02,3.31,83,2.71
+"U2AF1/ASXL1 dysplastic","NPM1",0,0.28,83,0.28
+"U2AF1/ASXL1 dysplastic","SF3B1",6.02,7.71,83,1.69
+"U2AF1/ASXL1 dysplastic","SRSF2",0,0,83,0
+"U2AF1/ASXL1 dysplastic","ASXL1",91.57,93.11,83,1.54000000000001
+"U2AF1/ASXL1 dysplastic","U2AF1",39.76,38.57,83,1.19
+"U2AF1/ASXL1 dysplastic","TET2",33.73,34.16,83,0.43
+"U2AF1/ASXL1 dysplastic","RUNX1",43.37,37.47,83,5.9
+"U2AF1/ASXL1 dysplastic","DNMT3A",3.61,3.58,83,0.0299999999999998
+"U2AF1/ASXL1 dysplastic","FLT3",1.2,1.38,83,0.18
+"U2AF1/ASXL1 dysplastic","IDH1",1.2,3.03,83,1.83
+"U2AF1/ASXL1 dysplastic","IDH2",7.23,3.86,83,3.37
+"U2AF1/ASXL1 dysplastic","NRAS",14.46,8.82,83,5.64
+"U2AF1/ASXL1 dysplastic","KRAS",1.2,5.51,83,4.31
+"U2AF1/ASXL1 dysplastic","EZH2",40.96,37.74,83,3.22
+"U2AF1/ASXL1 dysplastic","STAG2",9.64,22.04,83,12.4
+"U2AF1/ASXL1 dysplastic","BCOR",10.84,5.79,83,5.05
+"U2AF1/ASXL1 dysplastic","CBL",10.84,11.29,83,0.449999999999999
+"U2AF1/ASXL1 dysplastic","ETV6",1.2,6.34,83,5.14
+"U2AF1/ASXL1 dysplastic","PHF6",18.07,15.7,83,2.37
+"U2AF1/ASXL1 dysplastic","WT1",1.2,1.38,83,0.18
+"U2AF1/ASXL1 dysplastic","ZRSR2",10.84,15.98,83,5.14
+"NPM1-mutant AML","TP53",3.17,0.61,126,2.56
+"NPM1-mutant AML","NPM1",96.83,95.9,126,0.929999999999993
+"NPM1-mutant AML","SF3B1",3.97,1.05,126,2.92
+"NPM1-mutant AML","SRSF2",5.56,6.11,126,0.550000000000001
+"NPM1-mutant AML","ASXL1",1.59,1.14,126,0.45
+"NPM1-mutant AML","U2AF1",0,0.17,126,0.17
+"NPM1-mutant AML","TET2",23.81,19.48,126,4.33
+"NPM1-mutant AML","RUNX1",0.79,0.87,126,0.08
+"NPM1-mutant AML","DNMT3A",50,51.62,126,1.62
+"NPM1-mutant AML","FLT3",51.59,60.09,126,8.5
+"NPM1-mutant AML","IDH1",15.87,11.35,126,4.52
+"NPM1-mutant AML","IDH2",23.02,17.29,126,5.73
+"NPM1-mutant AML","NRAS",16.67,15.81,126,0.860000000000001
+"NPM1-mutant AML","KRAS",2.38,3.84,126,1.46
+"NPM1-mutant AML","EZH2",1.59,0.96,126,0.63
+"NPM1-mutant AML","STAG2",2.38,2.71,126,0.33
+"NPM1-mutant AML","BCOR",0.79,0.7,126,0.0900000000000001
+"NPM1-mutant AML","CBL",1.59,2.62,126,1.03
+"NPM1-mutant AML","ETV6",0,0.52,126,0.52
+"NPM1-mutant AML","PHF6",1.59,1.22,126,0.37
+"NPM1-mutant AML","WT1",7.14,6.11,126,1.03
+"NPM1-mutant AML","ZRSR2",0.79,0.26,126,0.53
+"SF3B1-dominant low-blast MDS","TP53",8.7,1.93,92,6.77
+"SF3B1-dominant low-blast MDS","NPM1",0,0,92,0
+"SF3B1-dominant low-blast MDS","SF3B1",66.3,58.84,92,7.45999999999999
+"SF3B1-dominant low-blast MDS","SRSF2",6.52,3.44,92,3.08
+"SF3B1-dominant low-blast MDS","ASXL1",9.78,10.06,92,0.280000000000001
+"SF3B1-dominant low-blast MDS","U2AF1",4.35,2.1,92,2.25
+"SF3B1-dominant low-blast MDS","TET2",25,23.72,92,1.28
+"SF3B1-dominant low-blast MDS","RUNX1",6.52,2.77,92,3.75
+"SF3B1-dominant low-blast MDS","DNMT3A",22.83,16.93,92,5.9
+"SF3B1-dominant low-blast MDS","FLT3",2.17,0.25,92,1.92
+"SF3B1-dominant low-blast MDS","IDH1",0,0.67,92,0.67
+"SF3B1-dominant low-blast MDS","IDH2",1.09,1.42,92,0.33
+"SF3B1-dominant low-blast MDS","NRAS",0,0.34,92,0.34
+"SF3B1-dominant low-blast MDS","KRAS",1.09,0.25,92,0.84
+"SF3B1-dominant low-blast MDS","EZH2",2.17,1.59,92,0.58
+"SF3B1-dominant low-blast MDS","STAG2",1.09,1.34,92,0.25
+"SF3B1-dominant low-blast MDS","BCOR",3.26,1.01,92,2.25
+"SF3B1-dominant low-blast MDS","CBL",2.17,2.01,92,0.16
+"SF3B1-dominant low-blast MDS","ETV6",1.09,0.17,92,0.92
+"SF3B1-dominant low-blast MDS","PHF6",0,0.42,92,0.42
+"SF3B1-dominant low-blast MDS","WT1",0,0.25,92,0.25
+"SF3B1-dominant low-blast MDS","ZRSR2",4.35,2.35,92,2
+"TP53-complex","TP53",86.6,75.04,194,11.56
+"TP53-complex","NPM1",0,0.33,194,0.33
+"TP53-complex","SF3B1",1.55,2.94,194,1.39
+"TP53-complex","SRSF2",2.06,3.1,194,1.04
+"TP53-complex","ASXL1",2.58,3.26,194,0.68
+"TP53-complex","U2AF1",2.06,2.28,194,0.22
+"TP53-complex","TET2",9.79,6.85,194,2.94
+"TP53-complex","RUNX1",6.7,7.18,194,0.48
+"TP53-complex","DNMT3A",14.43,11.42,194,3.01
+"TP53-complex","FLT3",0,2.12,194,2.12
+"TP53-complex","IDH1",2.58,1.47,194,1.11
+"TP53-complex","IDH2",2.06,1.96,194,0.1
+"TP53-complex","NRAS",3.09,3.92,194,0.83
+"TP53-complex","KRAS",1.55,1.63,194,0.0799999999999998
+"TP53-complex","EZH2",2.06,3.75,194,1.69
+"TP53-complex","STAG2",0.52,0.33,194,0.19
+"TP53-complex","BCOR",1.03,0.82,194,0.21
+"TP53-complex","CBL",1.03,1.63,194,0.6
+"TP53-complex","ETV6",2.06,0.65,194,1.41
+"TP53-complex","PHF6",0,1.14,194,1.14
+"TP53-complex","WT1",1.03,0.82,194,0.21
+"TP53-complex","ZRSR2",0.52,1.47,194,0.95
+"oligomutated MDS/AML","TP53",4.46,6.25,269,1.79
+"oligomutated MDS/AML","NPM1",1.12,1.75,269,0.63
+"oligomutated MDS/AML","SF3B1",8.55,7.35,269,1.2
+"oligomutated MDS/AML","SRSF2",3.72,3.68,269,0.04
+"oligomutated MDS/AML","ASXL1",15.99,11.4,269,4.59
+"oligomutated MDS/AML","U2AF1",12.27,12.59,269,0.32
+"oligomutated MDS/AML","TET2",7.43,4.6,269,2.83
+"oligomutated MDS/AML","RUNX1",11.9,6.34,269,5.56
+"oligomutated MDS/AML","DNMT3A",25.65,20.96,269,4.69
+"oligomutated MDS/AML","FLT3",0.37,0,269,0.37
+"oligomutated MDS/AML","IDH1",5.58,4.5,269,1.08
+"oligomutated MDS/AML","IDH2",11.15,8.27,269,2.88
+"oligomutated MDS/AML","NRAS",3.72,0.83,269,2.89
+"oligomutated MDS/AML","KRAS",2.6,1.29,269,1.31
+"oligomutated MDS/AML","EZH2",2.23,1.38,269,0.85
+"oligomutated MDS/AML","STAG2",5.95,5.06,269,0.890000000000001
+"oligomutated MDS/AML","BCOR",13.01,8.18,269,4.83
+"oligomutated MDS/AML","CBL",2.23,1.56,269,0.67
+"oligomutated MDS/AML","ETV6",1.49,2.21,269,0.72
+"oligomutated MDS/AML","PHF6",2.23,2.02,269,0.21
+"oligomutated MDS/AML","WT1",4.09,2.67,269,1.42
+"oligomutated MDS/AML","ZRSR2",0.37,0.09,269,0.28
+"SRSF2-dominant","TP53",0.93,1.89,107,0.96
+"SRSF2-dominant","NPM1",6.54,1.89,107,4.65
+"SRSF2-dominant","SF3B1",0,0.42,107,0.42
+"SRSF2-dominant","SRSF2",88.79,95.37,107,6.58
+"SRSF2-dominant","ASXL1",62.62,52.42,107,10.2
+"SRSF2-dominant","U2AF1",0,0,107,0
+"SRSF2-dominant","TET2",37.38,39.37,107,1.99
+"SRSF2-dominant","RUNX1",51.4,50.53,107,0.869999999999997
+"SRSF2-dominant","DNMT3A",14.95,9.89,107,5.06
+"SRSF2-dominant","FLT3",5.61,2.95,107,2.66
+"SRSF2-dominant","IDH1",9.35,6.74,107,2.61
+"SRSF2-dominant","IDH2",28.04,27.79,107,0.25
+"SRSF2-dominant","NRAS",14.02,12.84,107,1.18
+"SRSF2-dominant","KRAS",3.74,7.37,107,3.63
+"SRSF2-dominant","EZH2",4.67,2.74,107,1.93
+"SRSF2-dominant","STAG2",24.3,40.63,107,16.33
+"SRSF2-dominant","BCOR",13.08,12.84,107,0.24
+"SRSF2-dominant","CBL",8.41,5.47,107,2.94
+"SRSF2-dominant","ETV6",4.67,7.16,107,2.49
+"SRSF2-dominant","PHF6",3.74,1.05,107,2.69
+"SRSF2-dominant","WT1",0,0.42,107,0.42
+"SRSF2-dominant","ZRSR2",0,0,107,0

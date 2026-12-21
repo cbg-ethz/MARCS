@@ -1,0 +1,42 @@
+SRSF2-mut: stage x cohort
+, , inClass = 0
+
+         AML
+cohort      0   1
+  Bernard 199   0
+  Kewan   106   9
+  Tazi      0 198
+
+, , inClass = 1
+
+         AML
+cohort      0   1
+  Bernard 174   0
+  Kewan    74  14
+  Tazi      0 184
+
+
+Kewan only (only cohort with both stages in substance): stage HR within group, age+sex
+class  n= 88 AML= 14 HR 1.88 (0.93-3.81)
+other  n=115 AML=  9 HR 6.89 (2.82-16.88)
+rule   n= 56 AML=  7 HR 1.41 (0.50-3.92)
+all    n=203 AML= 23 HR 3.37 (1.95-5.82)
+
+Blast-based stage (>=20 vs <20), all cohorts, strata(cohort), age+sex
+class  n=446 hi=185 HR 1.72 (1.14-2.59)
+other  n=512 hi=198 HR 2.44 (1.24-4.79)
+rule   n=413 hi=199 HR 1.71 (1.03-2.86)
+all    n=958 hi=383 HR 1.96 (1.36-2.83)
+
+Blasts continuous (per 10%), strata(cohort): interaction with class
+               coef exp(coef) se(coef)      z Pr(>|z|)
+I(bl/10)      0.073     1.076    0.023  3.180    0.001
+inS           0.717     2.048    0.120  5.973    0.000
+age           0.040     1.041    0.005  8.614    0.000
+sex           0.111     1.117    0.093  1.189    0.234
+I(bl/10):inS -0.046     0.955    0.026 -1.793    0.073
+MDA class        n= 95 AML= 45 R2=0.020 p=0.039 cvAUC=0.670
+MDA other        n= 94 AML= 26 R2=0.058 p=0.001 cvAUC=0.822
+MDA all SRSF2    n=189 AML= 71 R2=0.031 p=0.001 cvAUC=0.752
+MDA rule         n= 69 AML= 41 R2=0.022 p=0.157 cvAUC=0.630
+MDA matched random subsets cvAUC median 0.717 IQR 0.679-0.775

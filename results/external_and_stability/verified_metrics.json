@@ -1,0 +1,10 @@
+{
+  "n_external": 1153,
+  "deaths": 700,
+  "survivor_followup_months": 38.1766,
+  "correlation": 0.9778,
+  "marker_cells": 198,
+  "observed_features": 42,
+  "cmml_TET2_external": 0.4576,
+  "cmml_TET2_discovery": 0.4123
+}

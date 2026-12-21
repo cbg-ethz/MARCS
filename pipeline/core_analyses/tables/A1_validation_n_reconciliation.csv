@@ -1,0 +1,4 @@
+subset,n_all,n_panel_threshold25,omitted,note
+AML,543,506,U2AF1/ASXL1 dysplastic ( 16 ); low-blast myelodysplastic/CMML-like ( 21 ); SF3B1-dominant low-blast MDS ( 0 ),validate_marcs_external.R::plot_km keeps groups with >= 25 patients; c-indices (fit_model) use all 543 / 492
+MDS,492,483,spliceosome–chromatin myelodysplasia-related ( 8 ); NPM1-mutant AML ( 1 ); rearrangement-defined AML ( 0 ),validate_marcs_external.R::plot_km keeps groups with >= 25 patients; c-indices (fit_model) use all 543 / 492
+AML+MDS,1035,989,,validate_marcs_external.R::plot_km keeps groups with >= 25 patients; c-indices (fit_model) use all 543 / 492

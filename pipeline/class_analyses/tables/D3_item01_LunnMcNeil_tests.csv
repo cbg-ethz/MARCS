@@ -1,0 +1,6 @@
+label,n,AML,death_noAML,k_classes,ref,interaction_chisq,interaction_df,interaction_p,class_any_chisq,class_any_df,class_any_p,covariates_by_cause
+IWG-PM IPSS-M Very-High + High,757,244,332,7,oligomutated MDS/AML,4.105711077873821,6,0.6623732641824226,48.878830711034425,12,2.196228263792191e-6,AGE
+IWG-PM IPSS-M Low + Very-Low,993,42,264,6,oligomutated MDS/AML,25.500570841840727,5,1.1150507694725712e-4,35.403155022489045,10,1.065478712748646e-4,AGE
+"IWG-PM whole cohort, classes >=40, age x cause",2244,348,795,6,oligomutated MDS/AML,57.41577548743044,5,4.1512296492379985e-11,461.5970697800767,10,7.010518588682126e-93,AGE
+"IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause",2205,340,774,6,oligomutated MDS/AML,22.40463345130229,5,4.385195673407846e-4,30.540489547367542,10,6.98486674506346e-4,AGE + ipssm_s1 + ipssm_s2 + ipssm_s3
+"IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause",2200,338,778,7,oligomutated MDS/AML,20.75039276357711,6,0.0020339520699832313,32.88483364192507,12,0.0010088887433236018,age_s1 + age_s2 + age_s3 + SEXm + ipssm_s1 + ipssm_s2 + ipssm_s3

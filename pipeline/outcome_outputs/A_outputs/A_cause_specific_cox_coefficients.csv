@@ -1,0 +1,25 @@
+"cause","term","coef","HR"
+"recorded AML","clsTP53-complex",-0.326807751242665,0.72122238380647
+"recorded AML","clsSRSF2-myelodysplasia-related",-0.236289535057146,0.789552037840922
+"recorded AML","clsU2AF1/ASXL1 dysplastic",-0.123613866102778,0.883721009647611
+"recorded AML","clsTET2-dominant low-blast",-0.171464126272996,0.842430488599326
+"recorded AML","clsSF3B1-dominant low-blast MDS",-0.721548315350897,0.485999193109812
+"recorded AML","ipssm1",1.68065561184958,5.36907484657841
+"recorded AML","ipssm2",-2.68342800462794,0.068328521734809
+"recorded AML","ipssm3",4.5300502402498,92.7632214124583
+"recorded AML","age1",0.0650467052710227,1.06720886749961
+"recorded AML","age2",-0.106633050919949,0.898855446660784
+"recorded AML","age3",0.461754376093133,1.58685548570927
+"recorded AML","male",0.0866580041132546,1.09052366132996
+"death without recorded AML","clsTP53-complex",0.167254442240756,1.18205499176878
+"death without recorded AML","clsSRSF2-myelodysplasia-related",-0.216577424819875,0.805270184609978
+"death without recorded AML","clsU2AF1/ASXL1 dysplastic",-0.212469671453371,0.808584839152578
+"death without recorded AML","clsTET2-dominant low-blast",-0.280445329247918,0.755447243782244
+"death without recorded AML","clsSF3B1-dominant low-blast MDS",0.126830101448959,1.13522412846161
+"death without recorded AML","ipssm1",0.838652583894924,2.31324796838427
+"death without recorded AML","ipssm2",-0.461158236392153,0.630552893088644
+"death without recorded AML","ipssm3",0.246580063110839,1.27964163120615
+"death without recorded AML","age1",0.021075540885618,1.02129919856956
+"death without recorded AML","age2",0.0263717499616018,1.02672256160957
+"death without recorded AML","age3",-0.0593131335514101,0.942411622251146
+"death without recorded AML","male",0.226909305047332,1.25471606636549

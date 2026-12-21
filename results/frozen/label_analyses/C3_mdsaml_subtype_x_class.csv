@@ -1,0 +1,5 @@
+subtype,TP53-complex,RUNX1/BCOR high-blast,spliceosome–chromatin myelodysplasia-related,U2AF1/ASXL1 dysplastic,oligomutated MDS/AML,rearrangement-defined AML,low-blast myelodysplastic/CMML-like,SF3B1-dominant low-blast MDS
+MDS/AML-MR-Gen,11,99,12,72,94,0,51,3
+MDS/AML-MR-Cyto,4,0,1,0,16,1,1,0
+MDS/AML-TP53,82,1,1,0,18,0,1,0
+MDS/AML-NOS,0,1,1,0,68,1,14,0

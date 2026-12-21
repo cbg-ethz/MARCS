@@ -1,0 +1,346 @@
+{
+  "D3_item01_interaction_1": {
+    "value": 0.662373264182423,
+    "n": 757,
+    "events": 576,
+    "subset": "IWG-PM IPSS-M Very-High + High",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "class x cause LRT chisq 4.11 (6 df) P=0.66; AML 244, deaths w/o AML 332; classes 7"
+  },
+  "D3_item01_interaction_2": {
+    "value": 0.000111505076947257,
+    "n": 993,
+    "events": 306,
+    "subset": "IWG-PM IPSS-M Low + Very-Low",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "class x cause LRT chisq 25.50 (5 df) P=0.00011; AML 42, deaths w/o AML 264; classes 6"
+  },
+  "D3_item01_interaction_3": {
+    "value": 4.151229649238e-11,
+    "n": 2244,
+    "events": 1143,
+    "subset": "IWG-PM whole cohort, classes >=40, age x cause",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "class x cause LRT chisq 57.42 (5 df) P=4.2e-11; AML 348, deaths w/o AML 795; classes 6"
+  },
+  "D3_item01_interaction_4": {
+    "value": 0.000438519567340785,
+    "n": 2205,
+    "events": 1114,
+    "subset": "IWG-PM whole cohort with IPSS-M score, classes >=40, age + IPSS-M RCS x cause",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "class x cause LRT chisq 22.40 (5 df) P=0.00044; AML 340, deaths w/o AML 774; classes 6"
+  },
+  "D3_item01_interaction_5": {
+    "value": 0.00203395206998323,
+    "n": 2200,
+    "events": 1116,
+    "subset": "IWG-PM 2,201 (continuous IPSS-M), classes >=10, IPSS-M RCS + age RCS + sex x cause",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "class x cause LRT chisq 20.75 (6 df) P=0.002; AML 338, deaths w/o AML 778; classes 7"
+  },
+  "D3_item01_LFS_ageadj_VeryHighHigh": {
+    "value": 5.38703613930902e-08,
+    "n": 757,
+    "events": 576,
+    "subset": "Very-High + High",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "age-adjusted Cox LRT chisq 44.69 (6 df); unadjusted log-rank P=3.4e-07"
+  },
+  "D3_item01_LFS_ageadj_LowVeryLow": {
+    "value": 0.0745471703227633,
+    "n": 993,
+    "events": 306,
+    "subset": "Low + Very-Low",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "age-adjusted Cox LRT chisq 10.02 (5 df); unadjusted log-rank P=0.39"
+  },
+  "D3_item01_LFS_ageadj_Low": {
+    "value": 0.0315161350464324,
+    "n": 693,
+    "events": 246,
+    "subset": "Low",
+    "script": "D3_item01_lunn_mcneil.R",
+    "note": "age-adjusted Cox LRT chisq 10.59 (4 df); unadjusted log-rank P=0.28"
+  },
+  "D15_VLLML_primary": {
+    "value": 0.00184518327384068,
+    "n": 1231,
+    "events": 65,
+    "subset": "VL/L/ML primary",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 19.10 (5 df) P=0.0018; FG P=0.0013; cs death P=0.0028"
+  },
+  "D15_VLLML_treatmentgroupcompletecases": {
+    "value": 0.0233355887693907,
+    "n": 1166,
+    "events": 63,
+    "subset": "VL/L/ML + treatment group (complete cases)",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 13.00 (5 df) P=0.023; FG P=0.017; cs death P=0.0027"
+  },
+  "D15_VLLML_HSCTascompetingevent": {
+    "value": 0.000559219563191358,
+    "n": 1230,
+    "events": 64,
+    "subset": "VL/L/ML HSCT as competing event",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 21.85 (5 df) P=0.00056; FG P=0.00072; cs death P=0.0019"
+  },
+  "D15_VLLML_censoredatHSCT": {
+    "value": 0.000559219563191358,
+    "n": 1230,
+    "events": 64,
+    "subset": "VL/L/ML censored at HSCT",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 21.85 (5 df) P=0.00056; FG P=0.0003; cs death P=0.0019"
+  },
+  "D15_VLL_primary": {
+    "value": 0.0515931617046086,
+    "n": 990,
+    "events": 42,
+    "subset": "VL/L primary",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 10.99 (5 df) P=0.052; FG P=0.021; cs death P=0.00041"
+  },
+  "D15_VLL_treatmentgroupcompletecases": {
+    "value": 0.228940689285365,
+    "n": 942,
+    "events": 40,
+    "subset": "VL/L + treatment group (complete cases)",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 6.89 (5 df) P=0.23; FG P=0.13; cs death P=0.00059"
+  },
+  "D15_VLL_HSCTascompetingevent": {
+    "value": 0.0386728919827654,
+    "n": 989,
+    "events": 42,
+    "subset": "VL/L HSCT as competing event",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 11.73 (5 df) P=0.039; FG P=0.024; cs death P=0.00016"
+  },
+  "D15_VLL_censoredatHSCT": {
+    "value": 0.0386728919827654,
+    "n": 989,
+    "events": 42,
+    "subset": "VL/L censored at HSCT",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 11.73 (5 df) P=0.039; FG P=0.017; cs death P=0.00016"
+  },
+  "D15_MHHVH_primary": {
+    "value": 0.611065383101198,
+    "n": 968,
+    "events": 273,
+    "subset": "MH/H/VH primary",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 4.49 (6 df) P=0.61; FG P=0.15; cs death P=0.094"
+  },
+  "D15_MHHVH_treatmentgroupcompletecases": {
+    "value": 0.669210754352954,
+    "n": 921,
+    "events": 265,
+    "subset": "MH/H/VH + treatment group (complete cases)",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 4.06 (6 df) P=0.67; FG P=0.22; cs death P=0.06"
+  },
+  "D15_MHHVH_HSCTascompetingevent": {
+    "value": 0.589520896161508,
+    "n": 963,
+    "events": 262,
+    "subset": "MH/H/VH HSCT as competing event",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 4.65 (6 df) P=0.59; FG P=0.13; cs death P=0.13"
+  },
+  "D15_MHHVH_censoredatHSCT": {
+    "value": 0.589520896161508,
+    "n": 963,
+    "events": 262,
+    "subset": "MH/H/VH censored at HSCT",
+    "script": "D15_key_conditional.R",
+    "note": "cs AML class LRT 4.65 (6 df) P=0.59; FG P=0.19; cs death P=0.13"
+  },
+  "D2_audit_rows": {
+    "value": 280,
+    "n": {},
+    "events": {},
+    "subset": "audit sample",
+    "script": "D2_audit_sample_and_class_names.R",
+    "note": ""
+  },
+  "D9_item11_TaziOnly_ELNage_counts_dc_corr": {
+    "value": 0.0148033440682424,
+    "n": 3096,
+    "events": {},
+    "subset": "Tazi-only ELN2022 S6",
+    "script": "D9_items11_12_13_added_value.R",
+    "note": ""
+  },
+  "D10_item09_1": {
+    "value": 1.90368752598688e-29,
+    "n": 2244,
+    "events": {},
+    "subset": "Table 2 Fine-Gray (IWG-PM, classes >=40, + age)",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 193.01 (5 df) P=8.9e-40; MI D2 29.89 P=1.9e-29"
+  },
+  "D10_item09_2": {
+    "value": 0.708371855131312,
+    "n": 757,
+    "events": {},
+    "subset": "item 1 Lunn-McNeil class x cause, IPSS-M VH+H",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 4.11 (6 df) P=0.66; MI D2 0.63 P=0.71"
+  },
+  "D10_item09_3": {
+    "value": 0.0191936387082893,
+    "n": 993,
+    "events": {},
+    "subset": "item 1 Lunn-McNeil class x cause, IPSS-M L+VL",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 25.50 (5 df) P=0.00011; MI D2 2.72 P=0.019"
+  },
+  "D10_item09_4": {
+    "value": 0.0125732152937769,
+    "n": 2205,
+    "events": {},
+    "subset": "item 1 Lunn-McNeil class x cause, whole IWG-PM + IPSS-M RCS",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 22.41 (5 df) P=0.00044; MI D2 2.92 P=0.013"
+  },
+  "D10_item09_5": {
+    "value": 0.038519496493224,
+    "n": 2200,
+    "events": {},
+    "subset": "item 2 Fine-Gray AML class LRT (IPSS-M RCS + age RCS + sex)",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 17.81 (6 df) P=0.0067; MI D2 2.22 P=0.039"
+  },
+  "D10_item09_6": {
+    "value": 0.216119582061439,
+    "n": 2200,
+    "events": {},
+    "subset": "item 2 cause-specific AML class LRT",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 13.37 (6 df) P=0.038; MI D2 1.39 P=0.22"
+  },
+  "D10_item09_7": {
+    "value": 0.0325947658077051,
+    "n": 2200,
+    "events": {},
+    "subset": "item 2 cause-specific death w/o AML class LRT",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 19.52 (6 df) P=0.0034; MI D2 2.30 P=0.033"
+  },
+  "D10_item09_8": {
+    "value": 1.00318449736625e-25,
+    "n": 3096,
+    "events": {},
+    "subset": "S11 Tazi ELN2022 + age + counts: + class LRT",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 181.68 (8 df) P=4.6e-35; MI D2 17.75 P=1.0e-25"
+  },
+  "D10_item09_9": {
+    "value": 0.460840435795716,
+    "n": 2200,
+    "events": {},
+    "subset": "S11 IWG-PM IPSS-M + age + counts: + class LRT",
+    "script": "D10_item09_posterior_MI.R",
+    "note": "hard chisq 12.88 (6 df) P=0.045; MI D2 0.95 P=0.46"
+  },
+  "D7_S11_k9_AML_3217_elnsage": {
+    "value": 0.0127039200070375,
+    "n": 3217,
+    "events": 1931,
+    "subset": "AML_3217 eln2022_s6 + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 163.2 (8 df) P=3.5e-31; dAIC 147.2; c 0.6502->0.6644; corrected dc 0.0127"
+  },
+  "D7_S11_k9_AML_3217_elnsagecounts": {
+    "value": 0.014782423108751,
+    "n": 3217,
+    "events": 1931,
+    "subset": "AML_3217 eln2022_s6 + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 184.6 (8 df) P=1.1e-35; dAIC 168.6; c 0.6624->0.6784; corrected dc 0.0148"
+  },
+  "D7_S11_k9_AML_Tazi_elnsage": {
+    "value": 0.0129486065062035,
+    "n": 3096,
+    "events": 1851,
+    "subset": "AML_Tazi eln2022_s6 + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 163.7 (8 df) P=2.6e-31; dAIC 147.7; c 0.6466->0.6611; corrected dc 0.0129"
+  },
+  "D7_S11_k9_AML_Tazi_elnsagecounts": {
+    "value": 0.0148033440682424,
+    "n": 3096,
+    "events": 1851,
+    "subset": "AML_Tazi eln2022_s6 + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 181.7 (8 df) P=4.6e-35; dAIC 165.7; c 0.6587->0.6747; corrected dc 0.0148"
+  },
+  "D7_S11_k9_MDS_2201_IPSSMscoreage": {
+    "value": 0.000189545258732831,
+    "n": 2201,
+    "events": 1061,
+    "subset": "MDS_2201 IPSSM_score + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 15.8 (7 df) P=0.027; dAIC 1.8; c 0.7576->0.7592; corrected dc 0.0002"
+  },
+  "D7_S11_k9_MDS_2201_IPSSMscoreagecounts": {
+    "value": -6.5578234233156e-05,
+    "n": 2201,
+    "events": 1061,
+    "subset": "MDS_2201 IPSSM_score + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 13.5 (7 df) P=0.061; dAIC -0.5; c 0.7607->0.7621; corrected dc -0.0001"
+  },
+  "D7_S11_k10_AML_3217_elnsage": {
+    "value": 0.0140157079778275,
+    "n": 3217,
+    "events": 1931,
+    "subset": "AML_3217 eln2022_s6 + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 181.8 (9 df) P=2.1e-34; dAIC 163.8; c 0.6502->0.6660; corrected dc 0.0140"
+  },
+  "D7_S11_k10_AML_3217_elnsagecounts": {
+    "value": 0.0152185217157021,
+    "n": 3217,
+    "events": 1931,
+    "subset": "AML_3217 eln2022_s6 + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 199.8 (9 df) P=3.6e-38; dAIC 181.8; c 0.6624->0.6791; corrected dc 0.0152"
+  },
+  "D7_S11_k10_AML_Tazi_elnsage": {
+    "value": 0.0142801790663093,
+    "n": 3096,
+    "events": 1851,
+    "subset": "AML_Tazi eln2022_s6 + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 177.5 (8 df) P=3.4e-34; dAIC 161.5; c 0.6466->0.6626; corrected dc 0.0143"
+  },
+  "D7_S11_k10_AML_Tazi_elnsagecounts": {
+    "value": 0.0153067318789101,
+    "n": 3096,
+    "events": 1851,
+    "subset": "AML_Tazi eln2022_s6 + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 193.6 (8 df) P=1.4e-37; dAIC 177.6; c 0.6587->0.6755; corrected dc 0.0153"
+  },
+  "D7_S11_k10_MDS_2201_IPSSMscoreage": {
+    "value": 0.000145847624124387,
+    "n": 2201,
+    "events": 1061,
+    "subset": "MDS_2201 IPSSM_score + age",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 12.7 (8 df) P=0.12; dAIC -3.3; c 0.7576->0.7592; corrected dc 0.0001"
+  },
+  "D7_S11_k10_MDS_2201_IPSSMscoreagecounts": {
+    "value": 1.55850780024283e-05,
+    "n": 2201,
+    "events": 1061,
+    "subset": "MDS_2201 IPSSM_score + age + counts",
+    "script": "D7_item07_k10.R",
+    "note": "LRT 11.1 (8 df) P=0.2; dAIC -4.9; c 0.7607->0.7623; corrected dc 0.0000"
+  }
+}

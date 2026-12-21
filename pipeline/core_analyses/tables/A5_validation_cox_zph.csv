@@ -1,0 +1,6 @@
+model,term,chisq,df,p
+validation class only,class,48.62388152599665,8,7.505255441005781e-8
+validation class only,GLOBAL,48.62388152599665,8,7.505255441005781e-8
+validation risk + class,risk,78.07327812619637,8,1.1930268356239465e-13
+validation risk + class,class,52.63556198913554,8,1.2685358935974016e-8
+validation risk + class,GLOBAL,94.72689756240771,16,3.339490358124361e-13

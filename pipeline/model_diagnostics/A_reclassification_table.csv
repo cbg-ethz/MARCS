@@ -1,0 +1,19 @@
+"Bernard_group","n","modal_MARCS_class","n_concordant","n_discordant","pct_discordant"
+"SF3B1",373,"SF3B1-dominant low-blast MDS",343,30,8
+"bi-TET2",290,"low-blast myelodysplastic/CMML-like",194,96,33.1
+"TP53-complex",256,"TP53-complex",194,62,24.2
+"IDH-STAG2",217,"RUNX1/BCOR high-blast",116,101,46.5
+"mNOS",183,"oligomutated MDS/AML",86,97,53
+"CCUS-like",164,"oligomutated MDS/AML",73,91,55.5
+"No-event",140,"SF3B1-dominant low-blast MDS",85,55,39.3
+"""-7/SETBP1""",108,"U2AF1/ASXL1 dysplastic",30,78,72.2
+"BCOR/L1",89,"oligomutated MDS/AML",43,46,51.7
+"EZH2-ASXL1",84,"U2AF1/ASXL1 dysplastic",75,9,10.7
+"del(5q)",71,"oligomutated MDS/AML",43,28,39.4
+"DDX41",69,"oligomutated MDS/AML",38,31,44.9
+"U2AF1-157",54,"U2AF1/ASXL1 dysplastic",35,19,35.2
+"SRSF2",49,"low-blast myelodysplastic/CMML-like",21,28,57.1
+"U2AF1-34",47,"oligomutated MDS/AML",23,24,51.1
+"AML-like",43,"oligomutated MDS/AML",23,20,46.5
+"ZRSR2",29,"low-blast myelodysplastic/CMML-like",14,15,51.7
+"der(1;7)",13,"oligomutated MDS/AML",9,4,30.8

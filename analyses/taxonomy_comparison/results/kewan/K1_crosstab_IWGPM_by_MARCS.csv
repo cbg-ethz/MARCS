@@ -1,0 +1,17 @@
+"class","NPM1-mutant AML","SF3B1-dominant low-blast MDS","SRSF2-dominant","TET2-dominant low-blast","TP53-complex","U2AF1/ASXL1 dysplastic","fusion-enriched AML","oligomutated MDS/AML","spliceosome–chromatin myelodysplasia-related","total"
+"AML-like",5,0,1,0,0,0,0,4,3,13
+"BCOR/L1",0,6,0,1,0,1,0,15,4,27
+"CCUS-like",1,14,0,18,0,0,4,18,1,56
+"DDX41",0,1,0,1,0,0,1,4,1,8
+"EZH2-ASXL1",0,0,2,0,0,28,0,0,5,35
+"IDH(any)-STAG2 (proxy)",0,5,43,5,0,15,0,15,6,89
+"No-event",0,110,0,1,0,0,41,69,0,221
+"SF3B1",0,202,0,1,0,4,2,10,5,224
+"SRSF2",0,8,16,8,0,0,0,3,7,42
+"TET2-SRSF2 (co-mutation proxy)",0,0,28,69,0,0,0,0,1,98
+"TP53-complex",0,8,1,2,72,4,0,31,3,121
+"U2AF1 (combined)",0,6,0,4,0,21,0,18,1,50
+"ZRSR2",0,9,0,34,0,1,0,0,0,44
+"chromosome-7 loss/SETBP1 (proxy)",0,8,6,17,2,15,2,29,12,91
+"del(5q)",0,1,0,1,0,0,0,6,7,15
+"mNOS",0,76,1,26,0,15,18,54,33,223

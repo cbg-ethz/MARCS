@@ -1,0 +1,40 @@
+C01 WHO2022_MDS Bernard age linear n=1911 deaths=936 C_MARCS=0.6915 C_IPSSM=0.7572 delta=-0.0656 add=0.0002 B=500
+C02 previous_IPSSM_flag Bernard age linear n=2203 deaths=1061 C_MARCS=0.6934 C_IPSSM=0.7574 delta=-0.0640 add=0.0004 B=500
+C03 WHO2022_MDS Kewan age linear n=1104 deaths=385 C_MARCS=0.7055 C_IPSSM=0.7307 delta=-0.0253 add=0.0067 B=500
+C04 previous_IPSSM_flag Kewan age linear n=699 deaths=231 C_MARCS=0.7260 C_IPSSM=0.7467 delta=-0.0207 add=0.0036 B=495
+C05 WHO2022_MDS pooled age linear n=3015 deaths=1321 C_MARCS=0.7005 C_IPSSM=0.7523 delta=-0.0518 add=0.0016 B=498
+C06 previous_IPSSM_flag pooled age linear n=2902 deaths=1292 C_MARCS=0.7008 C_IPSSM=0.7557 delta=-0.0549 add=0.0011 B=497
+C07 WHO2022_MDS pooled_stratified age linear n=3015 deaths=1321 C_MARCS=0.5967 C_IPSSM=0.6503 delta=-0.0536 add=-0.0006 B=500
+C08 previous_IPSSM_flag pooled_stratified age linear n=2902 deaths=1292 C_MARCS=0.6603 C_IPSSM=0.7205 delta=-0.0602 add=0.0006 B=497
+C09 WHO2022_MDS Bernard age_sex linear n=1911 deaths=936 C_MARCS=0.6915 C_IPSSM=0.7572 delta=-0.0657 add=0.0003 B=500
+C10 previous_IPSSM_flag Bernard age_sex linear n=2203 deaths=1061 C_MARCS=0.6938 C_IPSSM=0.7575 delta=-0.0637 add=0.0006 B=500
+C11 WHO2022_MDS Kewan age_sex linear n=1104 deaths=385 C_MARCS=0.7083 C_IPSSM=0.7342 delta=-0.0260 add=0.0075 B=500
+C12 previous_IPSSM_flag Kewan age_sex linear n=699 deaths=231 C_MARCS=0.7300 C_IPSSM=0.7489 delta=-0.0189 add=0.0052 B=496
+C13 WHO2022_MDS pooled age_sex linear n=3015 deaths=1321 C_MARCS=0.7017 C_IPSSM=0.7527 delta=-0.0510 add=0.0021 B=498
+C14 previous_IPSSM_flag pooled age_sex linear n=2902 deaths=1292 C_MARCS=0.7027 C_IPSSM=0.7562 delta=-0.0535 add=0.0015 B=495
+C15 WHO2022_MDS pooled_stratified age_sex linear n=3015 deaths=1321 C_MARCS=0.5954 C_IPSSM=0.6485 delta=-0.0531 add=-0.0008 B=499
+C16 previous_IPSSM_flag pooled_stratified age_sex linear n=2902 deaths=1292 C_MARCS=0.6621 C_IPSSM=0.7210 delta=-0.0589 add=0.0007 B=498
+C17 WHO2022_MDS Bernard age_sex_blasts linear n=1911 deaths=936 C_MARCS=0.7015 C_IPSSM=0.7590 delta=-0.0575 add=0.0004 B=500
+C18 previous_IPSSM_flag Bernard age_sex_blasts linear n=2203 deaths=1061 C_MARCS=0.7024 C_IPSSM=0.7595 delta=-0.0571 add=0.0008 B=500
+C19 WHO2022_MDS Kewan age_sex_blasts linear n=1104 deaths=385 C_MARCS=0.7118 C_IPSSM=0.7396 delta=-0.0277 add=0.0042 B=498
+C20 previous_IPSSM_flag Kewan age_sex_blasts linear n=699 deaths=231 C_MARCS=0.7327 C_IPSSM=0.7525 delta=-0.0198 add=0.0019 B=486
+C21 WHO2022_MDS pooled age_sex_blasts linear n=3015 deaths=1321 C_MARCS=0.7072 C_IPSSM=0.7549 delta=-0.0478 add=0.0014 B=498
+C22 previous_IPSSM_flag pooled age_sex_blasts linear n=2902 deaths=1292 C_MARCS=0.7091 C_IPSSM=0.7590 delta=-0.0499 add=0.0011 B=493
+C23 WHO2022_MDS pooled_stratified age_sex_blasts linear n=3015 deaths=1321 C_MARCS=0.6043 C_IPSSM=0.6499 delta=-0.0455 add=-0.0000 B=498
+C24 previous_IPSSM_flag pooled_stratified age_sex_blasts linear n=2902 deaths=1292 C_MARCS=0.6692 C_IPSSM=0.7223 delta=-0.0531 add=0.0008 B=499
+C25 WHO2022_MDS Bernard age spline_age_IPSSM n=1911 deaths=936 C_MARCS=0.6912 C_IPSSM=0.7581 delta=-0.0669 add=-0.0000 B=500
+C26 WHO2022_MDS Kewan age spline_age_IPSSM n=1104 deaths=385 C_MARCS=0.7031 C_IPSSM=0.7301 delta=-0.0270 add=0.0068 B=499
+C27 WHO2022_MDS pooled age spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.7007 C_IPSSM=0.7526 delta=-0.0519 add=0.0025 B=498
+C28 WHO2022_MDS pooled_stratified age spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.5961 C_IPSSM=0.6497 delta=-0.0537 add=-0.0008 B=499
+C29 WHO2022_MDS Bernard age_sex spline_age_IPSSM n=1911 deaths=936 C_MARCS=0.6921 C_IPSSM=0.7587 delta=-0.0666 add=0.0004 B=500
+C30 WHO2022_MDS Kewan age_sex spline_age_IPSSM n=1104 deaths=385 C_MARCS=0.7083 C_IPSSM=0.7356 delta=-0.0273 add=0.0082 B=500
+C31 WHO2022_MDS pooled age_sex spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.7014 C_IPSSM=0.7534 delta=-0.0520 add=0.0027 B=499
+C32 WHO2022_MDS pooled_stratified age_sex spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.5961 C_IPSSM=0.6499 delta=-0.0538 add=-0.0011 B=500
+C33 WHO2022_MDS Bernard age_sex_blasts spline_age_IPSSM n=1911 deaths=936 C_MARCS=0.7029 C_IPSSM=0.7598 delta=-0.0568 add=0.0003 B=500
+C34 WHO2022_MDS Kewan age_sex_blasts spline_age_IPSSM n=1104 deaths=385 C_MARCS=0.7092 C_IPSSM=0.7387 delta=-0.0295 add=0.0050 B=499
+C35 WHO2022_MDS pooled age_sex_blasts spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.7084 C_IPSSM=0.7565 delta=-0.0482 add=0.0019 B=500
+C36 WHO2022_MDS pooled_stratified age_sex_blasts spline_age_IPSSM n=3015 deaths=1321 C_MARCS=0.6049 C_IPSSM=0.6502 delta=-0.0453 add=-0.0004 B=499
+There were 50 or more warnings (use warnings() to see the first 50)
+DONE
+Error: unexpected ')' in "path(out,'results',paste0(cfg$config_id,'_bootstrap.rds')))"
+Execution halted

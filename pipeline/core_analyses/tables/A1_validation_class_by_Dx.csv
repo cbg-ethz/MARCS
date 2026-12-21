@@ -1,0 +1,10 @@
+AML,MDS,class,total,shown_AML_panel,shown_MDS_panel
+72,120,TP53-complex,192,TRUE,TRUE
+50,43,RUNX1/BCOR high-blast,93,TRUE,TRUE
+71,8,spliceosome–chromatin myelodysplasia-related,79,TRUE,FALSE
+16,39,U2AF1/ASXL1 dysplastic,55,FALSE,TRUE
+124,1,NPM1-mutant AML,125,TRUE,FALSE
+107,156,oligomutated MDS/AML,263,TRUE,TRUE
+82,0,rearrangement-defined AML,82,TRUE,FALSE
+21,43,low-blast myelodysplastic/CMML-like,64,FALSE,TRUE
+0,82,SF3B1-dominant low-blast MDS,82,FALSE,TRUE

@@ -1,0 +1,53 @@
+comparison,source,rule,n
+Tazi: source WHO 2016 genetic entity vs rule WHO 2022,AML-KMT2A,AML-NPM1,1
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-DD,AML-MR,67
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-MR,AML-DD,66
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-MR,AML-BCR::ABL1,5
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-DD,AML-BCR::ABL1,4
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-KMT2A,AML-NPM1,3
+Tazi: source WHO_2022_raw vs rule WHO 2022,AML-DD,AML-CEBPA,2
+Tazi: source ICC_raw vs rule ICC 2022,AML-NOS,AML other KMT2A-r,51
+Tazi: source ICC_raw vs rule ICC 2022,AML-MR-Cyto,AML other KMT2A-r,17
+Tazi: source ICC_raw vs rule ICC 2022,AML-TP53,AML other KMT2A-r,10
+Tazi: source ICC_raw vs rule ICC 2022,AML-MR-Gen,AML other KMT2A-r,9
+Tazi: source ICC_raw vs rule ICC 2022,AML-MR-Cyto,AML-TP53,8
+Tazi: source ICC_raw vs rule ICC 2022,AML-MR-Cyto,AML-NOS,7
+Tazi: source ICC_raw vs rule ICC 2022,MDS/AML-MR-Gen,AML other KMT2A-r,3
+Tazi: source ICC_raw vs rule ICC 2022,MDS/AML-NOS,AML other KMT2A-r,2
+Tazi: source ICC_raw vs rule ICC 2022,MDS/AML-TP53,AML other KMT2A-r,2
+Tazi: source ICC_raw vs rule ICC 2022,AML-MR-Gen,AML-TP53,2
+Tazi: source ICC_raw vs rule ICC 2022,MDS/AML-NOS,AML inv(16),1
+Tazi: source ICC_raw vs rule ICC 2022,MDS/AML-MR-Cyto,AML other KMT2A-r,1
+Tazi: source ICC_raw vs rule ICC 2022,AML t(9;11),AML-NPM1,1
+Tazi: source ICC_raw vs rule ICC 2022,AML-NOS,AML-TP53,1
+IWG-PM: source WHO 2016 blast tier vs rule WHO 2022 tier,IB2/MDS-AML,LB family,2
+IWG-PM: source WHO 2016 blast tier vs rule WHO 2022 tier,IB2/MDS-AML,IB1/EB,1
+IWG-PM: source WHO 2016 blast tier vs rule WHO 2022 tier,IB1/EB,IB2/MDS-AML,1
+IWG-PM: source WHO 2016 blast tier vs rule WHO 2022 tier,IB1/EB,LB family,1
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-IB2,MDS-biTP53,72
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-IB1,MDS-biTP53,52
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-5q,MDS-biTP53,35
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-SF3B1,MDS-IB1,34
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-SF3B1,MDS-IB2,29
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-LB,MDS-biTP53,22
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-LB,MDS-SF3B1,18
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-LB,MDS-IB1,13
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-IB1,MDS-IB2,11
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-5q,MDS-LB,10
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-5q,MDS-IB1,2
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS/MPN-NOS,AML-KMT2A,1
+IWG-PM: harmonized WHO_2022_raw vs rule WHO 2022,MDS-SF3B1,MDS-biTP53,1
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-del(5q),MDS-TP53,79
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS/AML-MR-Cyto,MDS/AML-MR-Gen,52
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-del(5q),MDS-EB,31
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-SF3B1,MDS-EB,25
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-NOS,MDS-EB,14
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-NOS,MDS-TP53,10
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-del(5q),MDS-NOS,9
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-EB,MDS-TP53,4
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS/AML-MR-Cyto,AML other KMT2A-r,2
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,CMML,AML-NPM1,2
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS/AML-TP53,AML other KMT2A-r,1
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-SF3B1,MDS-TP53,1
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-EB,MDS/AML-MR-Gen,1
+IWG-PM: harmonized ICC_raw vs rule ICC 2022,MDS-EB,MDS/AML-NOS,1

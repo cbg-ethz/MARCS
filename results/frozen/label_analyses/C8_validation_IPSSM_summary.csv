@@ -1,0 +1,2 @@
+n,deaths,continuous_IPSSM_in_data,c_IPSSM_cat_factor,c_IPSSM_ordinal,c_class,c_IPSSM_cat_age,c_IPSSM_cat_class_age,LRT_class_over_IPSSM_age,LRT_df,discovery_c_IPSSM_cat_2201,n_missing_main_genes,n_missing_residual_genes,LRT_p
+492,294,FALSE,0.6549615628746738,0.6573030538119755,0.706396783976303,0.6694125114606108,0.7574158967487129,107.64114126072218,8,0.7357427937565753,2,3,1.1618261502830256e-19

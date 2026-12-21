@@ -1,0 +1,19 @@
+raw matrix      : undivided_binary_only_matrix_8k_filtered.csv 
+dropped columns : ID, OS, OS_STATUS, WHO_2016, WHO_2022, ICC, ELN2022_IPSSM, t.15.17. 
+model matrix    : 7180 patients x 50 features 
+last two columns: AGE, SEX 
+check 1 OK      : 7,180 x 50, AGE/SEX last, no NA, no duplicate ID 
+check 3 OK      : DiagCorrected release gives an identical model matrix 
+check 2 OK      : matrix == marcs_9k.rds$data (7180 x 50) 
+published classes: k = 9, sizes 870/520/913/363/1145/1193/613/1088/475 
+cohorts         : IWGPM 2281 / Kewan 1357 / Tazi 3542 
+check 4         : marcs_input_7180.csv               byte-identical to the committed file 
+check 4         : cohort_and_published_class.csv     byte-identical to the committed file 
+ 
+md5 cdab29cfc56c993459965459d7bcd1ad  marcs_input_7180.csv 
+md5 33aa01506fb3549180c21532ef652e49  cohort_and_published_class.csv 
+md5 431b35208a543fc95d6dc1a2d9a6f79f  undivided_binary_only_matrix_8k_filtered.csv 
+
+written: <MARCS_ROOT>/pipeline/class_learning/data/marcs_input_7180.csv 
+         <MARCS_ROOT>/pipeline/class_learning/data/cohort_and_published_class.csv 
+         data/BUILD_LOG.txt

@@ -1,0 +1,248 @@
+SRSF2-dominant with follow-up: 468  all SRSF2-mutated: 958 
+candidate co-mutations: ASXL1, BCOR, CEBPA, DNMT3A, ETV6, RUNX1, STAG2, TET2, cyto_trisomy8, RAS, IDH, IDH2, IDH1, NRAS, KRAS 
+
+S1. Overall survival by co-mutation (adjusted for age, sex, stage; cohort strata):
+           population       feature     n carriers events    HR    lo    hi
+               <char>        <char> <int>    <int>  <num> <num> <num> <num>
+ 1:    SRSF2-dominant          NRAS   468       61    330 1.683 1.226 2.310
+ 2:    SRSF2-dominant           RAS   468      125    330 1.463 1.142 1.875
+ 3:    SRSF2-dominant         STAG2   468      192    330 1.401 1.116 1.758
+ 4:    SRSF2-dominant          ETV6   468       34    330 1.849 1.190 2.872
+ 5:    SRSF2-dominant           IDH   468      163    330 0.780 0.619 0.983
+ 6:    SRSF2-dominant          IDH2   468      131    330 0.777 0.608 0.993
+ 7:    SRSF2-dominant          KRAS   468       35    330 1.475 0.982 2.216
+ 8:    SRSF2-dominant         ASXL1   468      244    330 1.260 0.963 1.648
+ 9:    SRSF2-dominant          BCOR   468       61    330 1.257 0.915 1.726
+10:    SRSF2-dominant        DNMT3A   468       46    330 0.761 0.510 1.137
+11:    SRSF2-dominant         CEBPA   468       42    330 1.269 0.877 1.837
+12:    SRSF2-dominant cyto_trisomy8   468       63    330 1.145 0.842 1.556
+13:    SRSF2-dominant         RUNX1   468      236    330 1.080 0.867 1.345
+14:    SRSF2-dominant          IDH1   468       32    330 0.928 0.597 1.444
+15:    SRSF2-dominant          TET2   468      184    330 0.976 0.775 1.230
+16: all SRSF2-mutated         STAG2   958      198    616 1.799 1.490 2.173
+17: all SRSF2-mutated         ASXL1   958      313    616 1.708 1.425 2.048
+18: all SRSF2-mutated          ETV6   958       38    616 2.334 1.593 3.418
+19: all SRSF2-mutated          NRAS   958      105    616 1.675 1.320 2.125
+20: all SRSF2-mutated         RUNX1   958      334    616 1.394 1.178 1.651
+21: all SRSF2-mutated           RAS   958      233    616 1.315 1.095 1.579
+22: all SRSF2-mutated          BCOR   958       68    616 1.508 1.136 2.000
+23: all SRSF2-mutated           IDH   958      282    616 0.796 0.664 0.955
+24: all SRSF2-mutated cyto_trisomy8   958       96    616 1.350 1.057 1.725
+25: all SRSF2-mutated          TET2   958      430    616 0.813 0.684 0.966
+26: all SRSF2-mutated          KRAS   958       58    616 1.395 1.024 1.901
+27: all SRSF2-mutated          IDH2   958      199    616 0.827 0.679 1.009
+28: all SRSF2-mutated          IDH1   958       84    616 0.848 0.630 1.141
+29: all SRSF2-mutated         CEBPA   958       42    616 1.168 0.815 1.673
+30: all SRSF2-mutated        DNMT3A   958       96    616 0.959 0.742 1.239
+           population       feature     n carriers events    HR    lo    hi
+           p        q
+       <num>    <num>
+ 1: 1.29e-03 1.82e-02
+ 2: 2.65e-03 1.82e-02
+ 3: 3.64e-03 1.82e-02
+ 4: 6.22e-03 2.33e-02
+ 5: 3.51e-02 1.05e-01
+ 6: 4.35e-02 1.09e-01
+ 7: 6.14e-02 1.32e-01
+ 8: 9.21e-02 1.73e-01
+ 9: 1.58e-01 2.64e-01
+10: 1.82e-01 2.74e-01
+11: 2.07e-01 2.82e-01
+12: 3.88e-01 4.85e-01
+13: 4.93e-01 5.69e-01
+14: 7.42e-01 7.95e-01
+15: 8.40e-01 8.40e-01
+16: 1.04e-09 1.55e-08
+17: 7.33e-09 5.50e-08
+18: 1.34e-05 6.72e-05
+19: 2.19e-05 8.20e-05
+20: 1.13e-04 3.39e-04
+21: 3.37e-03 8.42e-03
+22: 4.43e-03 9.50e-03
+23: 1.40e-02 2.62e-02
+24: 1.64e-02 2.73e-02
+25: 1.84e-02 2.75e-02
+26: 3.48e-02 4.74e-02
+27: 6.09e-02 7.61e-02
+28: 2.76e-01 3.18e-01
+29: 3.97e-01 4.26e-01
+30: 7.47e-01 7.47e-01
+           p        q
+
+S1b. Mutually adjusted within SRSF2-dominant disease:
+          feature    HR    lo    hi       p
+           <char> <num> <num> <num>   <num>
+ 1:          NRAS 1.242 0.815  1.89 0.31324
+ 2:           RAS 1.327 0.921  1.91 0.12849
+ 3:         STAG2 1.420 1.115  1.81 0.00448
+ 4:          ETV6 1.768 1.087  2.87 0.02168
+ 5:         ASXL1 1.114 0.837  1.48 0.45976
+ 6:         RUNX1 1.112 0.872  1.42 0.39223
+ 7:          BCOR 1.164 0.833  1.63 0.37496
+ 8:           IDH 0.854 0.532  1.37 0.51447
+ 9: cyto_trisomy8 1.102 0.807  1.50 0.54271
+10:          TET2 0.891 0.689  1.15 0.38317
+11:          KRAS 0.942 0.589  1.51 0.80396
+12:          IDH2 0.920 0.553  1.53 0.74885
+
+S2. Co-mutation and presentation, within cohort (adjusted for age and sex):
+                                   contrast       feature     n carriers     OR
+                                     <char>        <char> <int>    <int>  <num>
+ 1:                      AML vs MDS (Kewan)          TET2    91       44 13.478
+ 2:                      AML vs MDS (Kewan)         ASXL1    91       62  0.271
+ 3:                      AML vs MDS (Kewan)         RUNX1    91       53  5.445
+ 4:                      AML vs MDS (Kewan)           IDH    91       22  1.366
+ 5:                    CMML vs MDS (IWG-PM)           RAS   122       31  5.486
+ 6:                    CMML vs MDS (IWG-PM)          NRAS   122       13  2.708
+ 7:                    CMML vs MDS (IWG-PM)         RUNX1   122       60  0.532
+ 8:                    CMML vs MDS (IWG-PM)          TET2   122       45  1.598
+ 9:                    CMML vs MDS (IWG-PM)         ASXL1   122       84  1.475
+10:                    CMML vs MDS (IWG-PM)          IDH2   122       33  1.225
+11:                    CMML vs MDS (IWG-PM)          ETV6   122       21  0.873
+12:                    CMML vs MDS (IWG-PM)           IDH   122       39  1.106
+13: CMML vs MDS, all SRSF2-mutated (IWG-PM)          TET2   297      166  3.313
+14: CMML vs MDS, all SRSF2-mutated (IWG-PM)         STAG2   297       60  0.114
+15: CMML vs MDS, all SRSF2-mutated (IWG-PM)           RAS   297       62  2.482
+16: CMML vs MDS, all SRSF2-mutated (IWG-PM)          BCOR   297       26  0.311
+17: CMML vs MDS, all SRSF2-mutated (IWG-PM)         RUNX1   297       83  0.610
+18: CMML vs MDS, all SRSF2-mutated (IWG-PM) cyto_trisomy8   297       24  0.386
+19: CMML vs MDS, all SRSF2-mutated (IWG-PM)          KRAS   297       16  2.198
+20: CMML vs MDS, all SRSF2-mutated (IWG-PM)           IDH   297       55  0.630
+21: CMML vs MDS, all SRSF2-mutated (IWG-PM)          ETV6   297       20  0.492
+22: CMML vs MDS, all SRSF2-mutated (IWG-PM)          IDH1   297       21  0.513
+23: CMML vs MDS, all SRSF2-mutated (IWG-PM)          IDH2   297       34  0.752
+24: CMML vs MDS, all SRSF2-mutated (IWG-PM)         ASXL1   297      115  0.872
+25: CMML vs MDS, all SRSF2-mutated (IWG-PM)          NRAS   297       18  0.775
+26:                 MDS/AML vs MDS (IWG-PM)         CEBPA   164       19  4.552
+27:                 MDS/AML vs MDS (IWG-PM)         STAG2   164       95  1.668
+28:                 MDS/AML vs MDS (IWG-PM)         ASXL1   164      116  1.700
+29:                 MDS/AML vs MDS (IWG-PM)        DNMT3A   164       15  0.386
+30:                 MDS/AML vs MDS (IWG-PM)           IDH   164       57  1.483
+31:                 MDS/AML vs MDS (IWG-PM)         RUNX1   164       80  0.706
+32:                 MDS/AML vs MDS (IWG-PM)          IDH2   164       48  1.427
+33:                 MDS/AML vs MDS (IWG-PM)          BCOR   164       33  0.664
+34:                 MDS/AML vs MDS (IWG-PM)          NRAS   164       12  0.549
+35:                 MDS/AML vs MDS (IWG-PM) cyto_trisomy8   164       20  0.711
+36:                 MDS/AML vs MDS (IWG-PM)          IDH1   164        9  1.330
+37:                 MDS/AML vs MDS (IWG-PM)          TET2   164       60  1.123
+38:                 MDS/AML vs MDS (IWG-PM)           RAS   164       31  0.969
+                                   contrast       feature     n carriers     OR
+        lo     hi        p       q
+     <num>  <num>    <num>   <num>
+ 1: 2.4319 74.699 2.91e-03 0.01164
+ 2: 0.0823  0.890 3.14e-02 0.04683
+ 3: 1.1255 26.346 3.51e-02 0.04683
+ 4: 0.3753  4.970 6.36e-01 0.63622
+ 5: 1.8800 16.009 1.84e-03 0.01470
+ 6: 0.7030 10.432 1.48e-01 0.59056
+ 7: 0.1865  1.520 2.39e-01 0.63702
+ 8: 0.5654  4.517 3.76e-01 0.75298
+ 9: 0.4375  4.976 5.31e-01 0.84900
+10: 0.4132  3.632 7.14e-01 0.85106
+11: 0.2244  3.394 8.44e-01 0.85106
+12: 0.3878  3.152 8.51e-01 0.85106
+13: 1.8244  6.018 8.32e-05 0.00108
+14: 0.0345  0.377 3.76e-04 0.00244
+15: 1.3663  4.508 2.84e-03 0.01230
+16: 0.0891  1.087 6.74e-02 0.21899
+17: 0.3269  1.139 1.21e-01 0.25045
+18: 0.1114  1.336 1.33e-01 0.25045
+19: 0.7829  6.170 1.35e-01 0.25045
+20: 0.2973  1.335 2.28e-01 0.37005
+21: 0.1387  1.744 2.72e-01 0.39067
+22: 0.1451  1.815 3.01e-01 0.39067
+23: 0.3113  1.816 5.26e-01 0.62202
+24: 0.5062  1.501 6.20e-01 0.66429
+25: 0.2447  2.453 6.64e-01 0.66429
+26: 1.6110 12.864 4.24e-03 0.05512
+27: 0.8613  3.230 1.29e-01 0.52409
+28: 0.8136  3.550 1.58e-01 0.52409
+29: 0.1018  1.463 1.61e-01 0.52409
+30: 0.7614  2.888 2.47e-01 0.56380
+31: 0.3698  1.348 2.91e-01 0.56380
+32: 0.7141  2.853 3.14e-01 0.56380
+33: 0.2815  1.565 3.49e-01 0.56380
+34: 0.1399  2.156 3.90e-01 0.56380
+35: 0.2555  1.976 5.13e-01 0.66649
+36: 0.3339  5.295 6.86e-01 0.79336
+37: 0.5778  2.182 7.32e-01 0.79336
+38: 0.4221  2.224 9.41e-01 0.94075
+        lo     hi        p       q
+
+S3. Strongest co-occurrences / exclusivities within SRSF2-dominant disease (q < 0.10):
+                a      b  both     OR        p        q
+           <char> <char> <int>  <num>    <num>    <num>
+ 1:           RAS   NRAS    61    Inf 1.16e-41 6.07e-40
+ 2:           RAS   KRAS    35    Inf 1.62e-22 4.26e-21
+ 3:           IDH   IDH2   131    Inf 6.91e-86 7.25e-84
+ 4:           IDH   IDH1    32    Inf 2.50e-16 4.37e-15
+ 5:         CEBPA   TET2    34 7.7856 1.64e-08 1.92e-07
+ 6:          NRAS   KRAS    16 7.2082 6.31e-07 6.02e-06
+ 7:         RUNX1   IDH1    27 5.8456 6.73e-05 5.05e-04
+ 8: cyto_trisomy8   IDH1    10 3.2731 5.54e-03 2.53e-02
+ 9:         ASXL1  STAG2   131 3.0899 7.66e-09 1.00e-07
+10:          ETV6    RAS    17 3.0098 3.91e-03 2.05e-02
+11:          BCOR  STAG2    39 2.9359 1.37e-04 9.59e-04
+12:          BCOR DNMT3A    12 2.6792 1.01e-02 3.94e-02
+13:          ETV6   NRAS     9 2.6373 2.92e-02 9.90e-02
+14:        DNMT3A    IDH    25 2.4449 5.16e-03 2.46e-02
+15:          BCOR  RUNX1    39 1.8872 2.78e-02 9.73e-02
+16:         RUNX1   TET2   107 1.6679 8.06e-03 3.53e-02
+17:         RUNX1    IDH    65 0.5205 9.62e-04 5.94e-03
+18:         RUNX1    RAS    48 0.5147 1.75e-03 1.02e-02
+19:           IDH   NRAS    12 0.4159 9.02e-03 3.64e-02
+20:          IDH2   NRAS     9 0.4050 1.40e-02 5.24e-02
+21:         CEBPA   IDH2     5 0.3224 1.79e-02 6.48e-02
+22:          ETV6    IDH     5 0.3018 9.00e-03 3.64e-02
+23:         RUNX1   IDH2    38 0.2876 6.29e-09 9.44e-08
+24:         CEBPA    IDH     6 0.2862 3.43e-03 1.90e-02
+25:          TET2   IDH1     5 0.2665 4.38e-03 2.19e-02
+26:         ASXL1 DNMT3A     8 0.1665 5.63e-07 5.91e-06
+27:          ETV6  RUNX1     5 0.1521 9.92e-06 8.68e-05
+28:          TET2   IDH2    12 0.0972 1.11e-18 2.33e-17
+29:          TET2    IDH    17 0.0967 9.55e-23 3.34e-21
+30:          ETV6   IDH2     1 0.0711 2.24e-04 1.47e-03
+31:          IDH2   IDH1     0 0.0000 2.24e-05 1.81e-04
+                a      b  both     OR        p        q
+
+S4. Candidate subgroups within SRSF2-dominant disease:
+              subgroup     n   MDS  CMML MDS_AML   AML blasts monocytes deaths
+                <fctr> <int> <num> <num>   <num> <num>  <num>     <num>  <int>
+1:   chromatin/cohesin   178  48.9   1.7    15.2  32.6     12      0.10    125
+2:         IDH-mutated   121  28.1   2.5    15.7  53.7     20      0.21     79
+3:         RAS-pathway   121  33.9   9.1     9.1  47.1     16      0.50     94
+4: TP53/complex (rare)    20  50.0   5.0    15.0  30.0      8      0.23     12
+5:               other    28  28.6   3.6     3.6  64.3     30      0.10     20
+   median_OS
+       <num>
+1:      19.0
+2:      22.2
+3:      14.4
+4:      13.2
+5:      21.9
+
+S4b. Overall survival versus the chromatin/cohesin subgroup (age, sex, stage; cohort strata):
+                  term    HR    lo    hi      p
+                <char> <num> <num> <num>  <num>
+1:         IDH-mutated 0.718 0.538 0.957 0.0238
+2:         RAS-pathway 1.266 0.956 1.675 0.0995
+3: TP53/complex (rare) 0.903 0.495 1.646 0.7381
+4:               other 0.856 0.521 1.407 0.5401
+
+S5. Cause-specific transformation within the class (IWG-PM):
+          feature     n carriers transformations    HR    lo    hi     p     q
+           <char> <int>    <int>           <num> <num> <num> <num> <num> <num>
+ 1:           IDH   187       64              55 1.691 0.976  2.93 0.061 0.653
+ 2:          TET2   187       69              55 0.605 0.326  1.12 0.111 0.653
+ 3:          IDH2   187       54              55 1.466 0.834  2.58 0.184 0.653
+ 4:          IDH1   187       10              55 1.855 0.714  4.82 0.205 0.653
+ 5:         CEBPA   187       19              55 1.641 0.727  3.71 0.233 0.653
+ 6:           RAS   187       43              55 1.451 0.735  2.86 0.283 0.661
+ 7:         STAG2   187       98              55 1.284 0.748  2.20 0.364 0.729
+ 8:         ASXL1   187      134              55 1.221 0.640  2.33 0.545 0.859
+ 9:        DNMT3A   187       15              55 1.212 0.473  3.10 0.689 0.859
+10: cyto_trisomy8   187       21              55 0.847 0.362  1.98 0.702 0.859
+11:          BCOR   187       35              55 1.127 0.587  2.17 0.719 0.859
+12:         RUNX1   187       88              55 1.097 0.640  1.88 0.737 0.859
+13:          NRAS   187       16              55 1.142 0.347  3.76 0.827 0.890
+14:          ETV6   187       24              55 0.943 0.326  2.73 0.914 0.914

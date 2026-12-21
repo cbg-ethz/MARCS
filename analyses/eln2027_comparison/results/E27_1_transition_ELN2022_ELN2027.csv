@@ -1,0 +1,10 @@
+"ELN2022","ELN2027","Freq"
+"ELN2022_favorable","ELN2027_favorable",745
+"ELN2022_intermediate","ELN2027_favorable",0
+"ELN2022_adverse","ELN2027_favorable",2
+"ELN2022_favorable","ELN2027_intermediate",0
+"ELN2022_intermediate","ELN2027_intermediate",1179
+"ELN2022_adverse","ELN2027_intermediate",77
+"ELN2022_favorable","ELN2027_adverse",0
+"ELN2022_intermediate","ELN2027_adverse",0
+"ELN2022_adverse","ELN2027_adverse",1093

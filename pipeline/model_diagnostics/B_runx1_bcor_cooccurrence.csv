@@ -1,0 +1,31 @@
+MARCS_class,status,n,total,pct
+NPM1-mutant AML,BCOR only,8,1145,0.7
+NPM1-mutant AML,Neither,1127,1145,98.4
+NPM1-mutant AML,RUNX1 only,10,1145,0.9
+RUNX1/BCOR high-blast,BCOR only,22,475,4.6
+RUNX1/BCOR high-blast,Both,39,475,8.2
+RUNX1/BCOR high-blast,Neither,213,475,44.8
+RUNX1/BCOR high-blast,RUNX1 only,201,475,42.3
+SF3B1-dominant low-blast MDS,BCOR only,12,1193,1
+SF3B1-dominant low-blast MDS,Neither,1148,1193,96.2
+SF3B1-dominant low-blast MDS,RUNX1 only,33,1193,2.8
+TP53-complex,BCOR only,5,613,0.8
+TP53-complex,Neither,564,613,92
+TP53-complex,RUNX1 only,44,613,7.2
+U2AF1/ASXL1 dysplastic,BCOR only,10,363,2.8
+U2AF1/ASXL1 dysplastic,Both,11,363,3
+U2AF1/ASXL1 dysplastic,Neither,217,363,59.8
+U2AF1/ASXL1 dysplastic,RUNX1 only,125,363,34.4
+low-blast myelodysplastic/CMML-like,BCOR only,3,520,0.6
+low-blast myelodysplastic/CMML-like,Neither,485,520,93.3
+low-blast myelodysplastic/CMML-like,RUNX1 only,32,520,6.2
+oligomutated MDS/AML,BCOR only,53,1088,4.9
+oligomutated MDS/AML,Both,36,1088,3.3
+oligomutated MDS/AML,Neither,966,1088,88.8
+oligomutated MDS/AML,RUNX1 only,33,1088,3
+rearrangement-defined AML,Neither,863,870,99.2
+rearrangement-defined AML,RUNX1 only,7,870,0.8
+spliceosome–chromatin myelodysplasia-related,BCOR only,43,913,4.7
+spliceosome–chromatin myelodysplasia-related,Both,48,913,5.3
+spliceosome–chromatin myelodysplasia-related,Neither,530,913,58.1
+spliceosome–chromatin myelodysplasia-related,RUNX1 only,292,913,32

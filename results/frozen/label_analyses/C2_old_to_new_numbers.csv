@@ -1,0 +1,35 @@
+item,old,new,n,source_script,note
+TP53-complex: WHO MDS-LB/IB1/IB2 members,233,67,613,C2_crosswalks.R,remaining after MDS-biTP53 is assigned
+TP53-complex: WHO MDS-biTP53 members,0 (category absent),203,613,C2_crosswalks.R,IWG-PM allelic state; elsewhere proxy TP53 + CK or -17/17p
+TP53-complex: any WHO MDS label (excl. MDS/MPN),277,270,613,C2_crosswalks.R,
+TP53-complex: WHO AML-MR,287,257,613,C2_crosswalks.R,
+TP53-complex: WHO MDS-5q,44,0,613,C2_crosswalks.R,
+TP53-complex: WHO AML-KMT2A (t(v;11)/t(9;11) feature),21,21,613,C2_crosswalks.R,all in complex karyotype; 0 under the 11q23-in-CK sensitivity
+TP53-complex: WHO not assessable,0,48,613,C2_crosswalks.R,Kewan BM>=20% (translocations unmeasured) or source AML with BM<20%
+"WHO MDS-biTP53, all patients",0 (category absent),231,7180,C2_crosswalks.R,"inside TP53-complex 203, outside 28 (U2AF1/ASXL1 dysplastic 3, oligomutated MDS/AML 22, low-blast myelodysplastic/CMML-like 1, SF3B1-dominant low-blast MDS 2); IWG-PM 182 (allelic), Kewan 49 (proxy)"
+TP53-complex: WHO MDS (any) with TP53 not multi-hit (MDS-LB/IB1/IB2/5q among TP53-mutated),224,18,613,C2_crosswalks.R,TP53-mutated class members still in a blast-tier WHO MDS label = IWG-PM mono-hit
+"ICC TP53-defined (AML-TP53 + MDS/AML-TP53 + MDS-TP53), all",412 (248/122/42),468 (208/103/157),7180,C2_crosswalks.R,provisional (incl. 36 Kewan not assessable) 504
+ICC TP53-defined outside TP53-complex,65 of 412,71 of 468,468,C2_crosswalks.R,"destinations: RUNX1/BCOR high-blast 4, spliceosome–chromatin myelodysplasia-related 15, U2AF1/ASXL1 dysplastic 3, oligomutated MDS/AML 41, rearrangement-defined AML 4, low-blast myelodysplastic/CMML-like 2, SF3B1-dominant low-blast MDS 2"
+ICC TP53 outside vs inside: OS HR adj. age + cohort,"0.71 (0.53-0.95), P = 0.022, n = 412","0.82 (0.63-1.08), P = 0.16, n = 468",468,C2_crosswalks.R,"provisional: 0.86 (0.66-1.12), P = 0.27, n = 504"
+ICC TP53 outside vs inside: OS HR adj. age + cohort + treatment,"0.83 (0.61-1.14), P = 0.26, n = 340","0.82 (0.62-1.07), P = 0.15, n = 406",406,C2_crosswalks.R,Kewan dropped (no treatment)
+ICC TP53 median OS outside vs inside (y),0.79 (0.58-0.97) vs 0.46 (0.36-0.53),0.82 (0.67-1.01) vs 0.56 (0.48-0.67); log-rank P = 0.077,468,C2_crosswalks.R,
+WHO AML-MR: total and number of classes with >=1 member,1450; 9 classes,1021; 9 classes (>=10 members: 6),7180,C2_crosswalks.R,"by class: TP53-complex 257, RUNX1/BCOR 154, Spliceosome-chromatin 467, U2AF1/ASXL1 12, NPM1-mutant AML 5, Oligomutated 85, Rearrangement-defined AML 35, CMML-like 4, SF3B1-dominant 2"
+WHO AML-MR qualifying route,not reported,MR cytogenetics 441; single MR gene only 353; >=2 MR genes 199; history only 28,1021,C2_crosswalks.R,
+ICC AML-MR (gene + cytogenetic): total; classes,1395; 9 classes,938; 9 classes,7180,C2_crosswalks.R,
+WHO MDS-5q: inside / outside TP53-complex,44 / 18,0 / 11,7180,C2_crosswalks.R,"new MDS-5q classes: RUNX1/BCOR high-blast 1, oligomutated MDS/AML 7, SF3B1-dominant low-blast MDS 3"
+ICC MDS-del(5q): inside / outside TP53-complex,93 / 43,0 / 11,7180,C2_crosswalks.R,
+Old ICC MDS-5q in TP53-complex (93) -> new ICC,93 MDS-5q,"MDS-TP53 78, MDS-EB 4, MDS-NOS 6, Not assessable 5",93,C2_crosswalks.R,
+NPM1-mutant class: ICC AML-NPM1 / MDS or MDS/AML / CMML,1079 / 11 / 3,1084 / 1 / 2 (not assessable 8),1145,C2_crosswalks.R,ICC requires >=10% blasts for AML-NPM1
+NPM1-mutant class: WHO AML-NPM1,1092,1094,1145,C2_crosswalks.R,WHO: no blast threshold for NPM1
+NPM1-mutated with BM <20%: n; ICC AML-NPM1 / MDS or MDS/AML / CMML / NA,66,66; 44 / 11 / 3 / 8,66,C2_crosswalks.R,
+NPM1-mutated without WHO AML-NPM1 label,7,4,1147,C2_crosswalks.R,W1 defining genetic abnormality: inv(3)/t(3;3) 1; W1 defining genetic abnormality: t(6;9) 1; W1 defining genetic abnormality: t(8;21) 2
+Rearrangement-defined AML: ICC rearranged / AML-NOS / AML-CEBPA,395 / 276 / 105,"469 / 175 / 105 (not assessable 71, of which Kewan 66)",870,C2_crosswalks.R,ICC 'other KMT2A rearrangements' now included
+Rearrangement-defined AML: WHO genetically defined (translocation entities),473,473,870,C2_crosswalks.R,
+"Rearrangement-defined AML, Kewan members: new WHO labels",68 (AML-MRC/NOS etc.),"MDS-IB2 1, MDS-IB1 1, Not assessable 66",68,C2_crosswalks.R,
+TP53-complex under 11q23-in-CK sensitivity: WHO MDS-LB/IB1/IB2 / biTP53 / AML-MR,,69 / 206 / 270,613,C2_crosswalks.R,
+ICC TP53 total under 11q23-in-CK sensitivity,,480 (inside 409),7180,C2_crosswalks.R,
+Kewan: WHO 2022 AML labels (n; with BM <20%),658; 416,13 assessable AML (all AML-NPM1; 6 with BM <20%); 235 not assessable with BM >=20% (127 source MDS-EB2),1357,C2_crosswalks.R,
+Kewan: WHO MDS-IB1 / ICC MDS-EB (5-9% tier),0 / 0,217 / 218,1357,C2_crosswalks.R,
+IWG-PM: WHO AML labels with BM <20%,38,39,2281,C2_crosswalks.R,"all remaining are WHO genetically defined AML (NPM1 13, KMT2A, MECOM, DEK::NUP214) which carry no blast threshold"
+SF3B1-dominant low-blast MDS: ICC AML-labelled members,145,2 (+11 not assessable),1193,C2_crosswalks.R,
+low-blast myelodysplastic/CMML-like: ICC AML-labelled members,109,8 (+7 not assessable),520,C2_crosswalks.R,

@@ -1,0 +1,8 @@
+"refit_class","matched_frozen","n_frozen","n_refit","jaccard"
+"1","SF3B1-dominant low-blast MDS",1191,1449,0.764705882352941
+"2","spliceosome–chromatin myelodysplasia-related",849,627,0.419230769230769
+"3","fusion-enriched AML",406,718,0.442875481386393
+"4","U2AF1/ASXL1 dysplastic",362,602,0.55735056542811
+"5","oligomutated MDS/AML",1061,974,0.646440129449838
+"6","TP53-complex",607,583,0.900958466453674
+"7","SRSF2-dominant",458,544,0.382068965517241

@@ -1,0 +1,3 @@
+model,n,events,LRT_interaction_chisq,df,p,note
+class*cohort + age + sex (cohort as covariate),7180,3916,85.35337331535266,16,1.7791925888718766e-11,interaction terms for class x cohort cells with no patients are NA and excluded from df
+"class*cohort + age + sex, strata(cohort)",7180,3916,68.85470751856337,16,1.5823471403503636e-8,interaction terms for class x cohort cells with no patients are NA and excluded from df

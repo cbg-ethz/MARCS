@@ -1,0 +1,8 @@
+{
+  "n": 1323,
+  "observed": ["ASXL1", "BCOR", "CBL", "CUX1", "DNMT3A", "ETV6", "EZH2", "GATA2", "IDH1", "JAK2", "KIT", "KRAS", "MPL", "NF1", "NPM1", "PHF6", "PTPN11", "RAD21", "RUNX1", "SF3B1", "SRSF2", "STAG2", "TET2", "TP53", "U2AF1", "WT1", "ZRSR2", "IDH2", "NRAS", "CEBPA", "FLT3", "X.8", "X.5", "X.7", "inv.16.", "t.8.21.", "BM_BLASTS", "HB", "PLT", "WBC", "AGE", "SEX"],
+  "unobserved": ["GNAS", "complex", "X.17", "inv.3.", "t.6.9.", "t.9.11.", "t.9.22.", "t.v.11."],
+  "assignment_agreement": 1,
+  "method": "Historical induced-subgraph available-feature projection; frozen class weights and discovery data; no new clustering",
+  "note": "Posterior summaries are descriptive, not calibrated abstention or out-of-distribution thresholds"
+}

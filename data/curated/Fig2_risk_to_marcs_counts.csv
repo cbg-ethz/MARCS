@@ -1,0 +1,89 @@
+RiskStrat_plot,ClusterPlot,n
+ELN2022_adverse,TP53-complex,320
+ELN2022_adverse,RUNX1/BCOR high-blast,100
+ELN2022_adverse,spliceosome–chromatin myelodysplasia-related,152
+ELN2022_adverse,U2AF1/ASXL1 dysplastic,103
+ELN2022_adverse,NPM1-mutant AML,3
+ELN2022_adverse,oligomutated MDS/AML,133
+ELN2022_adverse,rearrangement-defined AML,117
+ELN2022_adverse,low-blast myelodysplastic/CMML-like,140
+ELN2022_adverse,SF3B1-dominant low-blast MDS,262
+ELN2022_intermediate,TP53-complex,8
+ELN2022_intermediate,RUNX1/BCOR high-blast,139
+ELN2022_intermediate,spliceosome–chromatin myelodysplasia-related,617
+ELN2022_intermediate,U2AF1/ASXL1 dysplastic,18
+ELN2022_intermediate,NPM1-mutant AML,1038
+ELN2022_intermediate,oligomutated MDS/AML,380
+ELN2022_intermediate,rearrangement-defined AML,400
+ELN2022_intermediate,low-blast myelodysplastic/CMML-like,58
+ELN2022_intermediate,SF3B1-dominant low-blast MDS,201
+ELN2022_favorable,TP53-complex,1
+ELN2022_favorable,RUNX1/BCOR high-blast,5
+ELN2022_favorable,spliceosome–chromatin myelodysplasia-related,8
+ELN2022_favorable,U2AF1/ASXL1 dysplastic,2
+ELN2022_favorable,NPM1-mutant AML,7
+ELN2022_favorable,oligomutated MDS/AML,7
+ELN2022_favorable,rearrangement-defined AML,324
+ELN2022_favorable,low-blast myelodysplastic/CMML-like,3
+ELN2022_favorable,SF3B1-dominant low-blast MDS,1
+ELN2024_adverse,TP53-complex,46
+ELN2024_adverse,RUNX1/BCOR high-blast,1
+ELN2024_adverse,spliceosome–chromatin myelodysplasia-related,4
+ELN2024_adverse,oligomutated MDS/AML,1
+ELN2024_intermediate,RUNX1/BCOR high-blast,15
+ELN2024_intermediate,spliceosome–chromatin myelodysplasia-related,52
+ELN2024_intermediate,NPM1-mutant AML,46
+ELN2024_intermediate,rearrangement-defined AML,6
+ELN2024_favorable,TP53-complex,3
+ELN2024_favorable,RUNX1/BCOR high-blast,28
+ELN2024_favorable,spliceosome–chromatin myelodysplasia-related,56
+ELN2024_favorable,U2AF1/ASXL1 dysplastic,2
+ELN2024_favorable,NPM1-mutant AML,41
+ELN2024_favorable,oligomutated MDS/AML,27
+ELN2024_favorable,rearrangement-defined AML,20
+ELN2024_favorable,low-blast myelodysplastic/CMML-like,2
+ELN2024_favorable,SF3B1-dominant low-blast MDS,2
+IPSSM_Very-High,TP53-complex,176
+IPSSM_Very-High,RUNX1/BCOR high-blast,85
+IPSSM_Very-High,spliceosome–chromatin myelodysplasia-related,14
+IPSSM_Very-High,U2AF1/ASXL1 dysplastic,65
+IPSSM_Very-High,NPM1-mutant AML,8
+IPSSM_Very-High,oligomutated MDS/AML,74
+IPSSM_Very-High,rearrangement-defined AML,3
+IPSSM_Very-High,low-blast myelodysplastic/CMML-like,4
+IPSSM_Very-High,SF3B1-dominant low-blast MDS,3
+IPSSM_High,TP53-complex,34
+IPSSM_High,RUNX1/BCOR high-blast,63
+IPSSM_High,spliceosome–chromatin myelodysplasia-related,7
+IPSSM_High,U2AF1/ASXL1 dysplastic,89
+IPSSM_High,NPM1-mutant AML,1
+IPSSM_High,oligomutated MDS/AML,92
+IPSSM_High,low-blast myelodysplastic/CMML-like,31
+IPSSM_High,SF3B1-dominant low-blast MDS,20
+IPSSM_Moderate-High,TP53-complex,10
+IPSSM_Moderate-High,RUNX1/BCOR high-blast,16
+IPSSM_Moderate-High,spliceosome–chromatin myelodysplasia-related,1
+IPSSM_Moderate-High,U2AF1/ASXL1 dysplastic,40
+IPSSM_Moderate-High,oligomutated MDS/AML,90
+IPSSM_Moderate-High,low-blast myelodysplastic/CMML-like,33
+IPSSM_Moderate-High,SF3B1-dominant low-blast MDS,45
+IPSSM_Moderate-Low,TP53-complex,3
+IPSSM_Moderate-Low,RUNX1/BCOR high-blast,8
+IPSSM_Moderate-Low,spliceosome–chromatin myelodysplasia-related,1
+IPSSM_Moderate-Low,U2AF1/ASXL1 dysplastic,27
+IPSSM_Moderate-Low,oligomutated MDS/AML,68
+IPSSM_Moderate-Low,low-blast myelodysplastic/CMML-like,47
+IPSSM_Moderate-Low,SF3B1-dominant low-blast MDS,89
+IPSSM_Low,TP53-complex,11
+IPSSM_Low,RUNX1/BCOR high-blast,9
+IPSSM_Low,U2AF1/ASXL1 dysplastic,12
+IPSSM_Low,NPM1-mutant AML,1
+IPSSM_Low,oligomutated MDS/AML,166
+IPSSM_Low,low-blast myelodysplastic/CMML-like,138
+IPSSM_Low,SF3B1-dominant low-blast MDS,366
+IPSSM_Very-Low,TP53-complex,1
+IPSSM_Very-Low,RUNX1/BCOR high-blast,2
+IPSSM_Very-Low,U2AF1/ASXL1 dysplastic,1
+IPSSM_Very-Low,oligomutated MDS/AML,33
+IPSSM_Very-Low,low-blast myelodysplastic/CMML-like,54
+IPSSM_Very-Low,SF3B1-dominant low-blast MDS,200

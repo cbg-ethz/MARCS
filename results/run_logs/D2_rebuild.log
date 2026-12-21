@@ -1,0 +1,91 @@
+00_setup.R: master n=7180; TG 3460/732/1515/1473; ELN2022 S6 n=3217, Fig4/Table1 n=3311; IPSS-M 2201/2902 ok; pooled n=7140
+B0_labels_B.R: ICC_27 and WHO_27 reproduce the 27 Oct S5/S4 crosstabs exactly (all cells).
+C0v3_setup_labels.R [labels v3]: WHO22 not assessable 366; ICC22 not assessable 573; LFS events 1173; AML transformations 360
+                                internal_level                short_6nov
+1                                 TP53-complex              TP53-complex
+2                        RUNX1/BCOR high-blast                RUNX1/BCOR
+3 spliceosome–chromatin myelodysplasia-related     Spliceosome-chromatin
+4                       U2AF1/ASXL1 dysplastic               U2AF1/ASXL1
+5                              NPM1-mutant AML           NPM1-mutant AML
+6                         oligomutated MDS/AML              Oligomutated
+7                    rearrangement-defined AML Rearrangement-defined AML
+8          low-blast myelodysplastic/CMML-like                 CMML-like
+9                 SF3B1-dominant low-blast MDS            SF3B1-dominant
+                                    display_v3    n
+1                                 TP53-complex  613
+2                 SRSF2-myelodysplasia-related  475
+3 spliceosome–chromatin myelodysplasia-related  913
+4                       U2AF1/ASXL1 dysplastic  363
+5                              NPM1-mutant AML 1145
+6                         oligomutated MDS/AML 1088
+7     rearrangement-defined AML [name pending]  870
+8                      TET2-dominant low-blast  520
+9                 SF3B1-dominant low-blast MDS 1193
+                          status
+1                      unchanged
+2      renamed (author-approved)
+3                      unchanged
+4                      unchanged
+5                      unchanged
+6                      unchanged
+7 NAME PENDING (lead to propose)
+8      renamed (author-approved)
+9                      unchanged
+                                                                                                       item
+1                                                                                                         n
+2  any recurrent fusion/rearrangement feature (t(8;21), inv(16), t(6;9), t(9;11), t(v;11), inv(3), t(9;22))
+3                                                       fusion feature excluding 11q23 in complex karyotype
+4                                                                                 CEBPA biallelic (level 2)
+5                                                                                                 CEBPA any
+6                                                                      neither fusion feature nor CEBPA any
+7                                                               Kewan members (translocations not measured)
+8                                                                                           BM blasts >=20%
+9                                                                                         age, median (IQR)
+10                                                                     number of drivers (32 genes), median
+        value  pct
+1         870   NA
+2         473 54.4
+3         464 53.3
+4         105 12.1
+5         153 17.6
+6         253 29.1
+7          68  7.8
+8         843 96.9
+9  47 (36-59)   NA
+10          1   NA
+        feature pct_in_class pct_outside      ratio
+FLT3       FLT3    23.793103 15.67353407   1.518043
+NRAS       NRAS    19.540230  8.71632330   2.241797
+inv.16. inv(16)    19.425287  0.07923930 245.147126
+t.8.21. t(8;21)    17.931034  0.11093502 161.635468
+CEBPA     CEBPA    17.586207  3.13787639   5.604493
+KIT         KIT    11.954023  1.17274168  10.193228
+WT1         WT1    11.149425  2.37717908   4.690192
+X.8          +8     9.540230  8.14580032   1.171184
+t.v.11. t(v;11)     8.965517  0.52297940  17.143156
+KRAS       KRAS     6.666667  3.64500792   1.828986
+GATA2     GATA2     5.632184  1.75911252   3.201719
+t.9.11. t(9;11)     5.402299  0.04754358 113.628352
+       feature pct_in_nonfusion_members
+CEBPA    CEBPA                36.272040
+FLT3      FLT3                22.921914
+WT1        WT1                19.899244
+GATA2    GATA2                11.838791
+NRAS      NRAS                11.838791
+X.8         +8                 7.808564
+TET2      TET2                 6.801008
+KIT        KIT                 4.030227
+KRAS      KRAS                 3.778338
+PTPN11  PTPN11                 3.778338
+         fusion   n  pct
+t.8.21. t(8;21) 156 17.9
+inv.16. inv(16) 169 19.4
+t.6.9.   t(6;9)  28  3.2
+t.9.11. t(9;11)  47  5.4
+t.v.11. t(v;11)  78  9.0
+inv.3.   inv(3)   0  0.0
+t.9.22. t(9;22)   0  0.0
+
+ICC 2022 WHO 2022 
+      28       23 
+audit rows 280 

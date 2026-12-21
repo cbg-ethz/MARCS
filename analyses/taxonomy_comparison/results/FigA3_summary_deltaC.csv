@@ -1,0 +1,21 @@
+"comparison","setting","adjustment","diff_corrected","ci_lo","ci_hi"
+"vs IWG-PM (16+2 groups)
+IWG-PM cohort, MDS","MDS","age + sex",0.00155182205527663,-0.0137883954541095,0.0142270215666019
+"vs IWG-PM (16+2 groups)
+IWG-PM cohort, MDS","MDS","+ disease risk score",0.000796738760230836,-0.00466391747548073,0.00315443602395622
+"vs Tazi 2022 (16 classes)
+Tazi cohort, AML","AML","age + sex",-0.0200599557888568,-0.0287591457988587,-0.0137704735220049
+"vs Tazi 2022 (16 classes)
+Tazi cohort, AML","AML","+ disease risk score",-0.0101277660839164,-0.0171612655525393,-0.00421663383067412
+"vs Kewan 2023 (14 clusters)
+Kewan cohort, MDS","MDS","age + sex",0.0200911314355486,-0.00933036556112258,0.0364547530596846
+"vs Kewan 2023 (14 clusters)
+Kewan cohort, MDS","MDS","+ disease risk score",0.00612889625392065,-0.00828320735367941,0.0122400680394983
+"vs Kewan 2023 (5 risk groups)
+Kewan cohort, MDS","MDS","age + sex",0.0216841438614411,-0.00421327865585635,0.0478678117318266
+"vs Kewan 2023 (5 risk groups)
+Kewan cohort, MDS","MDS","+ disease risk score",0.0053042140118063,-0.00377291490210657,0.0140109996549216
+"vs IWG-PM adapted (16 groups)
+Kewan cohort, MDS","MDS","age + sex",0.0196050722523725,-0.00743638886081093,0.037742852334709
+"vs IWG-PM adapted (16 groups)
+Kewan cohort, MDS","MDS","+ disease risk score",0.0079980372738457,-0.00522164670677043,0.0140564163285215

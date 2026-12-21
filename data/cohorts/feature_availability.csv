@@ -1,0 +1,73 @@
+column,IWG-PM,Kewan,MD Anderson,Tazi
+ID,recorded,recorded,recorded,recorded
+cohort,recorded,recorded,recorded,recorded
+role,recorded,recorded,recorded,recorded
+diagnosis_source,recorded,recorded,recorded,recorded
+diagnosis_family,recorded,recorded,recorded,recorded
+who2022,recorded,recorded,not available (NA),recorded
+icc2022,recorded,recorded,not available (NA),recorded
+age_years,recorded,recorded,recorded,recorded
+sex,recorded,recorded,recorded,recorded
+bm_blasts_pct,recorded,recorded,recorded,recorded
+pb_blasts_pct,partly recorded,not available (NA),recorded,not available (NA)
+hb_g_dl,recorded,recorded,recorded,recorded
+hb_unit_corrected,recorded,recorded,recorded,recorded
+plt_10e9_l,recorded,recorded,recorded,recorded
+wbc_10e9_l,recorded,recorded,recorded,recorded
+ASXL1,recorded,recorded,recorded,recorded
+BCOR,recorded,recorded,recorded,recorded
+CBL,recorded,recorded,recorded,recorded
+CEBPA,recorded,recorded,recorded,recorded
+CUX1,recorded,recorded,recorded,recorded
+DNMT3A,recorded,recorded,recorded,recorded
+ETV6,recorded,recorded,recorded,recorded
+EZH2,recorded,recorded,recorded,recorded
+FLT3,recorded,recorded,recorded,recorded
+GATA2,recorded,recorded,recorded,recorded
+GNAS,recorded,recorded,recorded in the release; not used by the frozen-model projection,recorded
+IDH1,recorded,recorded,recorded,recorded
+IDH2,recorded,recorded,recorded,recorded
+JAK2,recorded,recorded,recorded,recorded
+KIT,recorded,recorded,recorded,recorded
+KRAS,recorded,recorded,recorded,recorded
+MPL,recorded,recorded,recorded,recorded
+NF1,recorded,recorded,recorded,recorded
+NPM1,recorded,recorded,recorded,recorded
+NRAS,recorded,recorded,recorded,recorded
+PHF6,recorded,recorded,recorded,recorded
+PTPN11,recorded,recorded,recorded,recorded
+RAD21,recorded,recorded,recorded,recorded
+RUNX1,recorded,recorded,recorded,recorded
+SF3B1,recorded,recorded,recorded,recorded
+SRSF2,recorded,recorded,recorded,recorded
+STAG2,recorded,recorded,recorded,recorded
+TET2,recorded,recorded,recorded,recorded
+TP53,recorded,recorded,recorded,recorded
+U2AF1,recorded,recorded,recorded,recorded
+WT1,recorded,recorded,recorded,recorded
+ZRSR2,recorded,recorded,recorded,recorded
+cebpa_biallelic,not available (NA),not available (NA),not available (NA),recorded
+cyto_trisomy8,recorded,recorded,recorded,recorded
+cyto_complex,recorded,recorded,not available (NA),recorded
+cyto_del17p,recorded,recorded; not coded within a complex karyotype,not available (NA),recorded
+cyto_del5q,recorded,recorded; not coded within a complex karyotype,recorded,recorded
+cyto_del7q,recorded,recorded; not coded within a complex karyotype,recorded,recorded
+cyto_inv16,absent by cohort definition; coded 0,not measured; coded 0 as in the model input,recorded,recorded
+cyto_inv3,recorded,not measured; coded 0 as in the model input,not available (NA),recorded
+cyto_t6_9,recorded,not measured; coded 0 as in the model input,not available (NA),recorded
+cyto_t8_21,absent by cohort definition; coded 0,not measured; coded 0 as in the model input,recorded,recorded
+cyto_t9_11,recorded,not measured; coded 0 as in the model input,not available (NA),recorded
+cyto_t9_22,recorded,not measured; coded 0 as in the model input,not available (NA),recorded
+cyto_t_v_11,recorded,not measured; coded 0 as in the model input,not available (NA),recorded
+os_years,recorded,recorded,recorded,recorded
+os_status,recorded,recorded,recorded,recorded
+aml_transformation_years,recorded,not available (NA),not available (NA),not available (NA)
+aml_transformation_status,recorded,not available (NA),not available (NA),not available (NA)
+treatment,partly recorded,not available (NA),not available (NA),recorded
+eln2022,not available (NA),partly recorded,partly recorded,partly recorded
+eln2024,not available (NA),not available (NA),not available (NA),partly recorded
+ipssm_category,partly recorded,partly recorded,partly recorded,not available (NA)
+ipssm_score,partly recorded,partly recorded,not available (NA),not available (NA)
+marcs_class,recorded,recorded,recorded,recorded
+marcs_max_posterior,recorded,recorded,recorded,recorded
+in_analysis,recorded,recorded,recorded,recorded

@@ -1,0 +1,1358 @@
+"ID","MARCS_class","OS_YEARS","OS_STATUS","IPSSM_score","AGE","SEX","taxonomy_available","taxonomy_strict","possible_groups","unavailable_prior_rules","n_possible_groups"
+"CCF_1694","rearrangement-defined AML",0.0441666666666667,1,1.45,77,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1816","RUNX1/BCOR high-blast",0,1,1.88,74,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_1939","spliceosome–chromatin myelodysplasia-related",0.916666666666667,0,2.1,75,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1817","spliceosome–chromatin myelodysplasia-related",3.41666666666667,1,1.52,73,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1996","rearrangement-defined AML",0,0,1.56,82,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_1994","rearrangement-defined AML",1.08333333333333,1,0.36,77,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1895","rearrangement-defined AML",2.16666666666667,1,1.41,68,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1908","spliceosome–chromatin myelodysplasia-related",1,1,1.98,68,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1995","spliceosome–chromatin myelodysplasia-related",0,1,3.07,69,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1791","spliceosome–chromatin myelodysplasia-related",1.16666666666667,1,3.6,68,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2005","rearrangement-defined AML",0,0,1.5,72,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1742","spliceosome–chromatin myelodysplasia-related",1.08333333333333,1,2.81,66,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2024","rearrangement-defined AML",0,1,1.26,74,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2011","TP53-complex",0,0,2.26,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1797","NPM1-mutant AML",0.166666666666667,1,3.22,77,"M","AML-like","AML-like","AML-like","",1
+"CCF_1944","oligomutated MDS/AML",0.0833333333333333,1,0.91,76,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2072","spliceosome–chromatin myelodysplasia-related",0.333333333333333,1,1.67,79,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1857","spliceosome–chromatin myelodysplasia-related",3.08333333333333,0,2.26,54,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1829","rearrangement-defined AML",0,1,1.4,63,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1923","rearrangement-defined AML",0.0833333333333333,1,1.35,68,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2083","rearrangement-defined AML",1.25,0,1.15,81,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1697","TP53-complex",0.275,1,3.24,50,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1779","oligomutated MDS/AML",0.666666666666667,1,3.1,83,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2055","RUNX1/BCOR high-blast",2.75,0,2.72,80,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1892","oligomutated MDS/AML",4.16666666666667,1,2.09,40,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2101","spliceosome–chromatin myelodysplasia-related",0.0833333333333333,1,4.26,71,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1099","spliceosome–chromatin myelodysplasia-related",2,1,4.59,72,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1922","TP53-complex",0.416666666666667,1,2.57,66,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2052","rearrangement-defined AML",0,1,1.57,80,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1997","rearrangement-defined AML",0,1,1.33,72,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1924","spliceosome–chromatin myelodysplasia-related",0,0,2.04,71,"M","mNOS",,"AML-like; IDH-STAG2; mNOS","AML-like; IDH-STAG2",3
+"CCF_1867","oligomutated MDS/AML",1.83333333333333,1,3,71,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1140","NPM1-mutant AML",1.25,0,2.76,57,"M","AML-like","AML-like","AML-like","",1
+"CCF_1905","spliceosome–chromatin myelodysplasia-related",4.58333333333333,0,2.12,51,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_1900","rearrangement-defined AML",0,1,1.65,87,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1676","rearrangement-defined AML",1.075,1,0.96,65,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2042","spliceosome–chromatin myelodysplasia-related",1,0,1.96,74,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1789","rearrangement-defined AML",0.333333333333333,1,0.91,75,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1095","rearrangement-defined AML",1.91666666666667,1,0.95,59,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_1724","oligomutated MDS/AML",2.5,1,-0.02,67,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_1849","rearrangement-defined AML",0.0833333333333333,1,1.03,68,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2038","spliceosome–chromatin myelodysplasia-related",1.58333333333333,0,1.99,53,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1105","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,4.22,67,"F","AML-like","AML-like","AML-like","",1
+"CCF_1864","rearrangement-defined AML",0,1,1.96,66,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1925","spliceosome–chromatin myelodysplasia-related",1.33333333333333,1,4,71,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1909","rearrangement-defined AML",0.166666666666667,1,0.72,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1814","rearrangement-defined AML",4.41666666666667,1,0.83,70,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1986","RUNX1/BCOR high-blast",0,1,1.96,75,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1194","NPM1-mutant AML",1.91666666666667,0,2.9,66,"F","AML-like","AML-like","AML-like","",1
+"CCF_1790","rearrangement-defined AML",3.66666666666667,1,2.43,71,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2022","spliceosome–chromatin myelodysplasia-related",0.25,0,2.43,58,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1928","spliceosome–chromatin myelodysplasia-related",1.16666666666667,1,2.28,75,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1959","spliceosome–chromatin myelodysplasia-related",0.333333333333333,1,2.46,76,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1723","spliceosome–chromatin myelodysplasia-related",0.666666666666667,1,1.53,71,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1798","oligomutated MDS/AML",0.5,1,1.08,82,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1128","NPM1-mutant AML",1.91666666666667,1,3.8,69,"F","AML-like","AML-like","AML-like","",1
+"CCF_2002","rearrangement-defined AML",0.916666666666667,1,2.11,74,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2068","oligomutated MDS/AML",0,1,1.39,81,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_1733","spliceosome–chromatin myelodysplasia-related",0,1,1.42,68,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_1954","rearrangement-defined AML",0,0,1.25,67,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2087","rearrangement-defined AML",0.833333333333333,1,0.99,77,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1741","spliceosome–chromatin myelodysplasia-related",0,1,1.73,76,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1916","RUNX1/BCOR high-blast",1.16666666666667,1,3.7,70,"F","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1755","oligomutated MDS/AML",1.41666666666667,1,0.96,63,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1843","RUNX1/BCOR high-blast",6.41666666666667,0,3.27,61,"F","SRSF2",,"AML-like; der(1;7); IDH-STAG2; bi-TET2; SRSF2","AML-like; der(1;7); IDH-STAG2; bi-TET2",5
+"CCF_1209","oligomutated MDS/AML",0.5,0,1.44,83,"M","DDX41","DDX41","DDX41","",1
+"CCF_1982","spliceosome–chromatin myelodysplasia-related",0.583333333333333,1,1.52,73,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2039","oligomutated MDS/AML",0.5,0,1.58,71,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2036","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,3.13,80,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2081","oligomutated MDS/AML",2.83333333333333,0,0.46,76,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1800","TP53-complex",0,1,2.7,78,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1918","spliceosome–chromatin myelodysplasia-related",0.25,1,4.81,74,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1847","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,3.4,76,"F","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1142","TP53-complex",0.833333333333333,1,2.94,69,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1688","spliceosome–chromatin myelodysplasia-related",0.505833333333333,1,1.35,69,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1811","RUNX1/BCOR high-blast",1.41666666666667,1,2.2,79,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1945","oligomutated MDS/AML",1.66666666666667,1,1.37,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1745","rearrangement-defined AML",7.16666666666667,0,2.29,64,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2020","rearrangement-defined AML",0,0,0.98,52,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1810","rearrangement-defined AML",0.0833333333333333,1,0.97,74,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1889","oligomutated MDS/AML",0,0,0.85,85,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1957","rearrangement-defined AML",0.0833333333333333,1,1,73,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1875","spliceosome–chromatin myelodysplasia-related",0.0833333333333333,1,2.29,70,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1255","spliceosome–chromatin myelodysplasia-related",1.83333333333333,1,3.15,73,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1815","oligomutated MDS/AML",0,0,1.75,69,"M","mNOS",,"AML-like; IDH-STAG2; mNOS","AML-like; IDH-STAG2",3
+"CCF_2019","RUNX1/BCOR high-blast",0.25,1,2.7,76,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_1732","rearrangement-defined AML",4.16666666666667,1,1.19,63,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1881","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,2.82,69,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1950","RUNX1/BCOR high-blast",1.08333333333333,1,1.36,70,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2015","RUNX1/BCOR high-blast",0.25,0,2.53,65,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1743","spliceosome–chromatin myelodysplasia-related",3.16666666666667,0,1.66,51,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1973","spliceosome–chromatin myelodysplasia-related",1.08333333333333,1,2.48,76,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2062","rearrangement-defined AML",1.08333333333333,0,1.51,78,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1891","spliceosome–chromatin myelodysplasia-related",0.0833333333333333,1,3.2,66,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_1776","oligomutated MDS/AML",1.58333333333333,1,1.04,87,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1840","RUNX1/BCOR high-blast",0.0833333333333333,1,1.26,67,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2075","RUNX1/BCOR high-blast",2.16666666666667,0,-0.36,74,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_1807","TP53-complex",8.08333333333333,0,3.81,60,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1871","spliceosome–chromatin myelodysplasia-related",1.75,0,1.58,65,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1953","RUNX1/BCOR high-blast",0.5,1,1.56,65,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1837","oligomutated MDS/AML",0.416666666666667,0,0.12,72,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1869","spliceosome–chromatin myelodysplasia-related",0.416666666666667,1,2.38,84,"F","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2060","rearrangement-defined AML",0.583333333333333,0,1.14,72,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1773","rearrangement-defined AML",0,1,1.14,77,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1846","spliceosome–chromatin myelodysplasia-related",0,0,2.06,66,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1763","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,2.43,76,"F","SRSF2",,"AML-like; der(1;7); -7/SETBP1; SRSF2","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1223","spliceosome–chromatin myelodysplasia-related",0.833333333333333,1,4.22,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); IDH-STAG2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); IDH-STAG2; U2AF1 Q157; U2AF1 S34",6
+"CCF_2037","rearrangement-defined AML",4,0,0.05,75,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2096","spliceosome–chromatin myelodysplasia-related",0,1,2.25,78,"F","AML-like","AML-like","AML-like","",1
+"CCF_1747","spliceosome–chromatin myelodysplasia-related",0.833333333333333,1,2.81,70,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1838","rearrangement-defined AML",4.83333333333333,0,0.44,70,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1851","rearrangement-defined AML",3.41666666666667,0,0.95,79,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1931","rearrangement-defined AML",1.58333333333333,0,0.43,76,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2090","RUNX1/BCOR high-blast",0.916666666666667,0,2.9,74,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1769","rearrangement-defined AML",6.58333333333333,0,0.29,67,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1998","oligomutated MDS/AML",0,0,2.3,72,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2040","oligomutated MDS/AML",0,0,0.16,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1345","spliceosome–chromatin myelodysplasia-related",1.25,1,0.99,48,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1684","oligomutated MDS/AML",1.1975,0,0.57,62,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1961","spliceosome–chromatin myelodysplasia-related",1.66666666666667,0,4.01,61,"M","SRSF2",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; SRSF2","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_1970","spliceosome–chromatin myelodysplasia-related",0.75,1,1.91,70,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1121","TP53-complex",0.5,0,2.72,62,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1349","TP53-complex",0,1,2.73,76,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1825","rearrangement-defined AML",5.08333333333333,1,0.47,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1835","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,2.03,73,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1744","RUNX1/BCOR high-blast",1.58333333333333,1,1.96,69,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1935","oligomutated MDS/AML",0.166666666666667,1,1,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2085","rearrangement-defined AML",2.66666666666667,0,1.15,69,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1004","spliceosome–chromatin myelodysplasia-related",0.3475,0,1.8,67,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_1874","spliceosome–chromatin myelodysplasia-related",0.5,0,3.51,66,"F","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1917","TP53-complex",0.166666666666667,0,2.82,76,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1993","oligomutated MDS/AML",0,0,1.14,50,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1752","rearrangement-defined AML",2.66666666666667,0,1.4,68,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1206","TP53-complex",0.5,0,2.59,72,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1717","TP53-complex",0.55,1,2.09,62,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1833","TP53-complex",0,1,2.34,79,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1955","spliceosome–chromatin myelodysplasia-related",0.666666666666667,1,1.1,61,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1960","spliceosome–chromatin myelodysplasia-related",3.25,1,1.31,74,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1979","rearrangement-defined AML",2.83333333333333,1,1.41,85,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1992","rearrangement-defined AML",0.75,1,0.89,75,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1731","oligomutated MDS/AML",0.416666666666667,1,1.07,85,"F","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_1792","spliceosome–chromatin myelodysplasia-related",1.5,0,1.86,75,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1890","spliceosome–chromatin myelodysplasia-related",2.08333333333333,0,1.18,69,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1264","TP53-complex",1.25,0,2.91,65,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1719","oligomutated MDS/AML",0.269166666666667,1,2.41,81,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2012","RUNX1/BCOR high-blast",0,0,2.83,80,"M","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_1680","rearrangement-defined AML",1.8275,1,0.6,73,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1721","spliceosome–chromatin myelodysplasia-related",0.916666666666667,1,1.83,84,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2041","spliceosome–chromatin myelodysplasia-related",0.333333333333333,1,2.07,81,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2043","rearrangement-defined AML",1.41666666666667,0,1.06,70,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2086","oligomutated MDS/AML",1,0,1.62,81,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1738","RUNX1/BCOR high-blast",0.75,1,2.07,58,"M","SRSF2",,"AML-like; IDH-STAG2; bi-TET2; SRSF2","AML-like; IDH-STAG2; bi-TET2",4
+"CCF_1821","rearrangement-defined AML",1.25,0,0.88,62,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1777","spliceosome–chromatin myelodysplasia-related",0.5,1,3.83,72,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1991","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,2.59,80,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2031","oligomutated MDS/AML",1.41666666666667,1,1.49,72,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1681","spliceosome–chromatin myelodysplasia-related",0.6725,0,2.23,53,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1715","TP53-complex",0.2,1,2.69,59,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1730","RUNX1/BCOR high-blast",2.16666666666667,1,2.46,72,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1888","oligomutated MDS/AML",1.91666666666667,1,0.71,71,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1943","rearrangement-defined AML",0,0,1.73,69,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2091","rearrangement-defined AML",3.08333333333333,0,-0.52,77,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_1746","rearrangement-defined AML",1.91666666666667,0,0.48,79,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1751","rearrangement-defined AML",1.33333333333333,0,0.49,76,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1865","rearrangement-defined AML",0,0,1.02,84,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1778","oligomutated MDS/AML",2.75,1,1.06,75,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1934","oligomutated MDS/AML",5.5,0,0.73,61,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2030","spliceosome–chromatin myelodysplasia-related",1.91666666666667,0,1.75,57,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1823","spliceosome–chromatin myelodysplasia-related",0.25,1,2.18,82,"F","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2021","spliceosome–chromatin myelodysplasia-related",0.166666666666667,1,2.76,82,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_1297","spliceosome–chromatin myelodysplasia-related",12.5833333333333,0,1.31,54,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1809","RUNX1/BCOR high-blast",1.08333333333333,0,1.35,76,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1839","oligomutated MDS/AML",4.25,0,0.67,70,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2008","spliceosome–chromatin myelodysplasia-related",1.75,1,3.13,71,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1712","oligomutated MDS/AML",0.441666666666667,1,0.92,75,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1824","oligomutated MDS/AML",1.33333333333333,0,-0.19,76,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1987","oligomutated MDS/AML",0,0,2.63,79,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2013","oligomutated MDS/AML",3.08333333333333,0,0.78,78,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_1832","rearrangement-defined AML",0.333333333333333,1,1.08,74,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1856","oligomutated MDS/AML",0.25,1,2.87,64,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1884","oligomutated MDS/AML",3.25,0,0.48,74,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1933","oligomutated MDS/AML",0.416666666666667,0,0.75,59,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1974","rearrangement-defined AML",0,1,1.7,69,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2004","RUNX1/BCOR high-blast",0.25,1,2,70,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1949","TP53-complex",0,0,1.7,80,"M","mNOS",,"AML-like; TP53-complex; der(1;7); -7/SETBP1; mNOS","AML-like; TP53-complex; der(1;7); -7/SETBP1",5
+"CCF_2035","spliceosome–chromatin myelodysplasia-related",0.0833333333333333,0,3.29,81,"F","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2084","rearrangement-defined AML",1.83333333333333,0,1.76,80,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1130","TP53-complex",1,1,2.85,76,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1178","rearrangement-defined AML",2.58333333333333,0,1.47,66,"M","DDX41","DDX41","DDX41","",1
+"CCF_1834","TP53-complex",1.08333333333333,0,3.85,52,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1853","TP53-complex",0.5,1,3.02,72,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1897","spliceosome–chromatin myelodysplasia-related",0,1,2.06,76,"F","del(5q)",,"AML-like; TP53-complex; der(1;7); del(5q)","AML-like; TP53-complex; der(1;7)",4
+"CCF_1952","rearrangement-defined AML",0,0,0.63,78,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1965","rearrangement-defined AML",1,0,1.25,67,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1978","spliceosome–chromatin myelodysplasia-related",0,0,2.5,60,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1956","rearrangement-defined AML",0.583333333333333,1,2.47,58,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2078","oligomutated MDS/AML",0.916666666666667,1,-0.16,83,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_1118","RUNX1/BCOR high-blast",0,0,3.13,52,"F","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1822","RUNX1/BCOR high-blast",1,1,2.96,71,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1899","rearrangement-defined AML",1.91666666666667,1,1.34,61,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1904","oligomutated MDS/AML",0.166666666666667,1,1.55,73,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1983","spliceosome–chromatin myelodysplasia-related",2.41666666666667,1,1.73,57,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2045","oligomutated MDS/AML",1,1,0.78,75,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2092","spliceosome–chromatin myelodysplasia-related",2.75,0,3.5,67,"M","AML-like","AML-like","AML-like","",1
+"CCF_1852","spliceosome–chromatin myelodysplasia-related",2.33333333333333,0,1.63,58,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1951","oligomutated MDS/AML",6.58333333333333,0,1.5,60,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1967","oligomutated MDS/AML",0,1,1.17,79,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2014","spliceosome–chromatin myelodysplasia-related",2.33333333333333,0,1.62,40,"F","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1880","spliceosome–chromatin myelodysplasia-related",1.75,1,2.16,72,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1885","oligomutated MDS/AML",2.5,1,2.03,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1898","rearrangement-defined AML",0.416666666666667,0,1.52,73,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2058","spliceosome–chromatin myelodysplasia-related",0.833333333333333,0,3.05,53,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2082","spliceosome–chromatin myelodysplasia-related",1.83333333333333,0,3.08,73,"M","SRSF2",,"AML-like; der(1;7); -7/SETBP1; SRSF2","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1887","rearrangement-defined AML",3.16666666666667,1,1.43,63,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1254","spliceosome–chromatin myelodysplasia-related",0.916666666666667,0,4.03,76,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1272","spliceosome–chromatin myelodysplasia-related",0.75,1,1.87,63,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1332","TP53-complex",0.0833333333333333,1,3.25,64,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1784","NPM1-mutant AML",1.16666666666667,1,0.65,73,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_1844","rearrangement-defined AML",1,1,0.73,67,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1999","rearrangement-defined AML",0.583333333333333,0,2.5,77,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1725","RUNX1/BCOR high-blast",1.25,1,3.08,72,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1921","spliceosome–chromatin myelodysplasia-related",0,0,1.98,63,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1092","TP53-complex",0,1,3.53,45,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1111","spliceosome–chromatin myelodysplasia-related",12,1,1.35,67,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1201","spliceosome–chromatin myelodysplasia-related",1.33333333333333,1,2.46,75,"M","DDX41","DDX41","DDX41","",1
+"CCF_1309","oligomutated MDS/AML",4.83333333333333,0,2.44,78,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1311","RUNX1/BCOR high-blast",1,1,0.43,65,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1344","spliceosome–chromatin myelodysplasia-related",1.16666666666667,1,1.71,47,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1708","oligomutated MDS/AML",1.1775,1,2.61,62,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1718","rearrangement-defined AML",0.435833333333333,0,0.09,58,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_1734","TP53-complex",1.41666666666667,1,2.52,54,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2016","spliceosome–chromatin myelodysplasia-related",2.41666666666667,0,2.14,73,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1775","TP53-complex",0.5,1,2.86,67,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1848","spliceosome–chromatin myelodysplasia-related",0.666666666666667,0,1.21,81,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1134","spliceosome–chromatin myelodysplasia-related",1.66666666666667,1,3.26,76,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1691","rearrangement-defined AML",2.94166666666667,0,1.32,63,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1709","rearrangement-defined AML",0.141666666666667,1,1.56,71,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1729","spliceosome–chromatin myelodysplasia-related",1.91666666666667,1,1.18,56,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1786","spliceosome–chromatin myelodysplasia-related",0.666666666666667,1,1.64,83,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_1850","spliceosome–chromatin myelodysplasia-related",3.33333333333333,1,1.2,60,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1876","RUNX1/BCOR high-blast",0.5,1,3.26,72,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2054","rearrangement-defined AML",0.666666666666667,0,1.48,79,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1893","oligomutated MDS/AML",1.25,0,2.01,70,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2746","RUNX1/BCOR high-blast",1.30583333333333,1,2.2,73,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2922","RUNX1/BCOR high-blast",2.19166666666667,0,1.78,56,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2177","U2AF1/ASXL1 dysplastic",0.316666666666667,1,1.63,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); bi-TET2; U2AF1 Q157; U2AF1 S34",6
+"CCF_1942","oligomutated MDS/AML",6.91666666666667,0,1.31,27,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2723","U2AF1/ASXL1 dysplastic",0,0,1.4,81,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2768","U2AF1/ASXL1 dysplastic",0.316666666666667,1,1.77,66,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1019","oligomutated MDS/AML",1.50833333333333,0,0.44,59,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1219","oligomutated MDS/AML",1.41666666666667,0,0.65,57,"F","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1679","oligomutated MDS/AML",7.39166666666667,1,0.59,31,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2114","oligomutated MDS/AML",2.85,1,0.58,71,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_2481","RUNX1/BCOR high-blast",4.10666666666667,1,2.32,67,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2499","RUNX1/BCOR high-blast",1.45083333333333,1,1.44,76,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2533","U2AF1/ASXL1 dysplastic",0.811666666666667,1,2.75,86,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2564","U2AF1/ASXL1 dysplastic",1.325,1,1.65,77,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1896","TP53-complex",0.333333333333333,1,1.94,75,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2197","low-blast myelodysplastic/CMML-like",0.431666666666667,1,1.79,83,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_791","oligomutated MDS/AML",0.1525,1,1.98,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1231","TP53-complex",0.0833333333333333,0,2.71,62,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1318","oligomutated MDS/AML",2.33333333333333,0,0.23,68,"M","DDX41","DDX41","DDX41","",1
+"CCF_2174","low-blast myelodysplastic/CMML-like",9.21833333333333,1,0.2,69,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2371","low-blast myelodysplastic/CMML-like",6.525,0,-0.23,42,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2394","oligomutated MDS/AML",4.03,1,1.63,67,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2591","low-blast myelodysplastic/CMML-like",11.41,0,-0.1,64,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2742","low-blast myelodysplastic/CMML-like",4.80083333333333,0,-0.49,73,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2749","RUNX1/BCOR high-blast",1.44833333333333,1,0.87,80,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2601","oligomutated MDS/AML",0.330833333333333,1,2.5,61,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2926","low-blast myelodysplastic/CMML-like",0,0,0.93,86,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_807","oligomutated MDS/AML",1.225,1,1.44,66,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_968","oligomutated MDS/AML",0.389166666666667,1,0.85,77,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1257","TP53-complex",1.16666666666667,1,3.02,73,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2237","U2AF1/ASXL1 dysplastic",1.37666666666667,0,-0.19,76,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2409","RUNX1/BCOR high-blast",2.7925,1,-0.12,48,"M","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_2443","oligomutated MDS/AML",3.74583333333333,0,-0.15,48,"M","AML-like","AML-like","AML-like","",1
+"CCF_2472","oligomutated MDS/AML",4.585,0,0.86,54,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2490","RUNX1/BCOR high-blast",1.15333333333333,1,3.26,70,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2716","oligomutated MDS/AML",1.12833333333333,1,0.88,83,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2785","low-blast myelodysplastic/CMML-like",2.66916666666667,1,1.24,80,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2130","oligomutated MDS/AML",9.01083333333333,0,0.91,32,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2294","TP53-complex",0.339166666666667,1,2.52,80,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2348","U2AF1/ASXL1 dysplastic",2.07416666666667,1,2.22,62,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2590","U2AF1/ASXL1 dysplastic",1.83916666666667,1,2.29,74,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_975","oligomutated MDS/AML",0.130833333333333,0,1.66,63,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1191","RUNX1/BCOR high-blast",0.75,0,1.29,83,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1193","TP53-complex",1.83333333333333,0,2.05,52,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1295","TP53-complex",0.166666666666667,1,2.38,64,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1699","oligomutated MDS/AML",0.1725,1,0.54,60,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1868","oligomutated MDS/AML",1.83333333333333,0,0.78,29,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2190","oligomutated MDS/AML",4.7675,0,1.44,49,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2271","RUNX1/BCOR high-blast",2.14166666666667,0,1.75,77,"M","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_2496","oligomutated MDS/AML",4.78166666666667,0,-0.05,67,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2539","RUNX1/BCOR high-blast",1.525,1,0.19,74,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2583","low-blast myelodysplastic/CMML-like",6.5575,0,0.06,67,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2638","RUNX1/BCOR high-blast",3.6475,0,0.53,68,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2643","low-blast myelodysplastic/CMML-like",3.43416666666667,0,0.2,78,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2735","low-blast myelodysplastic/CMML-like",5.3275,0,0.3,86,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2160","RUNX1/BCOR high-blast",0.538333333333333,0,0.58,78,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2168","low-blast myelodysplastic/CMML-like",0.688333333333333,1,0.99,72,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2516","low-blast myelodysplastic/CMML-like",4.10083333333333,1,0.1,85,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2543","oligomutated MDS/AML",1.57416666666667,1,2.08,73,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2562","RUNX1/BCOR high-blast",2.78416666666667,1,1.92,90,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2641","U2AF1/ASXL1 dysplastic",0.44,1,1.84,73,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2750","low-blast myelodysplastic/CMML-like",2.06583333333333,1,0.67,85,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_768","TP53-complex",0.391666666666667,0,2.25,62,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_940","rearrangement-defined AML",0.0691666666666667,1,1.51,61,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_987","RUNX1/BCOR high-blast",0.225,1,1.74,71,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1120","TP53-complex",0.0833333333333333,1,1.54,66,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1163","oligomutated MDS/AML",0.75,0,2.16,76,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_1321","spliceosome–chromatin myelodysplasia-related",2.75,1,2.33,69,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1342","TP53-complex",0,1,2.36,78,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1958","oligomutated MDS/AML",0.916666666666667,0,0.6,78,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2163","low-blast myelodysplastic/CMML-like",9.25416666666667,0,0.28,55,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2308","oligomutated MDS/AML",7.39583333333333,0,-0.27,72,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2399","TP53-complex",0.53,1,2,64,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2426","U2AF1/ASXL1 dysplastic",1.115,1,1.42,47,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2507","U2AF1/ASXL1 dysplastic",1.235,1,2.39,79,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2525","RUNX1/BCOR high-blast",0.7375,1,3.14,70,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2712","low-blast myelodysplastic/CMML-like",3.97833333333333,1,0.41,66,"M","SRSF2",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; SRSF2","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2756","low-blast myelodysplastic/CMML-like",5.46166666666667,0,-1.29,78,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2770","low-blast myelodysplastic/CMML-like",0,0,0.26,83,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1866","oligomutated MDS/AML",1.5,0,0.33,71,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2297","RUNX1/BCOR high-blast",0.5575,1,2.71,71,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2342","RUNX1/BCOR high-blast",0.286666666666667,1,1,65,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2364","U2AF1/ASXL1 dysplastic",3.28416666666667,0,0.44,74,"F","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2717","low-blast myelodysplastic/CMML-like",9.03583333333333,0,-0.61,69,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2760","RUNX1/BCOR high-blast",5.15833333333333,1,1.18,72,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1132","TP53-complex",0,0,3.17,72,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1346","oligomutated MDS/AML",0,1,2.2,73,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1932","oligomutated MDS/AML",3.25,0,0.66,67,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2232","TP53-complex",0.494166666666667,1,1.41,82,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2324","U2AF1/ASXL1 dysplastic",0.245833333333333,1,2.44,72,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2339","oligomutated MDS/AML",3.735,0,-0.53,74,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2372","RUNX1/BCOR high-blast",1.13666666666667,1,2.27,69,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2612","RUNX1/BCOR high-blast",0.855,1,0.71,59,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2625","low-blast myelodysplastic/CMML-like",3.09583333333333,0,-0.83,74,"M","CCUS-like",,"AML-like; der(1;7); bi-TET2; CCUS-like","AML-like; der(1;7); bi-TET2",4
+"CCF_2715","RUNX1/BCOR high-blast",0.456666666666667,0,2.06,73,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2755","low-blast myelodysplastic/CMML-like",5.51666666666667,0,-1.12,82,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2215","TP53-complex",1.22916666666667,1,1.97,61,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2223","low-blast myelodysplastic/CMML-like",3.2375,1,-0.67,84,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2260","oligomutated MDS/AML",5.65833333333333,0,0.54,56,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2279","low-blast myelodysplastic/CMML-like",6.9425,0,-0.81,70,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2309","oligomutated MDS/AML",0.658333333333333,0,0.54,80,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2402","oligomutated MDS/AML",7.83583333333333,0,-0.37,68,"M","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2414","low-blast myelodysplastic/CMML-like",5.085,1,0.59,74,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2505","low-blast myelodysplastic/CMML-like",0.478333333333333,1,0.87,80,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2510","oligomutated MDS/AML",0.978333333333333,1,0.06,80,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2524","RUNX1/BCOR high-blast",1.115,0,0.58,64,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_796","oligomutated MDS/AML",0.680833333333333,1,0.66,65,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_856","U2AF1/ASXL1 dysplastic",0,1,1.29,81,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_866","spliceosome–chromatin myelodysplasia-related",0.0025,0,0.97,56,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1097","RUNX1/BCOR high-blast",2.33333333333333,0,0.84,69,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1157","TP53-complex",1,1,1.46,80,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1181","U2AF1/ASXL1 dysplastic",0.166666666666667,0,0.38,68,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1216","TP53-complex",0.166666666666667,0,2.06,67,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1328","oligomutated MDS/AML",1.91666666666667,0,2.48,57,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1710","oligomutated MDS/AML",1.20583333333333,1,0.43,83,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2120","low-blast myelodysplastic/CMML-like",2.27583333333333,0,-0.73,81,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2140","U2AF1/ASXL1 dysplastic",2.21583333333333,1,2.7,80,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2164","NPM1-mutant AML",3.95333333333333,1,2.8,61,"F","AML-like","AML-like","AML-like","",1
+"CCF_2257","RUNX1/BCOR high-blast",0.5275,1,0.63,62,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2354","U2AF1/ASXL1 dysplastic",0.431666666666667,1,4.41,74,"F","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2393","low-blast myelodysplastic/CMML-like",1.75666666666667,1,-0.54,85,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2403","U2AF1/ASXL1 dysplastic",3.915,0,0.82,89,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2486","TP53-complex",1.1475,1,1.25,59,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2498","RUNX1/BCOR high-blast",0.265,1,1.82,70,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2511","low-blast myelodysplastic/CMML-like",3.69666666666667,1,-0.75,78,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2584","oligomutated MDS/AML",0.964166666666667,1,0.05,90,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2599","low-blast myelodysplastic/CMML-like",0.104166666666667,1,0.14,68,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2611","RUNX1/BCOR high-blast",1.34666666666667,1,2.1,81,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2613","U2AF1/ASXL1 dysplastic",1.5,1,2.39,83,"F","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2777","RUNX1/BCOR high-blast",5.0625,0,0.27,69,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2276","oligomutated MDS/AML",3.90166666666667,1,0.95,50,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2355","U2AF1/ASXL1 dysplastic",0.4975,1,-0.06,75,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_2487","low-blast myelodysplastic/CMML-like",1.71583333333333,1,0.84,74,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_2854","low-blast myelodysplastic/CMML-like",3.72916666666667,0,-0.22,70,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2858","low-blast myelodysplastic/CMML-like",0,0,-0.48,81,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_56","oligomutated MDS/AML",2.23083333333333,0,1.72,73,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_754","TP53-complex",0.0941666666666667,0,1.16,65,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1115","oligomutated MDS/AML",2.91666666666667,0,-0.15,62,"M","DDX41","DDX41","DDX41","",1
+"CCF_1196","RUNX1/BCOR high-blast",0.25,0,1.37,79,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1265","low-blast myelodysplastic/CMML-like",1.75,0,0.13,74,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1331","spliceosome–chromatin myelodysplasia-related",0.0833333333333333,1,2.65,76,"F","mNOS",,"AML-like; IDH-STAG2; mNOS","AML-like; IDH-STAG2",3
+"CCF_1341","U2AF1/ASXL1 dysplastic",2,0,0.7,70,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1347","RUNX1/BCOR high-blast",1.58333333333333,0,2.06,80,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2199","oligomutated MDS/AML",2.96166666666667,0,-0.51,74,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2404","oligomutated MDS/AML",7.34666666666667,0,0.76,75,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2430","U2AF1/ASXL1 dysplastic",0.278333333333333,1,2.19,75,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2452","spliceosome–chromatin myelodysplasia-related",0.581666666666667,1,0.76,42,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2469","RUNX1/BCOR high-blast",3.2925,1,0.82,64,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2520","U2AF1/ASXL1 dysplastic",1.09,1,1.47,87,"F","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2757","low-blast myelodysplastic/CMML-like",0,0,0.69,83,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2763","RUNX1/BCOR high-blast",0,0,0.65,50,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_2769","RUNX1/BCOR high-blast",0.475,0,-0.12,65,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1985","oligomutated MDS/AML",0.75,0,0.15,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2196","low-blast myelodysplastic/CMML-like",7.6475,0,-0.86,68,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2219","low-blast myelodysplastic/CMML-like",3.16416666666667,0,-0.04,73,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2304","oligomutated MDS/AML",2.78166666666667,1,-0.66,82,"F","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2431","RUNX1/BCOR high-blast",1.945,1,1.56,80,"F","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2485","SF3B1-dominant low-blast MDS",4.19166666666667,0,-0.41,75,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2526","SF3B1-dominant low-blast MDS",10.7158333333333,1,0.59,79,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2535","RUNX1/BCOR high-blast",7.0625,0,1.2,54,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2575","RUNX1/BCOR high-blast",0.333333333333333,1,1.29,79,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2580","oligomutated MDS/AML",11.855,0,0.12,83,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2773","RUNX1/BCOR high-blast",0.606666666666667,0,1.07,80,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2813","low-blast myelodysplastic/CMML-like",0,0,0.2,83,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2912","TP53-complex",0,0,1.79,86,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_919","oligomutated MDS/AML",0.725,0,1.09,65,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_931","oligomutated MDS/AML",0.0558333333333333,1,1,83,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1091","oligomutated MDS/AML",1.16666666666667,1,0.89,69,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1117","U2AF1/ASXL1 dysplastic",2.66666666666667,0,1.45,71,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1131","oligomutated MDS/AML",0.0833333333333333,0,2.14,71,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_1276","oligomutated MDS/AML",0.75,0,0.81,38,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1277","TP53-complex",0.75,0,1.57,76,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1288","RUNX1/BCOR high-blast",0.0833333333333333,0,1.54,71,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1339","oligomutated MDS/AML",7.08333333333333,0,-0.28,73,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1687","oligomutated MDS/AML",2.69416666666667,1,-0.32,78,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2059","oligomutated MDS/AML",0,0,-0.26,69,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2148","U2AF1/ASXL1 dysplastic",0.844166666666667,0,1.19,77,"F","SF3B1",,"AML-like; der(1;7); -7/SETBP1; SF3B1","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2149","RUNX1/BCOR high-blast",0.341666666666667,1,0.67,78,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_2153","oligomutated MDS/AML",1.54916666666667,1,1.15,82,"F","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2170","oligomutated MDS/AML",4.95083333333333,0,-0.69,52,"F","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2267","low-blast myelodysplastic/CMML-like",0.6775,1,-0.87,70,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2322","low-blast myelodysplastic/CMML-like",4.0875,1,1.29,75,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2330","low-blast myelodysplastic/CMML-like",0.213333333333333,1,-0.32,73,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2369","TP53-complex",0.355,1,1.44,70,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2390","RUNX1/BCOR high-blast",0.333333333333333,1,1.9,91,"F","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_2447","low-blast myelodysplastic/CMML-like",1.65333333333333,1,0.61,81,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2475","U2AF1/ASXL1 dysplastic",0.35,1,1.38,76,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2489","U2AF1/ASXL1 dysplastic",1.50583333333333,0,0.26,81,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2541","low-blast myelodysplastic/CMML-like",3.62333333333333,0,-0.71,77,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2595","RUNX1/BCOR high-blast",0.756666666666667,1,0.96,71,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2645","U2AF1/ASXL1 dysplastic",5.30083333333333,0,0.26,59,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2726","low-blast myelodysplastic/CMML-like",8.3525,0,-1.28,67,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2775","U2AF1/ASXL1 dysplastic",0,0,0.44,77,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2914","low-blast myelodysplastic/CMML-like",0,0,1.7,73,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2118","low-blast myelodysplastic/CMML-like",4.80583333333333,1,-0.33,83,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2212","oligomutated MDS/AML",4.54333333333333,0,0.24,41,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2269","low-blast myelodysplastic/CMML-like",6.91833333333333,0,-0.36,81,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2466","oligomutated MDS/AML",2.28416666666667,1,0.25,68,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2784","low-blast myelodysplastic/CMML-like",1.735,0,-0.45,78,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2790","low-blast myelodysplastic/CMML-like",8.68583333333333,0,-0.95,62,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_963","oligomutated MDS/AML",0.1475,1,0.44,76,"M","mNOS",,"AML-like; IDH-STAG2; mNOS","AML-like; IDH-STAG2",3
+"CCF_2117","low-blast myelodysplastic/CMML-like",8.42916666666667,0,-0.61,69,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2127","SF3B1-dominant low-blast MDS",5.78416666666667,0,-1.23,61,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2176","SF3B1-dominant low-blast MDS",0.32,0,0.19,68,"M","CCUS-like",,"AML-like; der(1;7); bi-TET2; CCUS-like","AML-like; der(1;7); bi-TET2",4
+"CCF_2203","SF3B1-dominant low-blast MDS",1.30333333333333,1,-0.84,81,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2225","low-blast myelodysplastic/CMML-like",1.92583333333333,1,1.12,71,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2331","low-blast myelodysplastic/CMML-like",9.7375,0,-0.52,73,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2352","oligomutated MDS/AML",9.12833333333333,0,0.53,64,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2442","U2AF1/ASXL1 dysplastic",3.8525,1,1.11,67,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2711","SF3B1-dominant low-blast MDS",0.2975,0,-0.77,66,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2729","low-blast myelodysplastic/CMML-like",4.16083333333333,1,-0.9,64,"F","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_2767","RUNX1/BCOR high-blast",0.464166666666667,0,0.77,75,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2792","low-blast myelodysplastic/CMML-like",3.40416666666667,0,-1.65,75,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2955","oligomutated MDS/AML",0,0,-0.38,84,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2263","low-blast myelodysplastic/CMML-like",3.085,0,-0.79,82,"F","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2307","low-blast myelodysplastic/CMML-like",2.52166666666667,1,0.59,75,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2338","U2AF1/ASXL1 dysplastic",3.64166666666667,1,1.09,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; IDH-STAG2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; IDH-STAG2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2424","oligomutated MDS/AML",8.34416666666667,0,0.8,65,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2553","TP53-complex",6.1775,0,1.39,62,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2606","RUNX1/BCOR high-blast",2.7975,0,1.24,70,"M","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_2714","RUNX1/BCOR high-blast",4.18583333333333,0,0.49,75,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2811","SF3B1-dominant low-blast MDS",1.13083333333333,1,-1.97,69,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2855","low-blast myelodysplastic/CMML-like",4.055,0,-0.19,74,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2859","RUNX1/BCOR high-blast",0.803333333333333,1,1.85,77,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2921","low-blast myelodysplastic/CMML-like",0,0,-1.29,84,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_863","SF3B1-dominant low-blast MDS",0.191666666666667,0,-0.24,66,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_958","oligomutated MDS/AML",0.0416666666666667,1,1.63,72,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_988","SF3B1-dominant low-blast MDS",2.3525,0,-0.3,54,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1076","rearrangement-defined AML",0.764166666666667,1,2.18,68,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1106","low-blast myelodysplastic/CMML-like",0.0833333333333333,1,0.84,62,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1182","U2AF1/ASXL1 dysplastic",1.25,1,1.87,87,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1184","SF3B1-dominant low-blast MDS",0.5,0,1.73,68,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1222","low-blast myelodysplastic/CMML-like",0.416666666666667,1,0.58,73,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1246","U2AF1/ASXL1 dysplastic",0.75,1,0.78,67,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1327","TP53-complex",1,1,1.22,74,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2119","low-blast myelodysplastic/CMML-like",3.77083333333333,1,-0.9,76,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2150","U2AF1/ASXL1 dysplastic",5.12833333333333,1,0.91,54,"F","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2152","oligomutated MDS/AML",1.38,1,1.14,88,"F","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2213","spliceosome–chromatin myelodysplasia-related",1.24833333333333,1,1.25,49,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2251","U2AF1/ASXL1 dysplastic",2.72416666666667,1,1.39,76,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2256","oligomutated MDS/AML",3.66416666666667,0,0.39,55,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2262","low-blast myelodysplastic/CMML-like",8.175,0,-0.92,68,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2285","RUNX1/BCOR high-blast",1.80833333333333,1,2.05,75,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2298","low-blast myelodysplastic/CMML-like",5.96166666666667,1,-0.76,75,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2368","SF3B1-dominant low-blast MDS",7.7975,0,-0.17,77,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2392","low-blast myelodysplastic/CMML-like",9.10916666666667,0,-0.48,75,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2436","SF3B1-dominant low-blast MDS",5.40416666666667,0,-1.26,69,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2483","low-blast myelodysplastic/CMML-like",1.1725,1,-0.11,82,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2514","oligomutated MDS/AML",4.19416666666667,1,-1.73,67,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2534","oligomutated MDS/AML",0.9075,1,-1.24,63,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2724","low-blast myelodysplastic/CMML-like",5.0625,0,-0.79,77,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2737","U2AF1/ASXL1 dysplastic",1.06,0,0.71,77,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2739","low-blast myelodysplastic/CMML-like",0,0,0.52,78,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2761","low-blast myelodysplastic/CMML-like",6.22916666666667,0,-1.04,80,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2765","SF3B1-dominant low-blast MDS",9.2975,0,-0.49,70,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2783","low-blast myelodysplastic/CMML-like",0.0433333333333333,0,-0.41,67,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2788","low-blast myelodysplastic/CMML-like",2.83583333333333,0,-0.28,77,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2841","SF3B1-dominant low-blast MDS",0,0,-0.94,83,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2892","low-blast myelodysplastic/CMML-like",0.8275,0,0.8,58,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; SRSF2","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2188","oligomutated MDS/AML",3.53833333333333,1,-1.07,77,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2192","oligomutated MDS/AML",3.445,1,-0.66,74,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2229","low-blast myelodysplastic/CMML-like",6.65833333333333,1,-1.06,85,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2286","SF3B1-dominant low-blast MDS",3.85,1,-1.2,71,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2306","U2AF1/ASXL1 dysplastic",3.98083333333333,0,-0.31,78,"M","mNOS",,"AML-like; IDH-STAG2; bi-TET2; mNOS","AML-like; IDH-STAG2; bi-TET2",4
+"CCF_2315","SF3B1-dominant low-blast MDS",2.90416666666667,0,-0.51,64,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2317","RUNX1/BCOR high-blast",2.71,1,0.51,68,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2360","oligomutated MDS/AML",5.6725,0,-0.04,81,"M","TP53 (allelic state unavailable)",,"AML-like; TP53-complex; der(1;7); CCUS-like; No-event","AML-like; TP53-complex; der(1;7); CCUS-like",5
+"CCF_2422","U2AF1/ASXL1 dysplastic",1.77083333333333,1,0.18,75,"F","EZH2-ASXL1",,"AML-like; TP53-complex; EZH2-ASXL1","AML-like; TP53-complex",3
+"CCF_2455","SF3B1-dominant low-blast MDS",2.28166666666667,0,-1.37,68,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2462","oligomutated MDS/AML",1.10916666666667,1,0.68,72,"F","mNOS",,"AML-like; IDH-STAG2; mNOS","AML-like; IDH-STAG2",3
+"CCF_2503","SF3B1-dominant low-blast MDS",1.5625,1,-0.35,59,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2560","oligomutated MDS/AML",4.65833333333333,1,0.21,79,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2772","low-blast myelodysplastic/CMML-like",0.718333333333333,0,-0.81,80,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_739","oligomutated MDS/AML",0.8975,1,1.6,64,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_759","oligomutated MDS/AML",0.6025,1,0.55,63,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_790","SF3B1-dominant low-blast MDS",2.58583333333333,1,-0.05,52,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_930","low-blast myelodysplastic/CMML-like",0.160833333333333,0,0.66,79,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_980","low-blast myelodysplastic/CMML-like",2.10583333333333,0,-0.81,70,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_986","low-blast myelodysplastic/CMML-like",2.03916666666667,0,0.37,61,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1075","oligomutated MDS/AML",0.3725,1,-0.26,72,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1188","SF3B1-dominant low-blast MDS",0.666666666666667,1,-0.86,68,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1291","TP53-complex",0.166666666666667,1,2.35,81,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1319","U2AF1/ASXL1 dysplastic",0,1,3.17,94,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2144","U2AF1/ASXL1 dysplastic",3.40166666666667,0,0.57,68,"M","ZRSR2",,"AML-like; der(1;7); ZRSR2","AML-like; der(1;7)",3
+"CCF_2217","low-blast myelodysplastic/CMML-like",8.44,0,-0.65,60,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2243","low-blast myelodysplastic/CMML-like",7.07416666666667,0,-0.82,66,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2252","low-blast myelodysplastic/CMML-like",4.95916666666667,1,0.85,60,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2373","SF3B1-dominant low-blast MDS",2.28416666666667,1,-0.69,66,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2395","low-blast myelodysplastic/CMML-like",2.74833333333333,0,-1.28,72,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2423","low-blast myelodysplastic/CMML-like",1.885,0,-0.31,76,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2473","oligomutated MDS/AML",7.49166666666667,0,-1,51,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2519","SF3B1-dominant low-blast MDS",5.15833333333333,0,-1.32,76,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2581","SF3B1-dominant low-blast MDS",4.98083333333333,0,-0.99,55,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2623","SF3B1-dominant low-blast MDS",0.705,0,-0.69,64,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2731","RUNX1/BCOR high-blast",0,0,0.06,82,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2736","RUNX1/BCOR high-blast",1.75666666666667,0,-0.18,77,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2853","low-blast myelodysplastic/CMML-like",1.13916666666667,0,-0.33,67,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2868","SF3B1-dominant low-blast MDS",4.35833333333333,0,0.07,72,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2890","SF3B1-dominant low-blast MDS",0,0,-0.66,91,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2928","oligomutated MDS/AML",0,0,0.45,64,"M","AML-like","AML-like","AML-like","",1
+"CCF_2156","SF3B1-dominant low-blast MDS",6.13916666666667,1,-0.62,74,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2209","oligomutated MDS/AML",7.4975,0,1.03,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2210","oligomutated MDS/AML",5.9075,0,-0.08,56,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2231","low-blast myelodysplastic/CMML-like",3.19916666666667,0,-1.36,59,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2236","RUNX1/BCOR high-blast",1.97,1,0.76,71,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2242","SF3B1-dominant low-blast MDS",5.07916666666667,0,-1.45,68,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2318","U2AF1/ASXL1 dysplastic",0.32,1,-0.77,63,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; ZRSR2","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2363","RUNX1/BCOR high-blast",2.40416666666667,1,0.26,86,"F","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_2416","low-blast myelodysplastic/CMML-like",2.56,1,0.12,78,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2596","low-blast myelodysplastic/CMML-like",3.48333333333333,0,-0.87,76,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2597","low-blast myelodysplastic/CMML-like",1.175,1,-0.28,60,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2646","oligomutated MDS/AML",5.25916666666667,0,-0.59,43,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2754","U2AF1/ASXL1 dysplastic",0.669166666666667,1,0.7,83,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2762","RUNX1/BCOR high-blast",0,0,-0.08,87,"F","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_2875","U2AF1/ASXL1 dysplastic",0.111666666666667,0,0.61,32,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2919","low-blast myelodysplastic/CMML-like",4.90416666666667,0,-0.15,81,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_751","TP53-complex",0.1725,1,0.35,51,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_789","oligomutated MDS/AML",2.73583333333333,1,1.24,71,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_805","oligomutated MDS/AML",7.625,0,-0.18,50,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_813","low-blast myelodysplastic/CMML-like",0,0,0.31,87,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_857","oligomutated MDS/AML",0.133333333333333,0,0.1,77,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_862","oligomutated MDS/AML",1.29166666666667,1,-0.09,46,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_956","SF3B1-dominant low-blast MDS",0.241666666666667,0,-1.31,65,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1017","U2AF1/ASXL1 dysplastic",1.11916666666667,0,1.41,62,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); IDH-STAG2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); IDH-STAG2; U2AF1 Q157; U2AF1 S34",6
+"CCF_1096","oligomutated MDS/AML",0,0,0.22,48,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1104","U2AF1/ASXL1 dysplastic",1.66666666666667,0,0.32,58,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1177","SF3B1-dominant low-blast MDS",1.75,1,1.09,79,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1232","oligomutated MDS/AML",0.583333333333333,0,-0.65,66,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1335","RUNX1/BCOR high-blast",2.16666666666667,1,2.83,71,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2135","low-blast myelodysplastic/CMML-like",3.42583333333333,1,-0.11,77,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2193","low-blast myelodysplastic/CMML-like",1.01666666666667,0,-0.45,81,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2218","RUNX1/BCOR high-blast",1.38,1,0.93,45,"F","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2261","SF3B1-dominant low-blast MDS",6.87666666666667,0,-0.32,72,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2337","U2AF1/ASXL1 dysplastic",4.5325,0,-0.33,61,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2362","U2AF1/ASXL1 dysplastic",1.11166666666667,0,0.5,77,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2382","RUNX1/BCOR high-blast",5.69416666666667,1,2.34,59,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2463","SF3B1-dominant low-blast MDS",4.42083333333333,1,0.3,74,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2546","SF3B1-dominant low-blast MDS",2.11166666666667,1,0.85,77,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2547","spliceosome–chromatin myelodysplasia-related",0.259166666666667,1,2.25,86,"M","SRSF2",,"AML-like; der(1;7); -7/SETBP1; SRSF2","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2728","low-blast myelodysplastic/CMML-like",0,0,1,78,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2733","low-blast myelodysplastic/CMML-like",0,0,-1.54,73,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2740","SF3B1-dominant low-blast MDS",1.12,0,-0.37,69,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2743","U2AF1/ASXL1 dysplastic",0,0,0.01,79,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2758","low-blast myelodysplastic/CMML-like",0,0,-2.11,80,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2791","low-blast myelodysplastic/CMML-like",0,0,0.18,86,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2918","low-blast myelodysplastic/CMML-like",0,0,-1.84,81,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2943","SF3B1-dominant low-blast MDS",0.56,1,0.6,70,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2189","low-blast myelodysplastic/CMML-like",0.0575,0,-0.66,73,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2201","SF3B1-dominant low-blast MDS",1.145,1,-0.51,63,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2216","SF3B1-dominant low-blast MDS",4.82,1,0.48,81,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2305","oligomutated MDS/AML",8.085,0,-1.07,57,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2347","SF3B1-dominant low-blast MDS",5.89083333333333,1,-0.99,74,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2377","low-blast myelodysplastic/CMML-like",2.04666666666667,1,-0.7,76,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2401","oligomutated MDS/AML",9.13916666666667,0,-0.73,64,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2666","SF3B1-dominant low-blast MDS",3.49416666666667,0,-0.87,55,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2745","low-blast myelodysplastic/CMML-like",5.085,0,-2.02,77,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2759","SF3B1-dominant low-blast MDS",4.66666666666667,0,-1.7,88,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2764","U2AF1/ASXL1 dysplastic",4.01916666666667,0,0.73,84,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2810","SF3B1-dominant low-blast MDS",0,0,-2.08,72,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2929","SF3B1-dominant low-blast MDS",0,0,0.2,83,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_129","low-blast myelodysplastic/CMML-like",0.789166666666667,0,-0.04,71,"M","SRSF2",,"AML-like; IDH-STAG2; bi-TET2; SRSF2","AML-like; IDH-STAG2; bi-TET2",4
+"CCF_747","oligomutated MDS/AML",0.6,0,1.24,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_771","U2AF1/ASXL1 dysplastic",0.585833333333333,1,1.6,67,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_774","oligomutated MDS/AML",0.880833333333333,0,0.88,76,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_775","TP53-complex",0.0141666666666667,0,2.15,63,"F","mNOS",,"AML-like; TP53-complex; der(1;7); -7/SETBP1; IDH-STAG2; mNOS","AML-like; TP53-complex; der(1;7); -7/SETBP1; IDH-STAG2",6
+"CCF_917","oligomutated MDS/AML",0.483333333333333,1,0.55,59,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_923","SF3B1-dominant low-blast MDS",1.70833333333333,0,-1.89,71,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1077","oligomutated MDS/AML",5.16666666666667,0,-0.04,53,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1176","RUNX1/BCOR high-blast",1,0,1.24,75,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1210","SF3B1-dominant low-blast MDS",1,0,-0.79,57,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1234","low-blast myelodysplastic/CMML-like",0.166666666666667,0,0.03,70,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1241","TP53-complex",1,0,1.79,67,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1252","oligomutated MDS/AML",3.33333333333333,1,0.13,61,"M","TP53 (allelic state unavailable)",,"AML-like; TP53-complex; der(1;7); CCUS-like; mNOS; No-event","AML-like; TP53-complex; der(1;7); CCUS-like; mNOS",6
+"CCF_1267","TP53-complex",0.333333333333333,1,1.34,79,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1307","oligomutated MDS/AML",1.66666666666667,0,-0.07,81,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1324","RUNX1/BCOR high-blast",1.08333333333333,1,1.82,73,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2109","SF3B1-dominant low-blast MDS",5.39083333333333,0,-0.74,66,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2123","low-blast myelodysplastic/CMML-like",6.8525,0,-2.28,73,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2138","RUNX1/BCOR high-blast",0.683333333333333,1,1.02,60,"M","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_2147","oligomutated MDS/AML",8.39333333333333,0,0.85,66,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_2179","SF3B1-dominant low-blast MDS",9.74833333333333,0,-1.13,32,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2187","low-blast myelodysplastic/CMML-like",5.0575,0,-1.68,67,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2207","SF3B1-dominant low-blast MDS",19.1233333333333,1,-0.94,66,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2233","oligomutated MDS/AML",4.06,1,-1.26,74,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2238","SF3B1-dominant low-blast MDS",4.5275,1,-1.31,72,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2245","low-blast myelodysplastic/CMML-like",1.525,1,-0.85,75,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2248","U2AF1/ASXL1 dysplastic",0.893333333333333,0,-0.57,82,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2250","RUNX1/BCOR high-blast",1.7625,1,1.19,69,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2254","low-blast myelodysplastic/CMML-like",6.77083333333333,0,-1.63,76,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2265","low-blast myelodysplastic/CMML-like",2.98083333333333,1,-0.39,79,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2268","low-blast myelodysplastic/CMML-like",4.4375,0,-0.52,81,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2282","oligomutated MDS/AML",8.27833333333333,0,-0.5,71,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2288","SF3B1-dominant low-blast MDS",4.80333333333333,1,-1.13,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2336","oligomutated MDS/AML",5.7375,0,-1.75,66,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2341","SF3B1-dominant low-blast MDS",2.24333333333333,1,-1.21,76,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2345","SF3B1-dominant low-blast MDS",6.525,0,-1.63,42,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2374","SF3B1-dominant low-blast MDS",7.65,1,-1.68,61,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2411","SF3B1-dominant low-blast MDS",6.025,0,-1.22,75,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2412","U2AF1/ASXL1 dysplastic",3.7625,0,0.33,55,"F","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2415","U2AF1/ASXL1 dysplastic",2.72166666666667,1,0.53,82,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2451","SF3B1-dominant low-blast MDS",4.355,1,-1.36,79,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2454","U2AF1/ASXL1 dysplastic",1.09583333333333,1,1.6,83,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2518","RUNX1/BCOR high-blast",6,0,1.28,73,"M","SRSF2",,"AML-like; der(1;7); IDH-STAG2; SRSF2","AML-like; der(1;7); IDH-STAG2",4
+"CCF_2523","SF3B1-dominant low-blast MDS",3.14166666666667,1,-0.51,87,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_2551","SF3B1-dominant low-blast MDS",1.95666666666667,1,-1.37,72,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2586","low-blast myelodysplastic/CMML-like",0.0491666666666667,0,-0.37,74,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2671","SF3B1-dominant low-blast MDS",0.0766666666666667,0,-0.32,68,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2721","low-blast myelodysplastic/CMML-like",0,0,-1.18,77,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2730","low-blast myelodysplastic/CMML-like",0.961666666666667,0,0.56,76,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_2732","low-blast myelodysplastic/CMML-like",0,0,-0.56,83,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2748","SF3B1-dominant low-blast MDS",2.355,0,-2.4,82,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2771","U2AF1/ASXL1 dysplastic",2.74333333333333,0,-0.14,59,"F","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2778","U2AF1/ASXL1 dysplastic",0.833333333333333,0,0.04,82,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2802","SF3B1-dominant low-blast MDS",0,0,-1.96,81,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2827","oligomutated MDS/AML",0,0,0.33,76,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2849","RUNX1/BCOR high-blast",3.80583333333333,0,-0.75,68,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2887","low-blast myelodysplastic/CMML-like",0.7975,0,-1.33,77,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2895","low-blast myelodysplastic/CMML-like",0,0,-0.8,37,"F","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2944","oligomutated MDS/AML",1.1475,0,0.01,89,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2122","low-blast myelodysplastic/CMML-like",3.04666666666667,1,-1.32,70,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2129","SF3B1-dominant low-blast MDS",6.50833333333333,1,-0.81,68,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2134","SF3B1-dominant low-blast MDS",10.825,0,-1.01,68,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2141","SF3B1-dominant low-blast MDS",3.88,1,-0.44,64,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2143","SF3B1-dominant low-blast MDS",8.62333333333333,1,-1.3,65,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2151","SF3B1-dominant low-blast MDS",7.3825,1,-0.92,85,"F","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2162","SF3B1-dominant low-blast MDS",4.80583333333333,1,-0.86,78,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2186","SF3B1-dominant low-blast MDS",1.80833333333333,0,-0.69,70,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2200","SF3B1-dominant low-blast MDS",7.21583333333333,0,-1.21,72,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2205","oligomutated MDS/AML",1.92083333333333,1,-1.46,61,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2214","SF3B1-dominant low-blast MDS",7.0625,0,-1.16,67,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2222","RUNX1/BCOR high-blast",1.16916666666667,1,0.46,56,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2272","oligomutated MDS/AML",1.68333333333333,1,-0.66,70,"M","U2AF1 (hotspot unavailable)",,"AML-like; TP53-complex; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; TP53-complex; der(1;7); U2AF1 Q157; U2AF1 S34",6
+"CCF_2283","low-blast myelodysplastic/CMML-like",5.30583333333333,1,-0.82,42,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2287","TP53-complex",0.989166666666667,1,0.12,80,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2319","SF3B1-dominant low-blast MDS",5.30333333333333,1,-1.6,80,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2327","SF3B1-dominant low-blast MDS",5.62833333333333,1,-0.07,69,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2332","SF3B1-dominant low-blast MDS",6.4425,0,-0.65,83,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; ZRSR2","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_2350","oligomutated MDS/AML",4.38833333333333,1,-0.43,78,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2425","oligomutated MDS/AML",1.45083333333333,0,0.14,49,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2438","low-blast myelodysplastic/CMML-like",2.2625,1,-0.57,72,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2464","SF3B1-dominant low-blast MDS",2.07416666666667,1,-1.16,76,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2494","SF3B1-dominant low-blast MDS",6.63666666666667,0,-1,81,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2568","oligomutated MDS/AML",4.4375,0,-1.37,55,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2571","SF3B1-dominant low-blast MDS",7.38,0,-1.19,63,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2604","oligomutated MDS/AML",4.02166666666667,0,-0.79,61,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2616","low-blast myelodysplastic/CMML-like",3.2075,0,-0.23,59,"F","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_2752","low-blast myelodysplastic/CMML-like",0.371666666666667,1,0.59,66,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2787","U2AF1/ASXL1 dysplastic",0.358333333333333,0,0.27,66,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2865","SF3B1-dominant low-blast MDS",0,0,-2.07,43,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2883","SF3B1-dominant low-blast MDS",3.54666666666667,1,-1.32,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2917","SF3B1-dominant low-blast MDS",2.57916666666667,0,-0.95,81,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2956","SF3B1-dominant low-blast MDS",0,0,-1.17,58,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_331","U2AF1/ASXL1 dysplastic",2.03083333333333,0,1.01,60,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_750","TP53-complex",0.2275,1,1.28,79,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_755","TP53-complex",0.735833333333333,1,1.2,50,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_778","oligomutated MDS/AML",2.74166666666667,0,-0.86,34,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_781","SF3B1-dominant low-blast MDS",0.644166666666667,1,0.57,44,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_814","oligomutated MDS/AML",0.2275,1,-0.1,67,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_835","oligomutated MDS/AML",7.73333333333333,0,-0.11,53,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_918","SF3B1-dominant low-blast MDS",1.51916666666667,1,-1.32,62,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1072","low-blast myelodysplastic/CMML-like",0.480833333333333,0,-0.29,68,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1119","TP53-complex",0.25,1,1.75,87,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1212","low-blast myelodysplastic/CMML-like",1.83333333333333,0,-0.55,81,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1312","oligomutated MDS/AML",0.333333333333333,1,1.86,76,"M","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1313","low-blast myelodysplastic/CMML-like",1.75,0,-1.09,76,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1320","TP53-complex",0.25,1,1.68,82,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1337","SF3B1-dominant low-blast MDS",1.08333333333333,0,-0.29,73,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1351","RUNX1/BCOR high-blast",1.66666666666667,0,1.02,75,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2110","oligomutated MDS/AML",7.69166666666667,0,0.11,57,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2133","SF3B1-dominant low-blast MDS",10.4483333333333,1,-1.63,73,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2171","SF3B1-dominant low-blast MDS",4.055,0,-1.52,75,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2195","low-blast myelodysplastic/CMML-like",7.4425,0,-1.57,68,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2220","low-blast myelodysplastic/CMML-like",6.21,1,-0.38,78,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2226","oligomutated MDS/AML",0,0,-1.21,68,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2310","low-blast myelodysplastic/CMML-like",7.15833333333333,0,-2,74,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2321","low-blast myelodysplastic/CMML-like",6.59583333333333,0,-1.57,75,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2380","low-blast myelodysplastic/CMML-like",4.21,1,-0.76,76,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2385","SF3B1-dominant low-blast MDS",1.04916666666667,1,-0.51,83,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2429","SF3B1-dominant low-blast MDS",2.80083333333333,0,-0.39,56,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2432","SF3B1-dominant low-blast MDS",3.85833333333333,0,-1.68,73,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2439","SF3B1-dominant low-blast MDS",5.7625,0,-1.35,66,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2445","U2AF1/ASXL1 dysplastic",8.2975,0,-0.71,68,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2500","SF3B1-dominant low-blast MDS",7.87666666666667,0,-1.41,66,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2502","oligomutated MDS/AML",2.04083333333333,1,0.94,78,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_2513","low-blast myelodysplastic/CMML-like",7.30583333333333,0,-1.33,66,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2536","SF3B1-dominant low-blast MDS",4.51666666666667,0,-1.7,58,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2555","SF3B1-dominant low-blast MDS",5.555,0,-1.34,41,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2558","TP53-complex",0.425833333333333,1,1,70,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2565","oligomutated MDS/AML",1.145,1,1.55,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_2603","SF3B1-dominant low-blast MDS",4.01916666666667,0,-0.38,79,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2640","SF3B1-dominant low-blast MDS",2.78666666666667,0,-0.99,88,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2670","SF3B1-dominant low-blast MDS",0,0,-0.88,65,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2751","low-blast myelodysplastic/CMML-like",3.5325,0,-0.73,86,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2845","SF3B1-dominant low-blast MDS",0,0,-2.11,75,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2846","SF3B1-dominant low-blast MDS",1.38833333333333,0,-1.77,70,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2905","SF3B1-dominant low-blast MDS",2.60416666666667,0,-0.92,93,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2942","oligomutated MDS/AML",0.243333333333333,0,0.08,69,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2949","SF3B1-dominant low-blast MDS",0.15,0,-0.31,72,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1927","oligomutated MDS/AML",1,1,-0.89,43,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2107","oligomutated MDS/AML",6.93166666666667,0,-1.25,68,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2137","SF3B1-dominant low-blast MDS",0.365833333333333,0,-1.44,85,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2139","oligomutated MDS/AML",3.235,1,-0.55,76,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2206","SF3B1-dominant low-blast MDS",5.65333333333333,1,-1.27,73,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2230","SF3B1-dominant low-blast MDS",7.28166666666667,0,-1.87,59,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2246","SF3B1-dominant low-blast MDS",4.8525,1,-1.33,76,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2290","SF3B1-dominant low-blast MDS",6.48666666666667,0,-2.39,44,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2349","SF3B1-dominant low-blast MDS",6.28666666666667,1,-1.64,78,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2376","oligomutated MDS/AML",3.33083333333333,0,-1.08,84,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_2400","SF3B1-dominant low-blast MDS",5.53833333333333,0,-0.74,77,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2417","low-blast myelodysplastic/CMML-like",9.35,0,-1.32,79,"M","SRSF2",,"AML-like; IDH-STAG2; bi-TET2; SRSF2","AML-like; IDH-STAG2; bi-TET2",4
+"CCF_2419","SF3B1-dominant low-blast MDS",5.9075,0,-1.59,82,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2420","SF3B1-dominant low-blast MDS",4.88833333333333,1,-0.93,78,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2421","oligomutated MDS/AML",0.628333333333333,0,-1.25,79,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2444","U2AF1/ASXL1 dysplastic",4.81416666666667,0,-0.71,68,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2471","oligomutated MDS/AML",5.80833333333333,1,-0.89,59,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2488","SF3B1-dominant low-blast MDS",6.09833333333333,1,-1.56,77,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2517","SF3B1-dominant low-blast MDS",5.12583333333333,0,-1.33,53,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2550","SF3B1-dominant low-blast MDS",4.89333333333333,0,-1.5,73,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2647","low-blast myelodysplastic/CMML-like",5.98333333333333,0,-0.07,74,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2665","SF3B1-dominant low-blast MDS",0,0,-1.05,80,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2753","low-blast myelodysplastic/CMML-like",1.72416666666667,1,-0.4,76,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_2774","RUNX1/BCOR high-blast",1.10916666666667,0,0.72,74,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2782","low-blast myelodysplastic/CMML-like",0.226666666666667,1,-1.98,74,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2856","low-blast myelodysplastic/CMML-like",0,0,-0.74,84,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2862","low-blast myelodysplastic/CMML-like",5.59,0,-0.5,79,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2879","TP53-complex",0,0,1.01,82,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_780","low-blast myelodysplastic/CMML-like",0,0,-0.63,77,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_782","oligomutated MDS/AML",0.133333333333333,1,0.55,39,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_802","SF3B1-dominant low-blast MDS",1.7525,0,-0.56,44,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_803","oligomutated MDS/AML",1.51083333333333,0,0,49,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_826","oligomutated MDS/AML",1.20583333333333,1,-0.03,58,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_828","low-blast myelodysplastic/CMML-like",4.3975,0,-1.19,63,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_831","oligomutated MDS/AML",0.655833333333333,1,0.56,63,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_844","low-blast myelodysplastic/CMML-like",7.5225,0,0.39,66,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_854","oligomutated MDS/AML",3.35,0,-0.77,60,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_924","SF3B1-dominant low-blast MDS",1.71666666666667,0,-0.04,70,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_932","oligomutated MDS/AML",3.56666666666667,0,-0.55,84,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_933","oligomutated MDS/AML",4.75833333333333,0,-0.88,80,"M","mNOS",,"AML-like; TP53-complex; mNOS","AML-like; TP53-complex",3
+"CCF_955","oligomutated MDS/AML",4.93583333333333,0,-1.2,67,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_959","SF3B1-dominant low-blast MDS",0.0025,0,-1.89,59,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_970","SF3B1-dominant low-blast MDS",1.81083333333333,0,-2.07,69,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_993","oligomutated MDS/AML",0.4975,0,-1.25,63,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_1014","U2AF1/ASXL1 dysplastic",0.305833333333333,0,0.18,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; TP53-complex; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; TP53-complex; der(1;7); U2AF1 Q157; U2AF1 S34",6
+"CCF_1083","oligomutated MDS/AML",6.44166666666667,0,-0.03,70,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1125","U2AF1/ASXL1 dysplastic",0,1,-1.41,65,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1143","TP53-complex",0.25,1,0.65,49,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1153","low-blast myelodysplastic/CMML-like",1.83333333333333,0,-1.47,78,"F","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_1168","SF3B1-dominant low-blast MDS",0.25,0,-1.1,76,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_1179","U2AF1/ASXL1 dysplastic",0.666666666666667,1,1.25,74,"M","U2AF1 (hotspot unavailable)",,"AML-like; IDH-STAG2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; IDH-STAG2; U2AF1 Q157; U2AF1 S34",5
+"CCF_1190","oligomutated MDS/AML",0.333333333333333,0,-0.45,69,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1239","TP53-complex",0.0833333333333333,1,0.83,74,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1245","oligomutated MDS/AML",0,0,-1.97,64,"F","No-event",,"AML-like; CCUS-like; mNOS; No-event","AML-like; CCUS-like; mNOS",4
+"CCF_1251","oligomutated MDS/AML",0.583333333333333,0,-1.03,59,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1263","SF3B1-dominant low-blast MDS",0.75,0,-0.87,73,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1271","low-blast myelodysplastic/CMML-like",3.08333333333333,0,-1.42,61,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_1279","oligomutated MDS/AML",0,0,0.93,79,"M","DDX41","DDX41","DDX41","",1
+"CCF_1285","TP53-complex",0.25,0,1.12,56,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1317","TP53-complex",0.5,1,0.94,77,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1333","U2AF1/ASXL1 dysplastic",0.166666666666667,1,1.52,73,"F","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1348","oligomutated MDS/AML",0.0833333333333333,0,-0.17,76,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1693","SF3B1-dominant low-blast MDS",1.65583333333333,0,-2.18,61,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2106","low-blast myelodysplastic/CMML-like",4.60416666666667,0,-0.33,76,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2126","low-blast myelodysplastic/CMML-like",6.18,0,-0.59,66,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2128","SF3B1-dominant low-blast MDS",4.40166666666667,1,-0.6,74,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_2132","oligomutated MDS/AML",4.0925,1,0.67,69,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2154","SF3B1-dominant low-blast MDS",10.6833333333333,0,-1.59,66,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2157","low-blast myelodysplastic/CMML-like",3.68333333333333,1,-0.49,78,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2158","SF3B1-dominant low-blast MDS",5.4675,0,-1.09,67,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2166","SF3B1-dominant low-blast MDS",0.480833333333333,1,-0.87,80,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2175","SF3B1-dominant low-blast MDS",0.2675,1,0.36,77,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2178","low-blast myelodysplastic/CMML-like",4.54666666666667,0,-1.61,67,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2183","SF3B1-dominant low-blast MDS",2.84166666666667,1,-1.85,67,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2270","SF3B1-dominant low-blast MDS",5.7675,1,-1.62,76,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2289","low-blast myelodysplastic/CMML-like",1.01083333333333,1,-0.16,78,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2299","SF3B1-dominant low-blast MDS",6.27833333333333,0,-1.1,70,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2312","SF3B1-dominant low-blast MDS",0.863333333333333,1,-1.48,72,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2320","SF3B1-dominant low-blast MDS",11.0166666666667,0,-0.22,65,"F","SF3B1",,"AML-like; TP53-complex; SF3B1","AML-like; TP53-complex",3
+"CCF_2323","SF3B1-dominant low-blast MDS",3.25166666666667,0,-1.18,60,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2356","SF3B1-dominant low-blast MDS",6.705,1,-1.26,78,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2361","SF3B1-dominant low-blast MDS",2.41,0,-1.36,76,"M","SF3B1",,"AML-like; TP53-complex; SF3B1","AML-like; TP53-complex",3
+"CCF_2375","low-blast myelodysplastic/CMML-like",9.975,0,-1.57,73,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2388","SF3B1-dominant low-blast MDS",5.12833333333333,0,-1.58,74,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2396","SF3B1-dominant low-blast MDS",0.53,1,-0.9,83,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2433","TP53-complex",1.59,0,0.15,77,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2437","oligomutated MDS/AML",0.765,1,-1.25,79,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2453","SF3B1-dominant low-blast MDS",4.91833333333333,1,-0.56,64,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2465","SF3B1-dominant low-blast MDS",4.13416666666667,0,-0.29,74,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2468","SF3B1-dominant low-blast MDS",3.475,1,-1.14,78,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2476","oligomutated MDS/AML",5.36583333333333,0,-0.1,75,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2515","SF3B1-dominant low-blast MDS",2.31166666666667,0,-1.81,55,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2552","low-blast myelodysplastic/CMML-like",5.4425,0,-1.54,68,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_2559","SF3B1-dominant low-blast MDS",0.555,0,-1.19,70,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2614","SF3B1-dominant low-blast MDS",3.83083333333333,0,-1.53,84,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2651","RUNX1/BCOR high-blast",0.899166666666667,0,1.14,67,"M","SRSF2",,"AML-like; der(1;7); IDH-STAG2; SRSF2","AML-like; der(1;7); IDH-STAG2",4
+"CCF_2722","low-blast myelodysplastic/CMML-like",0,0,-0.97,77,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2796","SF3B1-dominant low-blast MDS",0,0,-2.6,70,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2798","SF3B1-dominant low-blast MDS",0,0,-2.1,37,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2889","SF3B1-dominant low-blast MDS",0,0,-2.78,78,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2925","SF3B1-dominant low-blast MDS",0.510833333333333,0,-0.76,65,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2952","SF3B1-dominant low-blast MDS",0,0,-0.81,78,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2957","SF3B1-dominant low-blast MDS",2.65583333333333,0,-1.16,72,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2979","SF3B1-dominant low-blast MDS",3.88,0,-1.8,77,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2113","low-blast myelodysplastic/CMML-like",3.37666666666667,0,-0.7,77,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2124","oligomutated MDS/AML",12.0408333333333,0,-0.76,28,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2208","SF3B1-dominant low-blast MDS",5.91,0,-0.63,77,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2280","low-blast myelodysplastic/CMML-like",3.34416666666667,0,-0.96,71,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2384","U2AF1/ASXL1 dysplastic",4.39333333333333,1,0.46,78,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2406","SF3B1-dominant low-blast MDS",2.13916666666667,1,-0.81,61,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2407","SF3B1-dominant low-blast MDS",6.94833333333333,0,-1.09,68,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2449","SF3B1-dominant low-blast MDS",2.90166666666667,0,-1.46,75,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2512","U2AF1/ASXL1 dysplastic",0.308333333333333,1,0.89,74,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2548","oligomutated MDS/AML",4.18833333333333,1,-0.74,88,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2566","SF3B1-dominant low-blast MDS",0.4725,0,-1.41,53,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2578","SF3B1-dominant low-blast MDS",2.84166666666667,1,-1.77,84,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2607","SF3B1-dominant low-blast MDS",5.06833333333333,0,-1.09,65,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2618","SF3B1-dominant low-blast MDS",3.30833333333333,0,-2,72,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2621","SF3B1-dominant low-blast MDS",5.98916666666667,0,-2.44,50,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2633","SF3B1-dominant low-blast MDS",5.445,0,-1.42,79,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2776","oligomutated MDS/AML",2.71,0,-1.42,72,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2833","SF3B1-dominant low-blast MDS",0,0,-2.28,73,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2857","RUNX1/BCOR high-blast",9.13916666666667,0,0.86,80,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2860","low-blast myelodysplastic/CMML-like",0.09,0,-1,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2861","low-blast myelodysplastic/CMML-like",0,0,-1.18,79,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2920","SF3B1-dominant low-blast MDS",1.48666666666667,0,-1.94,62,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2930","SF3B1-dominant low-blast MDS",5.145,0,-1.62,62,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2946","SF3B1-dominant low-blast MDS",0,0,-1.1,74,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2977","SF3B1-dominant low-blast MDS",3.80333333333333,0,-1.6,83,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2982","SF3B1-dominant low-blast MDS",0.325,0,-1.46,65,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_137","low-blast myelodysplastic/CMML-like",1.16666666666667,0,-0.59,66,"F","SRSF2",,"AML-like; der(1;7); SRSF2","AML-like; der(1;7)",3
+"CCF_310","TP53-complex",2.15833333333333,0,1.14,58,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_749","oligomutated MDS/AML",1.81083333333333,1,0.96,68,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_777","oligomutated MDS/AML",4.56666666666667,0,-0.58,65,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_788","U2AF1/ASXL1 dysplastic",0.0916666666666667,1,1.85,83,"M","EZH2-ASXL1",,"AML-like; der(1;7); -7/SETBP1; EZH2-ASXL1","AML-like; der(1;7); -7/SETBP1",4
+"CCF_797","low-blast myelodysplastic/CMML-like",1.4275,0,-0.07,25,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_806","low-blast myelodysplastic/CMML-like",1.46416666666667,1,-1.68,60,"F","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_824","U2AF1/ASXL1 dysplastic",4.71083333333333,0,-0.39,41,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_842","SF3B1-dominant low-blast MDS",1.84166666666667,0,-1.17,42,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_849","oligomutated MDS/AML",3.2275,0,-1.33,62,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_851","SF3B1-dominant low-blast MDS",1.75,1,-1.56,63,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_852","oligomutated MDS/AML",0.260833333333333,0,-0.83,43,"F","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_864","SF3B1-dominant low-blast MDS",0.1725,1,-0.76,71,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_922","low-blast myelodysplastic/CMML-like",2.5975,0,-1.17,66,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_925","SF3B1-dominant low-blast MDS",1.025,0,-1.2,75,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_928","SF3B1-dominant low-blast MDS",1.24416666666667,0,-0.66,75,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_929","oligomutated MDS/AML",0.133333333333333,0,-0.51,78,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_946","oligomutated MDS/AML",5.76083333333333,1,0.27,72,"M","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_948","oligomutated MDS/AML",1.61666666666667,1,-1.26,53,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_953","SF3B1-dominant low-blast MDS",2.81916666666667,0,-0.85,56,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_960","oligomutated MDS/AML",0.141666666666667,1,0.4,80,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_964","oligomutated MDS/AML",0.891666666666667,0,-2.16,57,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_971","SF3B1-dominant low-blast MDS",0.308333333333333,1,-1.08,79,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_972","oligomutated MDS/AML",0.255833333333333,1,-0.39,81,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_976","SF3B1-dominant low-blast MDS",1.925,0,-0.86,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_979","oligomutated MDS/AML",1.30583333333333,0,-0.68,78,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_982","U2AF1/ASXL1 dysplastic",0.483333333333333,1,0.53,64,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_983","SF3B1-dominant low-blast MDS",1.55,1,-1.55,79,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_991","SF3B1-dominant low-blast MDS",5.46083333333333,0,-1.36,57,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1003","SF3B1-dominant low-blast MDS",0,0,-1.19,61,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1005","SF3B1-dominant low-blast MDS",2.88083333333333,0,-0.53,70,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_1011","U2AF1/ASXL1 dysplastic",0.2025,1,0.9,65,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1012","oligomutated MDS/AML",2.03916666666667,0,-0.81,74,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1016","oligomutated MDS/AML",0.0225,0,0.17,79,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1018","oligomutated MDS/AML",1.4225,0,-0.51,66,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1070","low-blast myelodysplastic/CMML-like",0.4025,0,-0.56,75,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_1078","U2AF1/ASXL1 dysplastic",0,0,1.15,83,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_1093","oligomutated MDS/AML",3.25,0,-1.36,75,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1107","oligomutated MDS/AML",2.41666666666667,0,-0.35,67,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1108","oligomutated MDS/AML",0,0,0.2,68,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1110","SF3B1-dominant low-blast MDS",2.5,0,-3.16,74,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1122","U2AF1/ASXL1 dysplastic",0.0833333333333333,0,-0.07,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; ZRSR2","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1127","SF3B1-dominant low-blast MDS",3.75,0,-1.07,52,"F","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_1129","low-blast myelodysplastic/CMML-like",0.25,0,-1.46,46,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1133","SF3B1-dominant low-blast MDS",0.916666666666667,1,-0.98,90,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_1141","TP53-complex",0.583333333333333,1,0.58,75,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1148","U2AF1/ASXL1 dysplastic",0.416666666666667,1,2.72,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1149","TP53-complex",0.333333333333333,0,0.3,55,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1158","TP53-complex",0.0833333333333333,1,0.77,78,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1173","RUNX1/BCOR high-blast",8.08333333333333,0,2.15,81,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_1174","low-blast myelodysplastic/CMML-like",0.0833333333333333,0,-0.94,85,"M","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1197","oligomutated MDS/AML",7.25,0,-1,71,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1205","SF3B1-dominant low-blast MDS",2.75,0,-0.54,55,"M","DDX41","DDX41","DDX41","",1
+"CCF_1221","U2AF1/ASXL1 dysplastic",1.41666666666667,0,1.42,71,"M","EZH2-ASXL1",,"AML-like; der(1;7); EZH2-ASXL1","AML-like; der(1;7)",3
+"CCF_1242","low-blast myelodysplastic/CMML-like",4.33333333333333,0,0.7,78,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1247","SF3B1-dominant low-blast MDS",0.5,1,-0.03,72,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1266","U2AF1/ASXL1 dysplastic",0.916666666666667,0,-0.03,73,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_1275","oligomutated MDS/AML",0.0833333333333333,1,0.7,78,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1289","SF3B1-dominant low-blast MDS",5.75,0,-0.6,76,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1294","SF3B1-dominant low-blast MDS",3.66666666666667,0,-1.18,64,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1323","SF3B1-dominant low-blast MDS",0,1,-1.15,85,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2108","SF3B1-dominant low-blast MDS",5.3275,0,-2.03,79,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2111","SF3B1-dominant low-blast MDS",4.03833333333333,0,-1.49,75,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2115","SF3B1-dominant low-blast MDS",5.7975,1,-0.74,76,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2131","SF3B1-dominant low-blast MDS",3.46416666666667,0,-1.46,76,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2136","SF3B1-dominant low-blast MDS",10.1366666666667,0,-1.96,67,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2161","SF3B1-dominant low-blast MDS",10.7816666666667,0,-1.29,81,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2172","SF3B1-dominant low-blast MDS",7.50833333333333,0,-1.93,76,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2180","SF3B1-dominant low-blast MDS",4.72666666666667,0,-1.33,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2198","SF3B1-dominant low-blast MDS",4.75666666666667,1,-0.66,76,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2224","SF3B1-dominant low-blast MDS",4.04916666666667,1,-1.47,69,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2235","SF3B1-dominant low-blast MDS",3.01666666666667,0,-1.22,71,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2249","SF3B1-dominant low-blast MDS",7.07416666666667,0,-1.02,79,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2255","SF3B1-dominant low-blast MDS",7.24833333333333,1,-1.66,70,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2259","SF3B1-dominant low-blast MDS",0.311666666666667,1,-1.64,76,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2273","SF3B1-dominant low-blast MDS",6.445,0,-0.89,74,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2281","U2AF1/ASXL1 dysplastic",2.04333333333333,1,-0.2,84,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2300","oligomutated MDS/AML",33.2758333333333,0,-0.88,57,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2313","SF3B1-dominant low-blast MDS",5.885,0,-1.27,72,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2316","SF3B1-dominant low-blast MDS",6.36583333333333,0,-0.93,67,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2329","SF3B1-dominant low-blast MDS",3.55166666666667,1,-1.27,77,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2344","oligomutated MDS/AML",3.12,0,-0.89,83,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2346","SF3B1-dominant low-blast MDS",8.44,0,-1.71,65,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2351","SF3B1-dominant low-blast MDS",5.68333333333333,1,-1.64,80,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2358","SF3B1-dominant low-blast MDS",2.12333333333333,1,-1.23,74,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2366","oligomutated MDS/AML",5.87416666666667,1,-0.55,63,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2378","SF3B1-dominant low-blast MDS",8.53833333333333,0,-2.06,72,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2381","oligomutated MDS/AML",3.46166666666667,0,-0.93,78,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_2387","U2AF1/ASXL1 dysplastic",1.0875,1,0.19,76,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2397","SF3B1-dominant low-blast MDS",9.1475,1,0.12,79,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2408","SF3B1-dominant low-blast MDS",10.8033333333333,0,-1.34,71,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2434","low-blast myelodysplastic/CMML-like",5.16916666666667,0,0.37,70,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_2435","SF3B1-dominant low-blast MDS",8.38833333333333,0,-1.92,73,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2459","SF3B1-dominant low-blast MDS",6.9725,0,-0.23,39,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2460","oligomutated MDS/AML",2.82,0,-0.85,80,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_2461","SF3B1-dominant low-blast MDS",0.475,0,-1.68,58,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2467","SF3B1-dominant low-blast MDS",5.48916666666667,0,-0.72,76,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2474","SF3B1-dominant low-blast MDS",9.27333333333333,0,-1.09,80,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2479","SF3B1-dominant low-blast MDS",0.641666666666667,1,-0.88,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2480","oligomutated MDS/AML",0.429166666666667,1,-0.02,73,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2484","oligomutated MDS/AML",5.39333333333333,0,-1.41,64,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2527","SF3B1-dominant low-blast MDS",3.31166666666667,1,-1.3,85,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2531","SF3B1-dominant low-blast MDS",4.86916666666667,0,-1.21,75,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2537","SF3B1-dominant low-blast MDS",7.22416666666667,0,-1.91,70,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2569","SF3B1-dominant low-blast MDS",5.22666666666667,0,-1.86,70,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2570","SF3B1-dominant low-blast MDS",10.3766666666667,0,-1.51,79,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2579","SF3B1-dominant low-blast MDS",0.961666666666667,1,-1.64,65,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2626","SF3B1-dominant low-blast MDS",5.74583333333333,0,-1.51,77,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2627","SF3B1-dominant low-blast MDS",3.12833333333333,0,-1.87,85,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2630","oligomutated MDS/AML",3.16083333333333,0,1.43,48,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2634","SF3B1-dominant low-blast MDS",1.39583333333333,0,-1.12,86,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2636","SF3B1-dominant low-blast MDS",4.89916666666667,0,-1.43,63,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_2637","SF3B1-dominant low-blast MDS",3.33583333333333,0,-1.04,80,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2668","SF3B1-dominant low-blast MDS",0,0,-1.2,71,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2669","SF3B1-dominant low-blast MDS",0,0,-0.84,74,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2713","U2AF1/ASXL1 dysplastic",0,0,0.17,89,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2747","spliceosome–chromatin myelodysplasia-related",0,0,0.56,62,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2795","SF3B1-dominant low-blast MDS",1.69416666666667,0,-2.85,57,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2807","SF3B1-dominant low-blast MDS",1.3275,0,-2.88,68,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2838","SF3B1-dominant low-blast MDS",0,0,-1.04,79,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2851","SF3B1-dominant low-blast MDS",0,0,-2.2,51,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2873","U2AF1/ASXL1 dysplastic",0,0,-0.76,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2877","SF3B1-dominant low-blast MDS",2.10666666666667,0,-1.08,72,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2882","SF3B1-dominant low-blast MDS",0.0875,0,-2.09,66,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2935","SF3B1-dominant low-blast MDS",0,0,-1.45,79,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2941","SF3B1-dominant low-blast MDS",0,0,-1.22,76,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2950","SF3B1-dominant low-blast MDS",0,0,-1.05,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2972","SF3B1-dominant low-blast MDS",0,0,-1.59,72,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2976","SF3B1-dominant low-blast MDS",0,0,-1.86,61,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2105","oligomutated MDS/AML",3.80583333333333,1,-0.9,71,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2125","SF3B1-dominant low-blast MDS",6.15833333333333,0,-1.18,40,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2194","SF3B1-dominant low-blast MDS",4.59,1,-1.55,75,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2202","SF3B1-dominant low-blast MDS",5.30583333333333,1,-1.09,84,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2221","SF3B1-dominant low-blast MDS",6.15583333333333,1,-1.39,74,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2291","SF3B1-dominant low-blast MDS",8.81666666666667,0,-1.34,69,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2301","SF3B1-dominant low-blast MDS",4.5575,1,0.11,78,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2326","SF3B1-dominant low-blast MDS",6.915,0,-1.64,72,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2353","SF3B1-dominant low-blast MDS",3.83083333333333,1,-1.41,80,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2367","oligomutated MDS/AML",6.24333333333333,0,-0.82,86,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2386","SF3B1-dominant low-blast MDS",1.57083333333333,0,-1.83,72,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2398","SF3B1-dominant low-blast MDS",2.53,0,-1.18,69,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2405","SF3B1-dominant low-blast MDS",7.21,0,-4.03,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2448","SF3B1-dominant low-blast MDS",4.975,1,-0.88,76,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_2521","SF3B1-dominant low-blast MDS",1.96166666666667,1,1.16,75,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2572","SF3B1-dominant low-blast MDS",1.01666666666667,1,-1.33,76,"F","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_2576","SF3B1-dominant low-blast MDS",2.00833333333333,0,-1.32,80,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2587","SF3B1-dominant low-blast MDS",6.24083333333333,0,-1.45,72,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2600","SF3B1-dominant low-blast MDS",2.60666666666667,0,-1.44,33,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2605","SF3B1-dominant low-blast MDS",3.1725,0,-1.11,81,"M","SF3B1",,"AML-like; IDH-STAG2; SF3B1","AML-like; IDH-STAG2",3
+"CCF_2610","SF3B1-dominant low-blast MDS",2.9075,1,-1.54,84,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2644","SF3B1-dominant low-blast MDS",2.86083333333333,0,-1.51,76,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2718","low-blast myelodysplastic/CMML-like",1.295,1,-1.13,72,"F","U2AF1 (hotspot unavailable)",,"AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; bi-TET2; U2AF1 Q157; U2AF1 S34",5
+"CCF_2744","low-blast myelodysplastic/CMML-like",4.0325,0,-1.22,78,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2779","SF3B1-dominant low-blast MDS",4.04083333333333,0,-2.02,73,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2781","oligomutated MDS/AML",1.61166666666667,0,-0.77,79,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2804","SF3B1-dominant low-blast MDS",0,0,-2.98,67,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2812","SF3B1-dominant low-blast MDS",0,0,-1.96,71,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2819","SF3B1-dominant low-blast MDS",3.765,1,-1.79,71,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2835","SF3B1-dominant low-blast MDS",0,0,-2.56,77,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2844","SF3B1-dominant low-blast MDS",0,0,-2.95,62,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2847","SF3B1-dominant low-blast MDS",7.8275,0,-2.39,58,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2852","SF3B1-dominant low-blast MDS",6.48333333333333,0,-2.43,64,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2870","U2AF1/ASXL1 dysplastic",0.335833333333333,0,-0.76,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_2880","SF3B1-dominant low-blast MDS",0,0,-1.32,82,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2888","SF3B1-dominant low-blast MDS",0,0,0.34,81,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2932","SF3B1-dominant low-blast MDS",0.423333333333333,0,-1.6,74,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2951","SF3B1-dominant low-blast MDS",1.37666666666667,1,-0.66,85,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2980","oligomutated MDS/AML",0.191666666666667,0,-1.41,54,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2984","SF3B1-dominant low-blast MDS",2.19166666666667,0,-2.52,80,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_175","SF3B1-dominant low-blast MDS",1.00833333333333,0,-1.76,82,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_192","oligomutated MDS/AML",0.708333333333333,0,-1.38,65,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_743","oligomutated MDS/AML",7.975,1,1.25,57,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_765","TP53-complex",1.30833333333333,1,0.09,67,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_767","oligomutated MDS/AML",0.3475,1,0.7,80,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_770","oligomutated MDS/AML",5.0275,0,-0.71,62,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_784","U2AF1/ASXL1 dysplastic",2.13916666666667,0,-1.47,68,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_787","oligomutated MDS/AML",0.275,0,-0.79,72,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_792","oligomutated MDS/AML",9.63916666666667,0,0.12,63,"M","mNOS",,"AML-like; der(1;7); -7/SETBP1; mNOS","AML-like; der(1;7); -7/SETBP1",4
+"CCF_810","oligomutated MDS/AML",1.43333333333333,1,-0.3,76,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_836","oligomutated MDS/AML",1.69416666666667,1,-0.8,71,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_837","SF3B1-dominant low-blast MDS",1.7525,0,-1.25,64,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_838","oligomutated MDS/AML",8.5225,0,-1.68,81,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_841","TP53-complex",1.48333333333333,1,0.55,71,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_850","SF3B1-dominant low-blast MDS",0.760833333333333,1,-0.98,77,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_855","SF3B1-dominant low-blast MDS",2.0225,0,-0.97,67,"F","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_860","SF3B1-dominant low-blast MDS",1.56916666666667,0,-1.86,70,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_861","oligomutated MDS/AML",2.16916666666667,0,-1.27,67,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_902","U2AF1/ASXL1 dysplastic",6.96416666666667,0,2.37,52,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_916","SF3B1-dominant low-blast MDS",0.7225,0,-1.74,55,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_935","oligomutated MDS/AML",0.0025,0,-0.35,88,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_937","oligomutated MDS/AML",3.0525,0,-0.76,71,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_945","oligomutated MDS/AML",0.7975,1,0.37,66,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_947","RUNX1/BCOR high-blast",1.7275,1,0,55,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_949","SF3B1-dominant low-blast MDS",0.294166666666667,0,-2.04,67,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_950","oligomutated MDS/AML",4.6,1,-2.17,52,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_954","SF3B1-dominant low-blast MDS",1.3725,0,-0.8,73,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_957","SF3B1-dominant low-blast MDS",0.744166666666667,1,-3.02,62,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_962","SF3B1-dominant low-blast MDS",2.46416666666667,1,-0.86,86,"M","SF3B1",,"AML-like; der(1;7); bi-TET2; SF3B1","AML-like; der(1;7); bi-TET2",4
+"CCF_977","SF3B1-dominant low-blast MDS",0.3725,0,-0.54,81,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_998","SF3B1-dominant low-blast MDS",1.7775,0,-1.8,54,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_999","oligomutated MDS/AML",0.794166666666667,1,-1.12,83,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1000","oligomutated MDS/AML",0.1975,0,-0.2,78,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_1001","SF3B1-dominant low-blast MDS",0.358333333333333,1,-0.84,74,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1010","oligomutated MDS/AML",0,1,0.99,74,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1079","SF3B1-dominant low-blast MDS",1.23333333333333,0,-1.03,65,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_1098","U2AF1/ASXL1 dysplastic",2.33333333333333,0,0.32,65,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1100","low-blast myelodysplastic/CMML-like",2.25,0,-0.91,72,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_1101","oligomutated MDS/AML",0,1,-0.37,88,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1103","SF3B1-dominant low-blast MDS",3.66666666666667,0,-0.45,68,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1109","U2AF1/ASXL1 dysplastic",2.08333333333333,1,-0.28,54,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1114","U2AF1/ASXL1 dysplastic",2.83333333333333,0,0.53,40,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1124","SF3B1-dominant low-blast MDS",1.08333333333333,0,-0.9,81,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1126","SF3B1-dominant low-blast MDS",1.41666666666667,0,-1.29,64,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1138","SF3B1-dominant low-blast MDS",1,0,-0.43,64,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1139","U2AF1/ASXL1 dysplastic",0.416666666666667,1,1.03,77,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1147","SF3B1-dominant low-blast MDS",1.25,0,-1.2,74,"M","No-event",,"AML-like; bi-TET2; CCUS-like; mNOS; No-event","AML-like; bi-TET2; CCUS-like; mNOS",5
+"CCF_1150","SF3B1-dominant low-blast MDS",0.75,0,-1.71,80,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1152","low-blast myelodysplastic/CMML-like",3.5,0,-1.19,66,"F","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1155","oligomutated MDS/AML",3.91666666666667,0,-1.12,81,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1156","U2AF1/ASXL1 dysplastic",2.33333333333333,1,0.38,63,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1159","TP53-complex",0.0833333333333333,0,0.72,70,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1160","oligomutated MDS/AML",0.75,0,-1.23,62,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1162","RUNX1/BCOR high-blast",1,0,1.17,67,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1164","U2AF1/ASXL1 dysplastic",4.5,0,-1.06,73,"M","U2AF1 (hotspot unavailable)",,"AML-like; IDH-STAG2; bi-TET2; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; IDH-STAG2; bi-TET2; U2AF1 Q157; U2AF1 S34",6
+"CCF_1165","RUNX1/BCOR high-blast",0.25,0,-0.01,86,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1170","U2AF1/ASXL1 dysplastic",0.666666666666667,1,1.22,72,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1171","U2AF1/ASXL1 dysplastic",1.66666666666667,0,-0.32,80,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_1180","U2AF1/ASXL1 dysplastic",1.16666666666667,1,2.12,86,"M","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_1187","TP53-complex",0.166666666666667,1,0.89,74,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1189","SF3B1-dominant low-blast MDS",4.25,0,-1.93,71,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1198","SF3B1-dominant low-blast MDS",0,0,-0.93,43,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1199","U2AF1/ASXL1 dysplastic",5.41666666666667,0,2.05,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1200","low-blast myelodysplastic/CMML-like",4.25,0,-0.26,76,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_1202","low-blast myelodysplastic/CMML-like",0.75,0,-0.93,37,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_1204","SF3B1-dominant low-blast MDS",1.33333333333333,0,-1.07,60,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1207","SF3B1-dominant low-blast MDS",2.41666666666667,0,-0.94,55,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1211","low-blast myelodysplastic/CMML-like",0.166666666666667,0,0.22,76,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1215","SF3B1-dominant low-blast MDS",0.25,0,-0.85,79,"F","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1218","low-blast myelodysplastic/CMML-like",1.25,0,-0.9,81,"F","SRSF2",,"AML-like; IDH-STAG2; bi-TET2; SRSF2","AML-like; IDH-STAG2; bi-TET2",4
+"CCF_1220","SF3B1-dominant low-blast MDS",0.666666666666667,0,-1.15,70,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1224","oligomutated MDS/AML",0.166666666666667,0,-1.31,71,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1225","TP53-complex",0.583333333333333,0,1,82,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1228","SF3B1-dominant low-blast MDS",0.75,0,-1.96,75,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1230","TP53-complex",0.666666666666667,0,1.4,80,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1235","SF3B1-dominant low-blast MDS",0.333333333333333,0,-2.08,50,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1238","TP53-complex",0.583333333333333,1,0.38,67,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1240","SF3B1-dominant low-blast MDS",12.25,0,-1.18,65,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1243","oligomutated MDS/AML",1.33333333333333,0,-0.55,87,"F","TP53 (allelic state unavailable)",,"AML-like; TP53-complex; CCUS-like; mNOS; No-event","AML-like; TP53-complex; CCUS-like; mNOS",5
+"CCF_1248","SF3B1-dominant low-blast MDS",0.25,0,-0.75,86,"F","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1250","SF3B1-dominant low-blast MDS",0.25,0,-0.63,73,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1253","low-blast myelodysplastic/CMML-like",3.25,0,-0.57,70,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1258","oligomutated MDS/AML",2,0,-0.89,52,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1259","low-blast myelodysplastic/CMML-like",0.583333333333333,0,-1.33,68,"M","mNOS",,"AML-like; der(1;7); bi-TET2; mNOS","AML-like; der(1;7); bi-TET2",4
+"CCF_1262","oligomutated MDS/AML",1,0,-0.63,17,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1269","SF3B1-dominant low-blast MDS",2.08333333333333,0,-0.53,81,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1278","U2AF1/ASXL1 dysplastic",0.0833333333333333,0,-0.12,74,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1280","RUNX1/BCOR high-blast",0.75,0,-0.72,63,"M","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_1282","SF3B1-dominant low-blast MDS",0.166666666666667,0,-1.92,77,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1283","low-blast myelodysplastic/CMML-like",2.66666666666667,0,-1.49,83,"F","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_1284","oligomutated MDS/AML",0.833333333333333,0,-1.48,49,"F","No-event",,"AML-like; der(1;7); mNOS; No-event","AML-like; der(1;7); mNOS",4
+"CCF_1290","TP53-complex",0,1,1.19,78,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1292","oligomutated MDS/AML",1.75,0,-0.89,48,"F","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_1293","low-blast myelodysplastic/CMML-like",0.666666666666667,1,-0.83,91,"M","No-event",,"AML-like; der(1;7); bi-TET2; CCUS-like; mNOS; No-event","AML-like; der(1;7); bi-TET2; CCUS-like; mNOS",6
+"CCF_1298","oligomutated MDS/AML",1.83333333333333,1,1.13,82,"F","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_1299","SF3B1-dominant low-blast MDS",10,0,-0.97,71,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1305","SF3B1-dominant low-blast MDS",0.0833333333333333,1,-0.76,61,"F","No-event",,"AML-like; der(1;7); mNOS; No-event","AML-like; der(1;7); mNOS",4
+"CCF_1306","SF3B1-dominant low-blast MDS",5.58333333333333,0,-1.25,89,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1308","SF3B1-dominant low-blast MDS",1.66666666666667,0,-0.57,85,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1314","RUNX1/BCOR high-blast",1.66666666666667,0,0.24,89,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_1315","U2AF1/ASXL1 dysplastic",0.25,1,0.94,80,"M","BCOR/L1",,"AML-like; der(1;7); BCOR/L1","AML-like; der(1;7)",3
+"CCF_1322","TP53-complex",1.16666666666667,0,0.75,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1330","SF3B1-dominant low-blast MDS",0,0,-2.08,69,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1334","low-blast myelodysplastic/CMML-like",1.5,0,-1.36,58,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1336","low-blast myelodysplastic/CMML-like",2.25,0,0.44,71,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1352","SF3B1-dominant low-blast MDS",0.166666666666667,0,-0.35,74,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2116","low-blast myelodysplastic/CMML-like",1.615,0,-2.12,55,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2155","SF3B1-dominant low-blast MDS",11.0325,1,-1.23,67,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2184","U2AF1/ASXL1 dysplastic",2.14166666666667,1,-0.41,77,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2191","low-blast myelodysplastic/CMML-like",0.434166666666667,1,-0.59,77,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2204","low-blast myelodysplastic/CMML-like",7.51083333333333,0,-1.92,75,"F","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2240","SF3B1-dominant low-blast MDS",9.52166666666667,0,-1.88,64,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2244","low-blast myelodysplastic/CMML-like",9.52166666666667,0,-1.97,68,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2311","SF3B1-dominant low-blast MDS",4.94833333333333,0,-1.66,68,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2314","SF3B1-dominant low-blast MDS",5.2375,1,-1.59,80,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2325","SF3B1-dominant low-blast MDS",4.31666666666667,0,-1.53,69,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2340","SF3B1-dominant low-blast MDS",6.45916666666667,0,-1.22,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2359","SF3B1-dominant low-blast MDS",2.735,0,-0.97,81,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2365","SF3B1-dominant low-blast MDS",9.19166666666667,0,-1.49,64,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2379","oligomutated MDS/AML",1.51083333333333,1,0.04,77,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2391","SF3B1-dominant low-blast MDS",12.6966666666667,0,-1.18,73,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2446","SF3B1-dominant low-blast MDS",1.4675,0,-1.94,70,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2470","oligomutated MDS/AML",0.994166666666667,1,-0.65,77,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2477","SF3B1-dominant low-blast MDS",8.5025,0,-1.55,70,"M","ZRSR2",,"AML-like; der(1;7); bi-TET2; ZRSR2","AML-like; der(1;7); bi-TET2",4
+"CCF_2482","SF3B1-dominant low-blast MDS",4.7675,1,-1.4,67,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2497","SF3B1-dominant low-blast MDS",3.50833333333333,1,-1.76,79,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2504","oligomutated MDS/AML",5.30583333333333,1,-0.42,66,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2528","SF3B1-dominant low-blast MDS",1.05166666666667,1,-1.11,76,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2542","SF3B1-dominant low-blast MDS",4.90166666666667,0,-1.79,85,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2549","SF3B1-dominant low-blast MDS",8.38,1,-0.97,76,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2585","SF3B1-dominant low-blast MDS",1.2675,1,-0.86,75,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2593","SF3B1-dominant low-blast MDS",0.713333333333333,0,-1.94,73,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2598","SF3B1-dominant low-blast MDS",1.09833333333333,1,-0.8,64,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2602","SF3B1-dominant low-blast MDS",6.1725,0,-1.37,62,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2617","SF3B1-dominant low-blast MDS",3.60916666666667,0,-1.39,75,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2619","SF3B1-dominant low-blast MDS",2.885,1,-1.11,86,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2629","SF3B1-dominant low-blast MDS",6.30583333333333,0,-2.03,56,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2631","SF3B1-dominant low-blast MDS",3.48916666666667,0,-1.84,73,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2635","SF3B1-dominant low-blast MDS",0.62,0,-1.07,75,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2639","SF3B1-dominant low-blast MDS",2.975,0,-1.07,78,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2642","SF3B1-dominant low-blast MDS",2.63916666666667,0,-1.79,70,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2649","SF3B1-dominant low-blast MDS",2.7625,0,-1.17,71,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2667","SF3B1-dominant low-blast MDS",0.281666666666667,0,-1.45,76,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2727","low-blast myelodysplastic/CMML-like",3.47,0,-1.17,77,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2734","SF3B1-dominant low-blast MDS",0,0,-2.19,76,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2806","SF3B1-dominant low-blast MDS",3.12833333333333,0,-2.83,77,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2809","SF3B1-dominant low-blast MDS",0,0,-2.53,50,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2817","SF3B1-dominant low-blast MDS",2.84666666666667,0,-2.63,72,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2820","SF3B1-dominant low-blast MDS",0,0,-0.98,81,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2825","SF3B1-dominant low-blast MDS",3.2975,0,-2.88,78,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2830","SF3B1-dominant low-blast MDS",0,0,-1.2,76,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2831","SF3B1-dominant low-blast MDS",1.92916666666667,0,-1.65,66,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2832","SF3B1-dominant low-blast MDS",0,0,-2.76,53,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2836","SF3B1-dominant low-blast MDS",0,0,-2.49,71,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2842","SF3B1-dominant low-blast MDS",0,0,-2.46,62,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2902","SF3B1-dominant low-blast MDS",0,0,-1.04,74,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2907","SF3B1-dominant low-blast MDS",0,0,-1.35,89,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2909","SF3B1-dominant low-blast MDS",0,0,-1.42,76,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2915","SF3B1-dominant low-blast MDS",0.393333333333333,0,-1.62,72,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2923","SF3B1-dominant low-blast MDS",0,0,-0.5,80,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2927","SF3B1-dominant low-blast MDS",0.778333333333333,0,-1.47,64,"F","No-event",,"AML-like; der(1;7); No-event","AML-like; der(1;7)",3
+"CCF_2971","oligomutated MDS/AML",0,0,-1.5,58,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2974","SF3B1-dominant low-blast MDS",2.855,0,-1.79,70,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2978","SF3B1-dominant low-blast MDS",3.98083333333333,0,-2.22,69,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2983","SF3B1-dominant low-blast MDS",0.300833333333333,0,-1.93,57,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2985","SF3B1-dominant low-blast MDS",2.5575,0,-1.32,78,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2112","SF3B1-dominant low-blast MDS",6.44833333333333,0,-2,56,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2142","low-blast myelodysplastic/CMML-like",4.22916666666667,1,-0.84,81,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2146","SF3B1-dominant low-blast MDS",8.41833333333333,0,-1.89,71,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2165","SF3B1-dominant low-blast MDS",4.10083333333333,1,-1.74,72,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2167","SF3B1-dominant low-blast MDS",6.78416666666667,1,-0.8,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2169","SF3B1-dominant low-blast MDS",17.4916666666667,0,-1.36,81,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2181","SF3B1-dominant low-blast MDS",6.57083333333333,1,-1.57,78,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2182","oligomutated MDS/AML",5.19916666666667,1,-1.04,84,"F","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2227","SF3B1-dominant low-blast MDS",2.60416666666667,1,-0.66,52,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2239","oligomutated MDS/AML",5.80833333333333,0,-0.52,36,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_2241","SF3B1-dominant low-blast MDS",3.28416666666667,0,-0.71,64,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2253","SF3B1-dominant low-blast MDS",3.45916666666667,0,-1.92,77,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2266","SF3B1-dominant low-blast MDS",5.8275,0,-1.46,77,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2277","low-blast myelodysplastic/CMML-like",3.09,0,-0.09,87,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2284","SF3B1-dominant low-blast MDS",6.15583333333333,1,-0.99,77,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2293","SF3B1-dominant low-blast MDS",9.4125,0,-2.06,78,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2328","SF3B1-dominant low-blast MDS",2.49416666666667,0,-1.82,55,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2343","SF3B1-dominant low-blast MDS",6.19916666666667,0,-1.59,59,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2370","SF3B1-dominant low-blast MDS",8.4425,0,-1.92,64,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2508","SF3B1-dominant low-blast MDS",5.10083333333333,0,-1.86,75,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2567","SF3B1-dominant low-blast MDS",1.10416666666667,1,-0.51,61,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2594","SF3B1-dominant low-blast MDS",3.87416666666667,0,-1.54,79,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2622","SF3B1-dominant low-blast MDS",5.40166666666667,0,-1.58,70,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2648","oligomutated MDS/AML",0.314166666666667,1,-0.35,61,"M","CCUS-like",,"AML-like; CCUS-like","AML-like",2
+"CCF_2738","SF3B1-dominant low-blast MDS",4.59,0,-1.98,67,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2797","SF3B1-dominant low-blast MDS",0,0,-2.88,74,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2808","SF3B1-dominant low-blast MDS",0,0,-2.71,57,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2815","SF3B1-dominant low-blast MDS",2.82,1,-2.73,86,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2843","SF3B1-dominant low-blast MDS",2.28166666666667,0,-1.82,66,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2866","SF3B1-dominant low-blast MDS",0,0,-3.03,72,"F","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2891","SF3B1-dominant low-blast MDS",0,0,-1.75,58,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2894","SF3B1-dominant low-blast MDS",0,0,-2.76,52,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2934","SF3B1-dominant low-blast MDS",4.615,0,-2.02,56,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2948","SF3B1-dominant low-blast MDS",4.39333333333333,0,-1.99,73,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_65","oligomutated MDS/AML",1.69166666666667,0,-0.83,67,"M","IDH-STAG2",,"AML-like; IDH-STAG2","AML-like",2
+"CCF_182","U2AF1/ASXL1 dysplastic",0.230833333333333,0,-0.99,81,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_776","oligomutated MDS/AML",0,0,0.21,79,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_779","low-blast myelodysplastic/CMML-like",0.433333333333333,1,0.03,51,"F","mNOS",,"AML-like; der(1;7); -7/SETBP1; bi-TET2; mNOS","AML-like; der(1;7); -7/SETBP1; bi-TET2",5
+"CCF_809","SF3B1-dominant low-blast MDS",1.725,0,-1.18,76,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_832","low-blast myelodysplastic/CMML-like",1.11083333333333,0,0.1,83,"F","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_915","oligomutated MDS/AML",1.05,0,-0.4,57,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_934","SF3B1-dominant low-blast MDS",2.1225,1,-0.83,87,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_952","U2AF1/ASXL1 dysplastic",2.18333333333333,1,-0.5,57,"M","IDH-STAG2",,"AML-like; der(1;7); IDH-STAG2","AML-like; der(1;7)",3
+"CCF_984","oligomutated MDS/AML",1.39416666666667,1,-0.76,83,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_985","oligomutated MDS/AML",2.45,0,0.47,46,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_992","SF3B1-dominant low-blast MDS",0.658333333333333,0,-1.38,62,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_994","SF3B1-dominant low-blast MDS",3.41916666666667,0,-1.26,80,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1002","oligomutated MDS/AML",1.34416666666667,1,-1.94,77,"M","del(5q)",,"AML-like; der(1;7); del(5q)","AML-like; der(1;7)",3
+"CCF_1006","oligomutated MDS/AML",1.5525,0,-0.07,78,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1007","low-blast myelodysplastic/CMML-like",0.0916666666666667,0,-1.48,82,"M","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_1015","oligomutated MDS/AML",0.0916666666666667,0,0.67,23,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_1090","U2AF1/ASXL1 dysplastic",2.91666666666667,0,-1.05,74,"M","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_1094","oligomutated MDS/AML",2.16666666666667,1,0.14,64,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1102","oligomutated MDS/AML",2.83333333333333,0,-1.26,33,"F","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1112","RUNX1/BCOR high-blast",2.66666666666667,0,-0.28,77,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_1113","U2AF1/ASXL1 dysplastic",1,1,-0.36,67,"M","-7/SETBP1",,"AML-like; der(1;7); -7/SETBP1","AML-like; der(1;7)",3
+"CCF_1116","SF3B1-dominant low-blast MDS",4.5,0,-1.44,78,"F","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1123","SF3B1-dominant low-blast MDS",0,0,-0.8,71,"F","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1136","SF3B1-dominant low-blast MDS",0,0,-0.49,22,"F","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1144","SF3B1-dominant low-blast MDS",0.416666666666667,0,-2.12,57,"F","mNOS",,"AML-like; bi-TET2; mNOS","AML-like; bi-TET2",3
+"CCF_1151","SF3B1-dominant low-blast MDS",0.833333333333333,0,-1.81,81,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1154","oligomutated MDS/AML",1.16666666666667,0,-0.69,69,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1166","SF3B1-dominant low-blast MDS",0.583333333333333,0,-1.39,78,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1169","low-blast myelodysplastic/CMML-like",0.666666666666667,0,-0.68,95,"M","ZRSR2",,"AML-like; bi-TET2; ZRSR2","AML-like; bi-TET2",3
+"CCF_1185","SF3B1-dominant low-blast MDS",0.25,0,-1.96,47,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1186","SF3B1-dominant low-blast MDS",1,0,-0.81,59,"M","No-event",,"AML-like; CCUS-like; mNOS; No-event","AML-like; CCUS-like; mNOS",4
+"CCF_1208","U2AF1/ASXL1 dysplastic",0.666666666666667,0,-0.41,74,"M","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1213","oligomutated MDS/AML",0.25,1,0.8,81,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1214","oligomutated MDS/AML",0,0,-0.47,85,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_1217","oligomutated MDS/AML",0.166666666666667,0,-1.65,54,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1227","oligomutated MDS/AML",0.583333333333333,1,1.12,85,"F","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); -7/SETBP1; U2AF1 Q157; U2AF1 S34",6
+"CCF_1229","low-blast myelodysplastic/CMML-like",5,1,-1.26,86,"M","DDX41","DDX41","DDX41","",1
+"CCF_1233","SF3B1-dominant low-blast MDS",1.75,0,-0.72,76,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1236","oligomutated MDS/AML",0.333333333333333,0,0.16,85,"F","BCOR/L1",,"AML-like; der(1;7); -7/SETBP1; BCOR/L1","AML-like; der(1;7); -7/SETBP1",4
+"CCF_1249","oligomutated MDS/AML",0,0,-1.28,62,"M","AML-like","AML-like","AML-like","",1
+"CCF_1256","SF3B1-dominant low-blast MDS",0.416666666666667,0,-1.82,74,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1260","SF3B1-dominant low-blast MDS",0,0,-1.82,66,"F","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1261","oligomutated MDS/AML",0.0833333333333333,0,0.32,75,"M","AML-like","AML-like","AML-like","",1
+"CCF_1270","SF3B1-dominant low-blast MDS",0,0,-1.71,76,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1273","SF3B1-dominant low-blast MDS",0.75,0,-1.4,84,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1274","SF3B1-dominant low-blast MDS",0.75,0,-0.94,67,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1281","SF3B1-dominant low-blast MDS",0.5,0,0.16,61,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_1287","SF3B1-dominant low-blast MDS",0,0,-1.99,72,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1296","SF3B1-dominant low-blast MDS",1,1,-1.71,81,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_1300","SF3B1-dominant low-blast MDS",1.91666666666667,0,-1.42,59,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_1301","oligomutated MDS/AML",3.91666666666667,1,0.82,80,"M","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_1302","SF3B1-dominant low-blast MDS",0.833333333333333,0,-1.38,62,"M","No-event",,"AML-like; mNOS; No-event","AML-like; mNOS",3
+"CCF_1303","oligomutated MDS/AML",1.91666666666667,0,-2.08,59,"M","BCOR/L1",,"AML-like; BCOR/L1","AML-like",2
+"CCF_1325","low-blast myelodysplastic/CMML-like",1.91666666666667,0,-0.35,88,"F","SRSF2",,"AML-like; der(1;7); bi-TET2; SRSF2","AML-like; der(1;7); bi-TET2",4
+"CCF_1326","SF3B1-dominant low-blast MDS",0.166666666666667,1,-0.85,55,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_1329","SF3B1-dominant low-blast MDS",2.58333333333333,0,-1.22,66,"F","mNOS",,"AML-like; TP53-complex; der(1;7); mNOS","AML-like; TP53-complex; der(1;7)",4
+"CCF_1340","RUNX1/BCOR high-blast",0.333333333333333,1,1.28,88,"F","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_1350","low-blast myelodysplastic/CMML-like",1.5,0,-0.64,68,"M","SRSF2",,"AML-like; IDH-STAG2; SRSF2","AML-like; IDH-STAG2",3
+"CCF_1756","U2AF1/ASXL1 dysplastic",0.5,1,-0.12,66,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_1760","rearrangement-defined AML",0.583333333333333,1,-0.33,70,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_1808","RUNX1/BCOR high-blast",0.0833333333333333,1,0.86,73,"M","AML-like","AML-like","AML-like","",1
+"CCF_2121","SF3B1-dominant low-blast MDS",2.57666666666667,0,-0.2,72,"M","CCUS-like",,"AML-like; bi-TET2; CCUS-like","AML-like; bi-TET2",3
+"CCF_2159","SF3B1-dominant low-blast MDS",0.555,1,-1.71,75,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2173","SF3B1-dominant low-blast MDS",7.78166666666667,1,-1.57,60,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2211","SF3B1-dominant low-blast MDS",2.51333333333333,1,-1.59,81,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2234","SF3B1-dominant low-blast MDS",3.85,0,-1.82,71,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2258","oligomutated MDS/AML",1.60666666666667,1,-1.07,70,"M","SF3B1",,"AML-like; TP53-complex; SF3B1","AML-like; TP53-complex",3
+"CCF_2264","SF3B1-dominant low-blast MDS",2.92083333333333,0,-1.81,73,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2275","oligomutated MDS/AML",0.355,0,-2.91,23,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2292","SF3B1-dominant low-blast MDS",3.98916666666667,0,-1.82,73,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2295","SF3B1-dominant low-blast MDS",2.40166666666667,0,-1.35,63,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2296","SF3B1-dominant low-blast MDS",9.16416666666667,0,-1.42,74,"F","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2303","oligomutated MDS/AML",7.56,0,-1.35,67,"M","U2AF1 (hotspot unavailable)",,"AML-like; der(1;7); U2AF1 Q157; U2AF1 S34; mNOS","AML-like; der(1;7); U2AF1 Q157; U2AF1 S34",5
+"CCF_2413","SF3B1-dominant low-blast MDS",5.62833333333333,0,-2.23,78,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2450","SF3B1-dominant low-blast MDS",0.224166666666667,0,-1.48,51,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2456","SF3B1-dominant low-blast MDS",4.29,1,-1.17,89,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2458","SF3B1-dominant low-blast MDS",3.27583333333333,1,-1.33,75,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2492","SF3B1-dominant low-blast MDS",4.84166666666667,0,-1.4,69,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2509","SF3B1-dominant low-blast MDS",1.35,0,-1.08,72,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2529","low-blast myelodysplastic/CMML-like",4.86583333333333,0,-1.16,78,"M","ZRSR2",,"AML-like; ZRSR2","AML-like",2
+"CCF_2540","oligomutated MDS/AML",0.658333333333333,1,-0.08,81,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2544","SF3B1-dominant low-blast MDS",3.6775,1,-1.85,77,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2557","SF3B1-dominant low-blast MDS",4.16916666666667,0,-1.49,60,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2563","SF3B1-dominant low-blast MDS",1.37166666666667,1,-1.48,85,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2573","U2AF1/ASXL1 dysplastic",3.2975,1,0.29,86,"F","EZH2-ASXL1",,"AML-like; EZH2-ASXL1","AML-like",2
+"CCF_2588","SF3B1-dominant low-blast MDS",1.45333333333333,0,-1.21,79,"M","SF3B1",,"AML-like; bi-TET2; SF3B1","AML-like; bi-TET2",3
+"CCF_2589","SF3B1-dominant low-blast MDS",3.89333333333333,0,-1.67,75,"F","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2592","SF3B1-dominant low-blast MDS",0.7375,1,-1.34,50,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2615","SF3B1-dominant low-blast MDS",6.36916666666667,0,-0.93,70,"F","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2620","SF3B1-dominant low-blast MDS",0.8525,1,-1.16,82,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2624","SF3B1-dominant low-blast MDS",0.115,1,-2.14,74,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2628","oligomutated MDS/AML",0.546666666666667,0,-1.93,53,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2652","SF3B1-dominant low-blast MDS",2.74333333333333,0,-1.64,70,"M","SF3B1",,"AML-like; der(1;7); SF3B1","AML-like; der(1;7)",3
+"CCF_2719","U2AF1/ASXL1 dysplastic",0,0,-0.4,68,"F","-7/SETBP1",,"AML-like; -7/SETBP1","AML-like",2
+"CCF_2725","low-blast myelodysplastic/CMML-like",0.0741666666666667,0,-1.22,71,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2741","low-blast myelodysplastic/CMML-like",0,0,-0.84,80,"M","SRSF2",,"AML-like; bi-TET2; SRSF2","AML-like; bi-TET2",3
+"CCF_2780","SF3B1-dominant low-blast MDS",0.713333333333333,0,-2.02,74,"M","SRSF2",,"AML-like; SRSF2","AML-like",2
+"CCF_2793","SF3B1-dominant low-blast MDS",0,0,-3.13,78,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2800","U2AF1/ASXL1 dysplastic",0,0,-0.96,72,"F","U2AF1 (hotspot unavailable)",,"AML-like; U2AF1 Q157; U2AF1 S34; mNOS","AML-like; U2AF1 Q157; U2AF1 S34",4
+"CCF_2814","SF3B1-dominant low-blast MDS",0,0,-2.69,84,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2816","SF3B1-dominant low-blast MDS",6.92583333333333,0,-2.86,72,"F","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2818","SF3B1-dominant low-blast MDS",0,0,-2.49,68,"M","mNOS",,"AML-like; der(1;7); mNOS","AML-like; der(1;7)",3
+"CCF_2821","SF3B1-dominant low-blast MDS",0,0,-2.66,85,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2824","SF3B1-dominant low-blast MDS",1.89583333333333,0,-1.58,69,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2834","SF3B1-dominant low-blast MDS",6.19666666666667,0,-2.86,70,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2848","SF3B1-dominant low-blast MDS",0,0,-1.43,73,"M","CCUS-like",,"AML-like; der(1;7); CCUS-like","AML-like; der(1;7)",3
+"CCF_2863","SF3B1-dominant low-blast MDS",0,0,-1.7,83,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2899","SF3B1-dominant low-blast MDS",0,0,-1.82,80,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2903","SF3B1-dominant low-blast MDS",0,0,-1.43,72,"M","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2913","SF3B1-dominant low-blast MDS",0,0,-1.27,78,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2936","SF3B1-dominant low-blast MDS",3.265,0,-1.55,87,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2939","SF3B1-dominant low-blast MDS",0,0,-1.95,71,"F","No-event",,"AML-like; No-event","AML-like",2
+"CCF_2947","SF3B1-dominant low-blast MDS",0,0,-0.9,81,"M","mNOS",,"AML-like; mNOS","AML-like",2
+"CCF_2973","oligomutated MDS/AML",0.461666666666667,1,0.52,70,"F","TP53-complex",,"AML-like; TP53-complex","AML-like",2
+"CCF_2975","SF3B1-dominant low-blast MDS",0,0,-1.04,82,"M","SF3B1",,"AML-like; SF3B1","AML-like",2
+"CCF_2981","SF3B1-dominant low-blast MDS",0.929166666666667,0,-2.09,74,"F","SF3B1",,"AML-like; SF3B1","AML-like",2

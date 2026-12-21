@@ -1,0 +1,31 @@
+system,reason,cohort,provisional,n
+WHO 2022,AML-defining translocations not measured (Kewan),Kewan,AML-DD,19
+WHO 2022,AML-defining translocations not measured (Kewan),Kewan,AML-MR,89
+WHO 2022,AML-defining translocations not measured (Kewan); source WHO 2016 MDS-EB2 despite BM >=20%,Kewan,AML-DD,89
+WHO 2022,AML-defining translocations not measured (Kewan); source WHO 2016 MDS-EB2 despite BM >=20%,Kewan,AML-MR,38
+WHO 2022,BCR::ABL1 with <20% blasts,Bernard,"BCR::ABL1, blasts <20%",1
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-IB1,11
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-IB2,69
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-LB,22
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-SF3B1,1
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-biTP53,19
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Kewan,MDS-IB1,1
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Kewan,MDS-LB,3
+WHO 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Kewan,MDS-SF3B1,1
+ICC 2022,AML-defining translocations not measured (Kewan),Kewan,AML-MR-Cyto,23
+ICC 2022,AML-defining translocations not measured (Kewan),Kewan,AML-MR-Gen,71
+ICC 2022,AML-defining translocations not measured (Kewan),Kewan,AML-TP53,14
+ICC 2022,AML-defining translocations not measured (Kewan); source WHO 2016 MDS-EB2 despite BM >=20%,Kewan,AML-MR-Cyto,11
+ICC 2022,AML-defining translocations not measured (Kewan); source WHO 2016 MDS-EB2 despite BM >=20%,Kewan,AML-MR-Gen,38
+ICC 2022,AML-defining translocations not measured (Kewan); source WHO 2016 MDS-EB2 despite BM >=20%,Kewan,AML-NOS,78
+ICC 2022,BCR::ABL1 with 10-19% blasts,Bernard,"BCR::ABL1, blasts 10-19%",1
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-EB,17
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-NOS,30
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-SF3B1,1
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS-TP53,6
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS/AML-MR-Cyto,8
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS/AML-MR-Gen,47
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS/AML-NOS,10
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Tazi,MDS/AML-TP53,16
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Kewan,MDS-EB,1
+ICC 2022,source AML diagnosis with BM blasts <20%; PB blasts not recorded,Kewan,MDS-NOS,5

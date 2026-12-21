@@ -1,0 +1,82 @@
+                      ELN2027LI
+ELN2024                ELN2027LI_favorable ELN2027LI_intermediate
+  ELN2024_favorable                     57                    100
+  ELN2024_intermediate                   0                    109
+  ELN2024_adverse                        0                      0
+                      ELN2027LI
+ELN2024                ELN2027LI_adverse
+  ELN2024_favorable                   10
+  ELN2024_intermediate                 3
+  ELN2024_adverse                     45
+                                                     reason
+5                                                 unchanged
+16 IDH1 without NPM1/IDH2 (favourable only with ivosidenib)
+17                 NPM1/IDH2 with PTPN11 (now intermediate)
+19 no NPM1/IDH2 mutation (other subgroups now intermediate)
+25                                                unchanged
+33                 complex karyotype or MECOM (now adverse)
+38                 complex karyotype or MECOM (now adverse)
+45                                                unchanged
+                ELN2024              ELN2027LI Freq
+5     ELN2024_favorable    ELN2027LI_favorable   57
+16    ELN2024_favorable ELN2027LI_intermediate    9
+17    ELN2024_favorable ELN2027LI_intermediate    7
+19    ELN2024_favorable ELN2027LI_intermediate   84
+25 ELN2024_intermediate ELN2027LI_intermediate  109
+33    ELN2024_favorable      ELN2027LI_adverse   10
+38 ELN2024_intermediate      ELN2027LI_adverse    3
+45      ELN2024_adverse      ELN2027LI_adverse   45
+                    ELN2027LI_favorable ELN2027LI_intermediate
+ASXL1-dysplastic                      0                      2
+NPM1-mutant AML                      33                     54
+SF3B1-dominant                        0                      1
+SRSF2-dominant                      10                     25
+TET2-dominant                         0                      1
+TP53-complex                          0                      0
+fusion-enriched AML                   0                     25
+oligomutated                          6                     14
+secondary-type AML                    8                     87
+                    ELN2027LI_adverse changed
+ASXL1-dysplastic                    0       2
+NPM1-mutant AML                     0       8
+SF3B1-dominant                      0       1
+SRSF2-dominant                     2      15
+TET2-dominant                       0       1
+TP53-complex                       42       3
+fusion-enriched AML                 0      19
+oligomutated                        2      15
+secondary-type AML                 12      49
+                           system                  group   n deaths
+ELN2024_favorable      ELN2024-LI      ELN2024_favorable 167    162
+ELN2024_intermediate   ELN2024-LI   ELN2024_intermediate 112    108
+ELN2024_adverse        ELN2024-LI        ELN2024_adverse  45     45
+ELN2027LI_favorable    ELN2027-LI    ELN2027LI_favorable  57     56
+ELN2027LI_intermediate ELN2027-LI ELN2027LI_intermediate 209    202
+ELN2027LI_adverse      ELN2027-LI      ELN2027LI_adverse  58     57
+                       median_OS_months
+ELN2024_favorable              6.012320
+ELN2024_intermediate           3.548255
+ELN2024_adverse                2.431211
+ELN2027LI_favorable            7.129363
+ELN2027LI_intermediate         4.435318
+ELN2027LI_adverse              2.546201
+N1   Less-intensively treated source AML (primary) n=324 deaths=315
+N2   All ELN2024-scored patients                   n=352 deaths=343
+   pop_id level                  A          B diff_corrected  ci_lo ci_hi
+25     N1    L4              MARCS       base          0.031  0.011 0.064
+28     N1    L4         ELN2024-LI       base          0.041  0.019 0.069
+31     N1    L4              MARCS ELN2024-LI         -0.010 -0.028 0.015
+34     N1    L4 MARCS + ELN2024-LI ELN2024-LI         -0.004 -0.012 0.017
+37     N1    L4         ELN2027-LI       base          0.032  0.012 0.058
+40     N1    L4              MARCS ELN2027-LI         -0.001 -0.017 0.022
+43     N1    L4 MARCS + ELN2027-LI ELN2027-LI         -0.002 -0.012 0.020
+46     N1    L4         ELN2027-LI ELN2024-LI         -0.009 -0.024 0.008
+73     N2    L4              MARCS       base          0.028  0.008 0.060
+76     N2    L4         ELN2024-LI       base          0.040  0.017 0.066
+79     N2    L4              MARCS ELN2024-LI         -0.012 -0.026 0.010
+82     N2    L4 MARCS + ELN2024-LI ELN2024-LI         -0.007 -0.014 0.012
+85     N2    L4         ELN2027-LI       base          0.030  0.010 0.055
+88     N2    L4              MARCS ELN2027-LI         -0.002 -0.016 0.017
+91     N2    L4 MARCS + ELN2027-LI ELN2027-LI         -0.005 -0.014 0.017
+94     N2    L4         ELN2027-LI ELN2024-LI         -0.010 -0.022 0.004
+done

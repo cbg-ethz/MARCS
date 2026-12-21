@@ -1,0 +1,104 @@
+00_setup.R: master n=7180; TG 3460/732/1515/1473; ELN2022 S6 n=3217, Fig4/Table1 n=3311; IPSS-M 2201/2902 ok; pooled n=7140
+B0_labels_B.R: ICC_27 and WHO_27 reproduce the 27 Oct S5/S4 crosstabs exactly (all cells).
+C0v3_setup_labels.R [labels v3]: WHO22 not assessable 366; ICC22 not assessable 573; LFS events 1173; AML transformations 360
+There were 14 warnings (use warnings() to see them)
+   population                            variant    n AML deaths_noAML classes
+1     VL/L/ML                            primary 1231  65          341       6
+2     VL/L/ML + treatment group (complete cases) 1166  63          311       6
+3     VL/L/ML            HSCT as competing event 1230  64          325       6
+4     VL/L/ML                   censored at HSCT 1230  64          325       6
+5        VL/L                            primary  990  42          264       6
+6        VL/L + treatment group (complete cases)  942  40          238       6
+7        VL/L            HSCT as competing event  989  42          256       6
+8        VL/L                   censored at HSCT  989  42          256       6
+9     MH/H/VH                            primary  968 273          436       7
+10    MH/H/VH + treatment group (complete cases)  921 265          405       7
+11    MH/H/VH            HSCT as competing event  963 262          388       7
+12    MH/H/VH                   censored at HSCT  963 262          388       7
+   csAML_LRT df  csAML_p FG_AML_LRT FG_AML_p csDeath_LRT csDeath_p
+1      19.10  5 0.001845      19.88 0.001319        18.1  0.002804
+2      13.00  5 0.023336      13.81 0.016894        18.2  0.002749
+3      21.85  5 0.000559      21.29 0.000715        19.1  0.001851
+4      21.85  5 0.000559      23.29 0.000297        19.1  0.001851
+5      10.99  5 0.051593      13.24 0.021206        22.6  0.000410
+6       6.89  5 0.228941       8.60 0.126025        21.7  0.000591
+7      11.73  5 0.038673      12.95 0.023893        24.6  0.000164
+8      11.73  5 0.038673      13.73 0.017408        24.6  0.000164
+9       4.49  6 0.611065       9.38 0.153154        10.8  0.094120
+10      4.06  6 0.669211       8.26 0.219636        12.1  0.060300
+11      4.65  6 0.589521       9.84 0.131680         9.8  0.133360
+12      4.65  6 0.589521       8.68 0.192668         9.8  0.133360
+  population    n AML death_noAML interaction_chisq interaction_df
+1    VL/L/ML 1231  65         341             25.84              5
+2       VL/L  990  42         264             19.34              5
+3    MH/H/VH  968 273         436              7.31              6
+  interaction_p
+1      9.57e-05
+2      1.66e-03
+3      2.93e-01
+    population              model                                         term
+1      VL/L/ML           csHR AML                                 TP53-complex
+2      VL/L/ML           csHR AML                        RUNX1/BCOR high-blast
+3      VL/L/ML           csHR AML                       U2AF1/ASXL1 dysplastic
+4      VL/L/ML           csHR AML          low-blast myelodysplastic/CMML-like
+5      VL/L/ML           csHR AML                 SF3B1-dominant low-blast MDS
+11     VL/L/ML csHR death w/o AML                                 TP53-complex
+12     VL/L/ML csHR death w/o AML                        RUNX1/BCOR high-blast
+13     VL/L/ML csHR death w/o AML                       U2AF1/ASXL1 dysplastic
+14     VL/L/ML csHR death w/o AML          low-blast myelodysplastic/CMML-like
+15     VL/L/ML csHR death w/o AML                 SF3B1-dominant low-blast MDS
+61        VL/L           csHR AML                                 TP53-complex
+62        VL/L           csHR AML                        RUNX1/BCOR high-blast
+63        VL/L           csHR AML                       U2AF1/ASXL1 dysplastic
+64        VL/L           csHR AML          low-blast myelodysplastic/CMML-like
+65        VL/L           csHR AML                 SF3B1-dominant low-blast MDS
+71        VL/L csHR death w/o AML                                 TP53-complex
+72        VL/L csHR death w/o AML                        RUNX1/BCOR high-blast
+73        VL/L csHR death w/o AML                       U2AF1/ASXL1 dysplastic
+74        VL/L csHR death w/o AML          low-blast myelodysplastic/CMML-like
+75        VL/L csHR death w/o AML                 SF3B1-dominant low-blast MDS
+121    MH/H/VH           csHR AML                                 TP53-complex
+122    MH/H/VH           csHR AML                        RUNX1/BCOR high-blast
+123    MH/H/VH           csHR AML spliceosome–chromatin myelodysplasia-related
+124    MH/H/VH           csHR AML                       U2AF1/ASXL1 dysplastic
+125    MH/H/VH           csHR AML          low-blast myelodysplastic/CMML-like
+126    MH/H/VH           csHR AML                 SF3B1-dominant low-blast MDS
+133    MH/H/VH csHR death w/o AML                                 TP53-complex
+134    MH/H/VH csHR death w/o AML                        RUNX1/BCOR high-blast
+135    MH/H/VH csHR death w/o AML spliceosome–chromatin myelodysplasia-related
+136    MH/H/VH csHR death w/o AML                       U2AF1/ASXL1 dysplastic
+137    MH/H/VH csHR death w/o AML          low-blast myelodysplastic/CMML-like
+138    MH/H/VH csHR death w/o AML                 SF3B1-dominant low-blast MDS
+          HR     lo    hi       p
+1   6.82e-08 0.0000   Inf 0.99513
+2   1.08e+00 0.2519 4.606 0.92023
+3   1.88e+00 0.7917 4.444 0.15292
+4   7.78e-01 0.4035 1.499 0.45239
+5   3.42e-01 0.1765 0.664 0.00151
+11  5.44e-01 0.1938 1.530 0.24882
+12  4.25e-01 0.1034 1.744 0.23458
+13  8.07e-01 0.3979 1.637 0.55227
+14  7.48e-01 0.5152 1.086 0.12731
+15  1.27e+00 0.9371 1.712 0.12417
+61  4.02e-08 0.0000   Inf 0.99646
+62  7.47e-01 0.0953 5.847 0.78081
+63  1.34e+00 0.2943 6.064 0.70753
+64  8.21e-01 0.3614 1.865 0.63759
+65  3.41e-01 0.1510 0.772 0.00981
+71  4.71e-01 0.1429 1.555 0.21695
+72  1.40e-07 0.0000   Inf 0.99160
+73  5.38e-01 0.1655 1.746 0.30180
+74  7.19e-01 0.4616 1.121 0.14567
+75  1.28e+00 0.8988 1.830 0.17016
+121 6.95e-01 0.4724 1.023 0.06501
+122 7.93e-01 0.5373 1.169 0.24152
+123 1.13e+00 0.5311 2.385 0.75786
+124 8.11e-01 0.5616 1.171 0.26416
+125 7.90e-01 0.4304 1.451 0.44756
+126 8.35e-01 0.4544 1.535 0.56226
+133 1.23e+00 0.8966 1.701 0.19643
+134 8.22e-01 0.5954 1.136 0.23511
+135 1.16e+00 0.5788 2.324 0.67590
+136 7.74e-01 0.5760 1.041 0.09011
+137 7.96e-01 0.5296 1.195 0.27060
+138 7.76e-01 0.5198 1.159 0.21581

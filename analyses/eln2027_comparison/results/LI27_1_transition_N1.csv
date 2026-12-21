@@ -1,0 +1,10 @@
+"ELN2024","ELN2027LI","Freq"
+"ELN2024_favorable","ELN2027LI_favorable",57
+"ELN2024_intermediate","ELN2027LI_favorable",0
+"ELN2024_adverse","ELN2027LI_favorable",0
+"ELN2024_favorable","ELN2027LI_intermediate",100
+"ELN2024_intermediate","ELN2027LI_intermediate",109
+"ELN2024_adverse","ELN2027LI_intermediate",0
+"ELN2024_favorable","ELN2027LI_adverse",10
+"ELN2024_intermediate","ELN2027LI_adverse",3
+"ELN2024_adverse","ELN2027LI_adverse",45

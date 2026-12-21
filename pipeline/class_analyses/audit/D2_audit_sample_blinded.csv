@@ -1,0 +1,281 @@
+"audit_id","cohort","source_WHO2016_dx","BM_blasts_pct","PB_blasts_pct","ring_sideroblasts_pct","history_antecedent_haem_disorder","therapy_related","TP53_allelic_state","CEBPA_level_0wt_1single_2biallelic","ASXL1","BCOR","CBL","CUX1","DNMT3A","ETV6","EZH2","GATA2","GNAS","IDH1","IDH2","JAK2","KIT","KRAS","MPL","NF1","NPM1","NRAS","PHF6","PTPN11","RAD21","RUNX1","SF3B1","SRSF2","STAG2","TET2","TP53","U2AF1","WT1","ZRSR2","FLT3","plus8","complex_karyotype","minus17_del17p","minus5_del5q","minus7_del7q","inv16","inv3_t3_3","t6_9","t8_21","t9_11","t9_22","tv_11","translocations_measured","PB_blasts_recorded"
+"A001","Kewan","MDS-EB1",6,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A002","Kewan","LR-MDS",3,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A003","Tazi","AML MRC",70,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A004","Tazi","AML MRC",91,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"yes",FALSE
+"A005","Tazi","AML MRC",73,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A006","Tazi","AML t(8;21)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A007","IWG-PM","MDS/MPN-RS-T",4,0,,,,"single-hit (IWG-PM allelic state)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A008","IWG-PM","CMML",7,1,37.5,,,"wild type",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A009","IWG-PM","MDS-MLD",2,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A010","IWG-PM","MDS-EB2",15,,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A011","Tazi","AML inv(3)",91,,,,,"not recorded (TP53 status only)",0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A012","IWG-PM","MDS-EB2",14,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A013","Tazi","AML NPM1",76,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A014","Tazi","AML NOS",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A015","IWG-PM","MDS-EB2",14,1,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A016","IWG-PM","MDS/MPN-RS-T",1,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A017","Tazi","AML t(8;21)",82,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A018","IWG-PM","MDS-EB2",10,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A019","Tazi","AML NOS",20,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A020","IWG-PM","CMML",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A021","Tazi","AML NOS",40,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A022","IWG-PM","MDS-MLD",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A023","IWG-PM","MDS-MLD",2,,0,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A024","IWG-PM","MDS/MPN-RS-T",1,,16,,,"wild type",0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A025","IWG-PM","MDS/MPN-RS-T",0,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A026","IWG-PM","MDS-EB2",12,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A027","Tazi","AML inv(16)",50,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A028","IWG-PM","MDS-EB2",13.2,1,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A029","IWG-PM","MDS-EB2",12,1,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A030","Tazi","AML inv(16)",85,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A031","Tazi","AML t(8;21)",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A032","Tazi","AML NOS",15,,,FALSE,TRUE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A033","Kewan","MDS-EB2",12,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A034","Tazi","AML MRC",75,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A035","IWG-PM","MDS-EB2",14.5,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A036","IWG-PM","MDS-U",3,0,,,,"wild type",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A037","IWG-PM","MDS-EB1",6,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A038","Tazi","AML t(6;9)",49,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A039","Kewan","MDS-EB1",9,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A040","IWG-PM","MDS-EB2",12,0,,,,"wild type",0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A041","Tazi","AML CEBPAbi",90,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A042","Tazi","AML t(8;21)",50,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A043","IWG-PM","MDS-EB1",9,2,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A044","IWG-PM","MDS-EB2",12.6,1,0,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A045","Tazi","AML NOS",92,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A046","IWG-PM","MDS/MPN-U",3,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A047","Tazi","AML NPM1",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A048","IWG-PM","MDS-EB2",18,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A049","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A050","Tazi","AML CEBPAbi",86,,,FALSE,FALSE,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A051","IWG-PM","MDS-EB1",8,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A052","Tazi","AML t(6;9)",23,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A053","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A054","Tazi","AML NOS",45,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A055","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A056","Tazi","AML RUNX1",98,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,"yes",FALSE
+"A057","Kewan","LR-MDS",4.5,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A058","Tazi","AML inv(16)",70,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A059","Kewan","MDS-EB2",14,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A060","Tazi","AML t(9;11)",100,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A061","Tazi","AML RUNX1",58.7450018928678,,,FALSE,TRUE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A062","Tazi","AML RUNX1",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A063","IWG-PM","MDS-U",1,1,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A064","Tazi","AML inv(16)",85,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A065","Tazi","AML inv(3)",24,,,TRUE,FALSE,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"yes",FALSE
+"A066","IWG-PM","MDS-EB2",11,0,,,,"wild type",1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A067","Tazi","AML CEBPAbi",94,,,FALSE,FALSE,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A068","Kewan","LR-MDS",2,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A069","Tazi","AML MRC",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A070","IWG-PM","MDS-EB1",3.2,2,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A071","IWG-PM","MDS/MPN-U",1,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A072","Kewan","MDS-EB1",7.5,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A073","IWG-PM","CMML",1,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A074","IWG-PM","MDS/MPN-RS-T",2,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A075","Tazi","AML inv(16)",7,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A076","IWG-PM","MDS-EB1",9,0,,,,"wild type",1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A077","IWG-PM","MDS-RS-SLD",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A078","IWG-PM","MDS-U",1,0,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A079","IWG-PM","MDS/MPN-U",3,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A080","IWG-PM","CMML",3,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A081","IWG-PM","CMML",9.4,0.5,0,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A082","IWG-PM","MDS-EB2",15,1,5,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A083","Tazi","AML t(8;21)",60,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A084","Tazi","AML MRC",25,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A085","IWG-PM","MDS-MLD",3,,0,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A086","Tazi","AML NOS",11,,,FALSE,TRUE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A087","IWG-PM","MDS/MPN-RS-T",0.3,,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A088","Tazi","AML NPM1",94,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A089","Tazi","AML NOS",99,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A090","Tazi","AML NPM1",95,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A091","Tazi","AML NOS",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A092","Tazi","AML NOS",51,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A093","IWG-PM","MDS-RS-SLD",2,0,20,,,"single-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A094","IWG-PM","MDS-EB2",10,0,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A095","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A096","Tazi","AML NOS",50,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A097","Tazi","AML t(9;11)",80,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A098","Tazi","AML t(6;9)",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A099","IWG-PM","CMML",3,0,,,,"wild type",0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A100","Tazi","AML NOS",70,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A101","IWG-PM","MDS/MPN-U",0,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A102","IWG-PM","MDS-EB2",19,1,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A103","Tazi","AML NOS",65,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A104","Kewan","MDS-EB2",14,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A105","Tazi","AML inv(3)",85,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"yes",FALSE
+"A106","Tazi","AML NOS",35,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A107","IWG-PM","MDS-EB2",14,0,0,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A108","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A109","Tazi","AML MRC",75,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A110","Tazi","AML NOS",88,,,,,"not recorded (TP53 status only)",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A111","IWG-PM","MDS-MLD",3,0,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A112","IWG-PM","MDS-EB2",15,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A113","IWG-PM","aCML",8,1,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A114","Tazi","AML MRC",60,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A115","Tazi","AML RUNX1",95,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A116","Kewan","LR-MDS",3,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A117","Tazi","AML NOS",20,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A118","Tazi","AML NOS",80,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A119","Tazi","AML t(6;9)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A120","IWG-PM","MDS/MPN-U",2,0,,,,"wild type",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A121","Kewan","AML RUNX1",47,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A122","IWG-PM","MDS/MPN-U",6,,,,,"wild type",0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A123","Tazi","AML NPM1",36,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A124","IWG-PM","MDS-MLD",0,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A125","IWG-PM","aCML",1,0,,,,"multi-hit (IWG-PM allelic state)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A126","Tazi","AML NPM1",86,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A127","Tazi","AML RUNX1",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A128","Tazi","AML MRC",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A129","IWG-PM","MDS/MPN-RS-T",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A130","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A131","Kewan","LR-MDS",1.5,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A132","Tazi","AML NOS",20,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A133","Tazi","AML NPM1",95,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A134","Tazi","AML inv(3)",75,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A135","IWG-PM","MDS-EB2",15,0,51,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A136","IWG-PM","MDS-EB2",15,0,46,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A137","IWG-PM","MDS/MPN-RS-T",1,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A138","Tazi","AML NOS",85,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A139","Tazi","AML inv(16)",80,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A140","IWG-PM","CMML",7,0,,,,"wild type",0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A141","Tazi","AML MRC",95,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A142","IWG-PM","MDS-EB2",18,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A143","Kewan","LR-MDS",3.5,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A144","Tazi","AML NOS",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A145","IWG-PM","MDS-EB2",17,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A146","IWG-PM","MDS/MPN-RS-T",0,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A147","Tazi","AML NOS",51,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A148","Tazi","AML inv(16)",85,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A149","Kewan","MDS-EB2",60,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A150","Tazi","AML inv(3)",36,,,,,"not recorded (TP53 status only)",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"yes",FALSE
+"A151","Tazi","AML NOS",37.199982,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A152","IWG-PM","MDS/MPN-RS-T",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A153","IWG-PM","MDS-EB2",14,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A154","Tazi","AML RUNX1",35,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A155","Tazi","AML NOS",40,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A156","IWG-PM","MDS/MPN-U",3.5,,0,,,"wild type",0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A157","Tazi","AML inv(16)",70,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A158","IWG-PM","MDS-EB2",15.8,0,0,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A159","Tazi","AML NOS",80,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A160","Kewan","LR-MDS",2,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A161","Tazi","AML NOS",60,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A162","Tazi","AML inv(16)",75,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A163","IWG-PM","CMML",5,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A164","IWG-PM","MDS-EB2",15,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A165","Tazi","AML RUNX1",87,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A166","Tazi","AML inv(16)",98,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A167","Tazi","AML CEBPAbi",78,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A168","Kewan","HR-MDS",5,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A169","Tazi","AML NOS",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A170","IWG-PM","MDS-MLD",0,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A171","IWG-PM","MDS-U",2,1,0,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A172","Tazi","AML MRC",80,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"yes",FALSE
+"A173","Kewan","MDS-EB2",16.5,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A174","Tazi","AML MRC",92,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A175","IWG-PM","MDS-EB1",8,0,,,,"wild type",0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A176","Tazi","AML t(6;9)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A177","Tazi","AML NPM1",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A178","IWG-PM","MDS-EB2",11,0,,,,"wild type",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A179","IWG-PM","MDS/MPN-RS-T",3,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A180","IWG-PM","MDS-EB2",13,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A181","Tazi","AML CEBPAbi",80,,,FALSE,FALSE,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A182","Tazi","AML inv(3)",66,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A183","IWG-PM","MDS/MPN-RS-T",2.8,0,75,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A184","IWG-PM","MDS/MPN-RS-T",1.7,,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A185","IWG-PM","MDS-EB2",12,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A186","Tazi","AML NOS",13,,,FALSE,TRUE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,"yes",FALSE
+"A187","Tazi","AML t(8;21)",70,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A188","Tazi","AML t(9;11)",68,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A189","Tazi","AML RUNX1",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A190","IWG-PM","MDS-SLD",0,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A191","IWG-PM","MDS-EB2",16,,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A192","Tazi","AML MRC",85,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A193","Tazi","AML t(9;11)",22,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A194","IWG-PM","aCML",1,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A195","Tazi","AML CEBPAbi",98,,,FALSE,FALSE,"not recorded (TP53 status only)",2,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A196","Tazi","AML t(9;11)",96,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A197","Tazi","AML t(9;11)",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A198","IWG-PM","MDS-RS-SLD",1,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A199","IWG-PM","MDS-RS-SLD",2,0,16,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A200","Kewan","MDS-EB2",23.5,,,,,"not recorded (TP53 status only)",0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A201","Tazi","AML NOS",0.9799995,,,TRUE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A202","Kewan","MDS-EB2",13,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A203","Tazi","AML MRC",22,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A204","Tazi","AML NOS",20,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A205","IWG-PM","MDS-EB2",12,,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A206","IWG-PM","MDS-EB1",7.5,0,24,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A207","IWG-PM","MDS/MPN-U",3,,,,,"single-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A208","IWG-PM","MDS-RS-SLD",1,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A209","IWG-PM","MDS-SLD",3,0,,,,"wild type",0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A210","Tazi","AML NOS",20,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A211","Tazi","AML NOS",21,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A212","Tazi","AML NOS",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A213","Tazi","AML NOS",32,,,,,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A214","Tazi","AML t(8;21)",54,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A215","IWG-PM","MDS-RS-MLD",1,0,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A216","Kewan","MDS-EB2",24,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A217","Tazi","AML inv(3)",60,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0,"yes",FALSE
+"A218","Tazi","AML inv(3)",67,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A219","IWG-PM","MDS-U",1,1,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A220","Tazi","AML t(8;21)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A221","Tazi","AML inv(3)",68,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,"yes",FALSE
+"A222","Tazi","AML RUNX1",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,"yes",FALSE
+"A223","Kewan","HR-MDS",0,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A224","IWG-PM","aCML",0,0,,,,"wild type",0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A225","IWG-PM","MDS/MPN-U",9.6,8,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A226","Tazi","AML t(9;11)",80,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A227","Tazi","AML NOS",80,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A228","IWG-PM","MDS-EB1",5,0,,,,"wild type",0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A229","IWG-PM","MDS-EB2",10,0,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A230","Tazi","AML t(9;11)",92,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A231","Tazi","AML CEBPAbi",69,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A232","Tazi","AML t(8;21)",90,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A233","Kewan","AML RUNX1",60.5,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A234","IWG-PM","MDS-EB2",10,0,,,,"wild type",1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A235","IWG-PM","MDS-EB2",16,16,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A236","Tazi","AML NOS",95,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,"yes",FALSE
+"A237","Tazi","AML NOS",15.5,,,FALSE,TRUE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A238","Tazi","AML CEBPAbi",71,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A239","IWG-PM","MDS/MPN-RS-T",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A240","Kewan","MDS-EB2",17,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A241","IWG-PM","MDS/MPN-RS-T",0,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A242","Tazi","AML NOS",54,,,FALSE,FALSE,"not recorded (TP53 status only)",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A243","Kewan","MDS-EB1",10,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A244","Tazi","AML RUNX1",35,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A245","Tazi","AML inv(16)",91,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,"yes",FALSE
+"A246","Kewan","LR-MDS",4.5,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A247","Tazi","AML t(9;11)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A248","Tazi","AML NPM1",65,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A249","IWG-PM","MDS-MLD",0,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A250","Tazi","AML CEBPAbi",45,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A251","IWG-PM","MDS-EB2",10,,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",FALSE
+"A252","IWG-PM","MDS-EB2",15,0,0,,,"wild type",0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A253","Tazi","AML NPM1",88,,,FALSE,FALSE,"not recorded (TP53 status only)",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A254","Tazi","AML NOS",76,,,FALSE,FALSE,"not recorded (TP53 status only)",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A255","IWG-PM","MDS-EB2",15,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A256","Tazi","AML RUNX1",58.7450018928678,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A257","IWG-PM","MDS-EB2",15,14,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A258","Tazi","AML t(9;11)",90,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,"yes",FALSE
+"A259","Tazi","AML t(8;21)",64,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,"yes",FALSE
+"A260","IWG-PM","CMML",0,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A261","IWG-PM","MDS/MPN-U",2,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A262","IWG-PM","MDS-EB2",5,5,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A263","Tazi","AML MRC",72,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,0,0,0,0,0,0,"yes",FALSE
+"A264","Tazi","AML CEBPAbi",61,,,,,"not recorded (TP53 status only)",2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A265","Kewan","AML MRC",25,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A266","Tazi","AML NOS",66,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A267","Kewan","LR-MDS",1,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A268","Tazi","AML MRC",81,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,1,"yes",FALSE
+"A269","IWG-PM","MDS-EB2",13,0,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A270","IWG-PM","MDS-RS-SLD",1,0,,,,"wild type",0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A271","IWG-PM","CMML",6,0,,,,"wild type",0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A272","Tazi","AML t(6;9)",54,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A273","Kewan","MDS-EB1",10,,,,,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A274","Tazi","AML t(6;9)",98,,,FALSE,FALSE,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,"yes",FALSE
+"A275","Kewan","LR-MDS",3,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A276","IWG-PM","MDS-EB2",13,2,,,,"wild type",0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A277","Tazi","AML NOS",16,,,FALSE,TRUE,"not recorded (TP53 status only)",0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,"yes",FALSE
+"A278","Kewan","AML MRC",37,,,,,"not recorded (TP53 status only)",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,"no (none recorded in Kewan)",FALSE
+"A279","IWG-PM","MDS-EB2",13,1,,,,"wild type",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE
+"A280","IWG-PM","MDS-EB2",10,0,,,,"multi-hit (IWG-PM allelic state)",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"from karyotype; t(8;21)/inv(16) absent by cohort definition",TRUE

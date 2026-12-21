@@ -50,7 +50,6 @@ matplotlib. Run from the repository root:
 | Taxonomy comparisons | `bash run_all.sh --taxonomies` | `analyses/taxonomy_comparison/results/` |
 | Risk-score comparisons | `bash run_all.sh --risk-scores` | `analyses/risk_score_comparison/`, `analyses/ipssm_continuous_comparison/` |
 | ELN2027 | `bash run_all.sh --eln2027` | `analyses/eln2027_comparison/` |
-| FLT3 and hemoglobin sensitivity | `bash run_all.sh --flt3-hb` | `analyses/sensitivity_flt3_haemoglobin/` |
 | Class profiles, MDS/AML within classes, CAM 2026, external survival | `bash run_all.sh --class-analyses` | `analyses/`, `figures/supplementary/` |
 | Diagnostic-rule tests | `bash run_all.sh --tests` | console |
 
